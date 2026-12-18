@@ -1,0 +1,2126 @@
+{
+    "arch": "arm64",
+    "build": "py311h7f96da7_0",
+    "build_number": 0,
+    "build_string": "py311h7f96da7_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/icu-79.1-py311h7f96da7_0",
+    "files": [
+        "bin/derb",
+        "bin/genbrk",
+        "bin/gencfu",
+        "bin/gencnval",
+        "bin/gendict",
+        "bin/genrb",
+        "bin/icu-config",
+        "bin/icuexportdata",
+        "bin/icuinfo",
+        "bin/makeconv",
+        "bin/pkgdata",
+        "etc/conda/test-files/icu/0/de.txt",
+        "etc/conda/test-files/icu/0/gb-18030-2000.ucm",
+        "etc/conda/test-files/icu/0/test.c",
+        "include/unicode/alphaindex.h",
+        "include/unicode/appendable.h",
+        "include/unicode/basictz.h",
+        "include/unicode/brkiter.h",
+        "include/unicode/bytestream.h",
+        "include/unicode/bytestrie.h",
+        "include/unicode/bytestriebuilder.h",
+        "include/unicode/calendar.h",
+        "include/unicode/caniter.h",
+        "include/unicode/casemap.h",
+        "include/unicode/char16ptr.h",
+        "include/unicode/chariter.h",
+        "include/unicode/choicfmt.h",
+        "include/unicode/coleitr.h",
+        "include/unicode/coll.h",
+        "include/unicode/compactdecimalformat.h",
+        "include/unicode/curramt.h",
+        "include/unicode/currpinf.h",
+        "include/unicode/currunit.h",
+        "include/unicode/datefmt.h",
+        "include/unicode/dbbi.h",
+        "include/unicode/dcfmtsym.h",
+        "include/unicode/decimfmt.h",
+        "include/unicode/displayoptions.h",
+        "include/unicode/docmain.h",
+        "include/unicode/dtfmtsym.h",
+        "include/unicode/dtintrv.h",
+        "include/unicode/dtitvfmt.h",
+        "include/unicode/dtitvinf.h",
+        "include/unicode/dtptngen.h",
+        "include/unicode/dtrule.h",
+        "include/unicode/edits.h",
+        "include/unicode/enumset.h",
+        "include/unicode/errorcode.h",
+        "include/unicode/fieldpos.h",
+        "include/unicode/filteredbrk.h",
+        "include/unicode/fmtable.h",
+        "include/unicode/format.h",
+        "include/unicode/formattednumber.h",
+        "include/unicode/formattedvalue.h",
+        "include/unicode/fpositer.h",
+        "include/unicode/gender.h",
+        "include/unicode/gregocal.h",
+        "include/unicode/icudataver.h",
+        "include/unicode/icuplug.h",
+        "include/unicode/idna.h",
+        "include/unicode/listformatter.h",
+        "include/unicode/localebuilder.h",
+        "include/unicode/localematcher.h",
+        "include/unicode/localpointer.h",
+        "include/unicode/locdspnm.h",
+        "include/unicode/locid.h",
+        "include/unicode/measfmt.h",
+        "include/unicode/measunit.h",
+        "include/unicode/measure.h",
+        "include/unicode/messageformat2.h",
+        "include/unicode/messageformat2_arguments.h",
+        "include/unicode/messageformat2_data_model.h",
+        "include/unicode/messageformat2_data_model_names.h",
+        "include/unicode/messageformat2_formattable.h",
+        "include/unicode/messageformat2_function_registry.h",
+        "include/unicode/messagepattern.h",
+        "include/unicode/msgfmt.h",
+        "include/unicode/normalizer2.h",
+        "include/unicode/normlzr.h",
+        "include/unicode/nounit.h",
+        "include/unicode/numberformatter.h",
+        "include/unicode/numberrangeformatter.h",
+        "include/unicode/numfmt.h",
+        "include/unicode/numsys.h",
+        "include/unicode/parseerr.h",
+        "include/unicode/parsepos.h",
+        "include/unicode/platform.h",
+        "include/unicode/plurfmt.h",
+        "include/unicode/plurrule.h",
+        "include/unicode/ptypes.h",
+        "include/unicode/putil.h",
+        "include/unicode/rbbi.h",
+        "include/unicode/rbnf.h",
+        "include/unicode/rbtz.h",
+        "include/unicode/regex.h",
+        "include/unicode/region.h",
+        "include/unicode/reldatefmt.h",
+        "include/unicode/rep.h",
+        "include/unicode/resbund.h",
+        "include/unicode/schriter.h",
+        "include/unicode/scientificnumberformatter.h",
+        "include/unicode/search.h",
+        "include/unicode/selfmt.h",
+        "include/unicode/simpleformatter.h",
+        "include/unicode/simplenumberformatter.h",
+        "include/unicode/simpletz.h",
+        "include/unicode/smpdtfmt.h",
+        "include/unicode/sortkey.h",
+        "include/unicode/std_string.h",
+        "include/unicode/strenum.h",
+        "include/unicode/stringoptions.h",
+        "include/unicode/stringpiece.h",
+        "include/unicode/stringtriebuilder.h",
+        "include/unicode/stsearch.h",
+        "include/unicode/symtable.h",
+        "include/unicode/tblcoll.h",
+        "include/unicode/timezone.h",
+        "include/unicode/tmunit.h",
+        "include/unicode/tmutamt.h",
+        "include/unicode/tmutfmt.h",
+        "include/unicode/translit.h",
+        "include/unicode/tzfmt.h",
+        "include/unicode/tznames.h",
+        "include/unicode/tzrule.h",
+        "include/unicode/tztrans.h",
+        "include/unicode/ubidi.h",
+        "include/unicode/ubiditransform.h",
+        "include/unicode/ubrk.h",
+        "include/unicode/ucal.h",
+        "include/unicode/ucasemap.h",
+        "include/unicode/ucat.h",
+        "include/unicode/uchar.h",
+        "include/unicode/ucharstrie.h",
+        "include/unicode/ucharstriebuilder.h",
+        "include/unicode/uchriter.h",
+        "include/unicode/uclean.h",
+        "include/unicode/ucnv.h",
+        "include/unicode/ucnv_cb.h",
+        "include/unicode/ucnv_err.h",
+        "include/unicode/ucnvsel.h",
+        "include/unicode/ucol.h",
+        "include/unicode/ucoleitr.h",
+        "include/unicode/uconfig.h",
+        "include/unicode/ucpmap.h",
+        "include/unicode/ucptrie.h",
+        "include/unicode/ucsdet.h",
+        "include/unicode/ucurr.h",
+        "include/unicode/udat.h",
+        "include/unicode/udata.h",
+        "include/unicode/udateintervalformat.h",
+        "include/unicode/udatpg.h",
+        "include/unicode/udisplaycontext.h",
+        "include/unicode/udisplayoptions.h",
+        "include/unicode/uenum.h",
+        "include/unicode/ufieldpositer.h",
+        "include/unicode/uformattable.h",
+        "include/unicode/uformattednumber.h",
+        "include/unicode/uformattedvalue.h",
+        "include/unicode/ugender.h",
+        "include/unicode/uidna.h",
+        "include/unicode/uiter.h",
+        "include/unicode/uldnames.h",
+        "include/unicode/ulistformatter.h",
+        "include/unicode/uloc.h",
+        "include/unicode/ulocale.h",
+        "include/unicode/ulocbuilder.h",
+        "include/unicode/ulocdata.h",
+        "include/unicode/umachine.h",
+        "include/unicode/umisc.h",
+        "include/unicode/umsg.h",
+        "include/unicode/umutablecptrie.h",
+        "include/unicode/unifilt.h",
+        "include/unicode/unifunct.h",
+        "include/unicode/unimatch.h",
+        "include/unicode/unirepl.h",
+        "include/unicode/uniset.h",
+        "include/unicode/unistr.h",
+        "include/unicode/unorm.h",
+        "include/unicode/unorm2.h",
+        "include/unicode/unum.h",
+        "include/unicode/unumberformatter.h",
+        "include/unicode/unumberoptions.h",
+        "include/unicode/unumberrangeformatter.h",
+        "include/unicode/unumsys.h",
+        "include/unicode/uobject.h",
+        "include/unicode/upluralrules.h",
+        "include/unicode/uregex.h",
+        "include/unicode/uregion.h",
+        "include/unicode/ureldatefmt.h",
+        "include/unicode/urename.h",
+        "include/unicode/urep.h",
+        "include/unicode/ures.h",
+        "include/unicode/uscript.h",
+        "include/unicode/usearch.h",
+        "include/unicode/uset.h",
+        "include/unicode/usetiter.h",
+        "include/unicode/ushape.h",
+        "include/unicode/usimplenumberformatter.h",
+        "include/unicode/uspoof.h",
+        "include/unicode/usprep.h",
+        "include/unicode/ustdio.h",
+        "include/unicode/ustream.h",
+        "include/unicode/ustring.h",
+        "include/unicode/ustringtrie.h",
+        "include/unicode/utext.h",
+        "include/unicode/utf.h",
+        "include/unicode/utf16.h",
+        "include/unicode/utf32.h",
+        "include/unicode/utf8.h",
+        "include/unicode/utf_old.h",
+        "include/unicode/utfiterator.h",
+        "include/unicode/utfstring.h",
+        "include/unicode/utmscale.h",
+        "include/unicode/utrace.h",
+        "include/unicode/utrans.h",
+        "include/unicode/utypes.h",
+        "include/unicode/uvernum.h",
+        "include/unicode/uversion.h",
+        "include/unicode/vtzone.h",
+        "lib/icu/79.1/Makefile.inc",
+        "lib/icu/79.1/pkgdata.inc",
+        "lib/icu/Makefile.inc",
+        "lib/icu/current",
+        "lib/icu/pkgdata.inc",
+        "lib/libicudata.79.1.dylib",
+        "lib/libicudata.79.dylib",
+        "lib/libicudata.dylib",
+        "lib/libicui18n.79.1.dylib",
+        "lib/libicui18n.79.dylib",
+        "lib/libicui18n.dylib",
+        "lib/libicuio.79.1.dylib",
+        "lib/libicuio.79.dylib",
+        "lib/libicuio.dylib",
+        "lib/libicutest.79.1.dylib",
+        "lib/libicutest.79.dylib",
+        "lib/libicutest.dylib",
+        "lib/libicutu.79.1.dylib",
+        "lib/libicutu.79.dylib",
+        "lib/libicutu.dylib",
+        "lib/libicuuc.79.1.dylib",
+        "lib/libicuuc.79.dylib",
+        "lib/libicuuc.dylib",
+        "lib/pkgconfig/icu-i18n.pc",
+        "lib/pkgconfig/icu-io.pc",
+        "lib/pkgconfig/icu-uc.pc",
+        "share/icu/79.1/LICENSE",
+        "share/icu/79.1/config/mh-darwin",
+        "share/icu/79.1/install-sh",
+        "share/icu/79.1/mkinstalldirs",
+        "share/man/man1/derb.1",
+        "share/man/man1/genbrk.1",
+        "share/man/man1/gencfu.1",
+        "share/man/man1/gencnval.1",
+        "share/man/man1/gendict.1",
+        "share/man/man1/genrb.1",
+        "share/man/man1/icu-config.1",
+        "share/man/man1/icuexportdata.1",
+        "share/man/man1/makeconv.1",
+        "share/man/man1/pkgdata.1",
+        "share/man/man8/genccode.8",
+        "share/man/man8/gencmn.8",
+        "share/man/man8/gensprep.8",
+        "share/man/man8/icupkg.8"
+    ],
+    "fn": "icu-79.1-py311h7f96da7_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/icu-79.1-py311h7f96da7_0",
+        "type": 1
+    },
+    "md5": "401fd0e9c5a5dad761b9088dd437a0b2",
+    "name": "icu",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/icu-79.1-py311h7f96da7_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/derb",
+                "path_type": "hardlink",
+                "sha256": "375caa03fc7ef70665c8cfaa0c341916147fee87a0028b2ac64ac5acd2da8cf1",
+                "sha256_in_prefix": "375caa03fc7ef70665c8cfaa0c341916147fee87a0028b2ac64ac5acd2da8cf1",
+                "size_in_bytes": 90640
+            },
+            {
+                "_path": "bin/genbrk",
+                "path_type": "hardlink",
+                "sha256": "af548f200669a1386f0885bbc8963d877ffbde2befae3560b2791261a59f0f3c",
+                "sha256_in_prefix": "af548f200669a1386f0885bbc8963d877ffbde2befae3560b2791261a59f0f3c",
+                "size_in_bytes": 70560
+            },
+            {
+                "_path": "bin/gencfu",
+                "path_type": "hardlink",
+                "sha256": "d398334c9048ec24cb71202ba4585866d8c7b89d9330375dc44e0345b2a20a25",
+                "sha256_in_prefix": "d398334c9048ec24cb71202ba4585866d8c7b89d9330375dc44e0345b2a20a25",
+                "size_in_bytes": 69680
+            },
+            {
+                "_path": "bin/gencnval",
+                "path_type": "hardlink",
+                "sha256": "a723537d31b5b41932fdb13c3b3a6ca156f64735940f68fed6bee60bd49aecf8",
+                "sha256_in_prefix": "a723537d31b5b41932fdb13c3b3a6ca156f64735940f68fed6bee60bd49aecf8",
+                "size_in_bytes": 87520
+            },
+            {
+                "_path": "bin/gendict",
+                "path_type": "hardlink",
+                "sha256": "6b23b1d4c088938b49e95a72fa62090d1b9b41a60e6ac26a99f17f0b89fe3625",
+                "sha256_in_prefix": "6b23b1d4c088938b49e95a72fa62090d1b9b41a60e6ac26a99f17f0b89fe3625",
+                "size_in_bytes": 73872
+            },
+            {
+                "_path": "bin/genrb",
+                "path_type": "hardlink",
+                "sha256": "445da8eacad902d46682466af35fb263aef7440d40958a25cd0e29aa905da8ce",
+                "sha256_in_prefix": "445da8eacad902d46682466af35fb263aef7440d40958a25cd0e29aa905da8ce",
+                "size_in_bytes": 239712
+            },
+            {
+                "_path": "bin/icu-config",
+                "path_type": "hardlink",
+                "sha256": "47d72c129d8734568bcfcb30687ea41494fa323f1ee115285a571fc665ef195f",
+                "sha256_in_prefix": "a3323c6b5b218123b068bcd852d225285feb06a9d474f6f35fc6242cf3fe582c",
+                "size_in_bytes": 23502
+            },
+            {
+                "_path": "bin/icuexportdata",
+                "path_type": "hardlink",
+                "sha256": "04abfb330b21fbcc0005b92c0f0ba13e60a90e970d9f91b4efbf7fc3f6e68fb0",
+                "sha256_in_prefix": "04abfb330b21fbcc0005b92c0f0ba13e60a90e970d9f91b4efbf7fc3f6e68fb0",
+                "size_in_bytes": 96112
+            },
+            {
+                "_path": "bin/icuinfo",
+                "path_type": "hardlink",
+                "sha256": "761cca00227804447fb1c3fff231319938edffae093f59f6cd4da4c6528e4a7e",
+                "sha256_in_prefix": "761cca00227804447fb1c3fff231319938edffae093f59f6cd4da4c6528e4a7e",
+                "size_in_bytes": 69152
+            },
+            {
+                "_path": "bin/makeconv",
+                "path_type": "hardlink",
+                "sha256": "622db5c0b8ba02c2d92d61a4452698e3c4435eee2fa21017320c24f842567f22",
+                "sha256_in_prefix": "622db5c0b8ba02c2d92d61a4452698e3c4435eee2fa21017320c24f842567f22",
+                "size_in_bytes": 107328
+            },
+            {
+                "_path": "bin/pkgdata",
+                "path_type": "hardlink",
+                "sha256": "364b677718b9a786d4b9098bc8692619e60f467ed411302e02dea40d1f4f62ee",
+                "sha256_in_prefix": "364b677718b9a786d4b9098bc8692619e60f467ed411302e02dea40d1f4f62ee",
+                "size_in_bytes": 105984
+            },
+            {
+                "_path": "etc/conda/test-files/icu/0/de.txt",
+                "path_type": "hardlink",
+                "sha256": "00d4b2dc93e1254c34fec575171bc540774fab20a30832871488dc2c14836114",
+                "sha256_in_prefix": "00d4b2dc93e1254c34fec575171bc540774fab20a30832871488dc2c14836114",
+                "size_in_bytes": 29446
+            },
+            {
+                "_path": "etc/conda/test-files/icu/0/gb-18030-2000.ucm",
+                "path_type": "hardlink",
+                "sha256": "166ad073553d2ecbe22607d10643e1a066c1e69f05f55ef838bf0d172ab15685",
+                "sha256_in_prefix": "166ad073553d2ecbe22607d10643e1a066c1e69f05f55ef838bf0d172ab15685",
+                "size_in_bytes": 672926
+            },
+            {
+                "_path": "etc/conda/test-files/icu/0/test.c",
+                "path_type": "hardlink",
+                "sha256": "593935b686ad3f44b6710d121277f2f6b289e9473c446a7954d6143b467d8785",
+                "sha256_in_prefix": "593935b686ad3f44b6710d121277f2f6b289e9473c446a7954d6143b467d8785",
+                "size_in_bytes": 131
+            },
+            {
+                "_path": "include/unicode/alphaindex.h",
+                "path_type": "hardlink",
+                "sha256": "a3fb15e34131d5c43c8db86005a639b8b6e0ced9f2458410d8e94d61c100338a",
+                "sha256_in_prefix": "a3fb15e34131d5c43c8db86005a639b8b6e0ced9f2458410d8e94d61c100338a",
+                "size_in_bytes": 27067
+            },
+            {
+                "_path": "include/unicode/appendable.h",
+                "path_type": "hardlink",
+                "sha256": "85557f0bf03299aca7328ddb355baaec429b1b4d50186c5f0367df8959b07eb7",
+                "sha256_in_prefix": "85557f0bf03299aca7328ddb355baaec429b1b4d50186c5f0367df8959b07eb7",
+                "size_in_bytes": 8869
+            },
+            {
+                "_path": "include/unicode/basictz.h",
+                "path_type": "hardlink",
+                "sha256": "c2bbbdbd0e332099aab50c8f6461a7c279b0394480a5b0548fb7c2a73d45b713",
+                "sha256_in_prefix": "c2bbbdbd0e332099aab50c8f6461a7c279b0394480a5b0548fb7c2a73d45b713",
+                "size_in_bytes": 10228
+            },
+            {
+                "_path": "include/unicode/brkiter.h",
+                "path_type": "hardlink",
+                "sha256": "96425b73a1bee4d9d177cb865b910a4cc0da89e04e3ad8211165aa73f60f2c04",
+                "sha256_in_prefix": "96425b73a1bee4d9d177cb865b910a4cc0da89e04e3ad8211165aa73f60f2c04",
+                "size_in_bytes": 29294
+            },
+            {
+                "_path": "include/unicode/bytestream.h",
+                "path_type": "hardlink",
+                "sha256": "7cb436fc862c7a14ba005b819737107b1780223951b5ec5703a46653580ef1c7",
+                "sha256_in_prefix": "7cb436fc862c7a14ba005b819737107b1780223951b5ec5703a46653580ef1c7",
+                "size_in_bytes": 12222
+            },
+            {
+                "_path": "include/unicode/bytestrie.h",
+                "path_type": "hardlink",
+                "sha256": "f400f8d4471c52c370186c88ec3ea03b8b9706b2080d04c324ab4c6d3808ecea",
+                "sha256_in_prefix": "f400f8d4471c52c370186c88ec3ea03b8b9706b2080d04c324ab4c6d3808ecea",
+                "size_in_bytes": 21771
+            },
+            {
+                "_path": "include/unicode/bytestriebuilder.h",
+                "path_type": "hardlink",
+                "sha256": "aea5a277cafd10c5369b880083bda4d1150b364db39fa79dbe7aa7019b9571db",
+                "sha256_in_prefix": "aea5a277cafd10c5369b880083bda4d1150b364db39fa79dbe7aa7019b9571db",
+                "size_in_bytes": 7699
+            },
+            {
+                "_path": "include/unicode/calendar.h",
+                "path_type": "hardlink",
+                "sha256": "f401014d134b5ce5de9b453640ab692654f47b6424bf564d997f1b214874daa0",
+                "sha256_in_prefix": "f401014d134b5ce5de9b453640ab692654f47b6424bf564d997f1b214874daa0",
+                "size_in_bytes": 113061
+            },
+            {
+                "_path": "include/unicode/caniter.h",
+                "path_type": "hardlink",
+                "sha256": "a899f1789ba5236df63bbfe48993392f10dbc057a2178cafcf9c4e435badc667",
+                "sha256_in_prefix": "a899f1789ba5236df63bbfe48993392f10dbc057a2178cafcf9c4e435badc667",
+                "size_in_bytes": 7894
+            },
+            {
+                "_path": "include/unicode/casemap.h",
+                "path_type": "hardlink",
+                "sha256": "ce15018c74f49bed22f8d6d599a14f265f29e6331728142f993b0413d3c71f29",
+                "sha256_in_prefix": "ce15018c74f49bed22f8d6d599a14f265f29e6331728142f993b0413d3c71f29",
+                "size_in_bytes": 26027
+            },
+            {
+                "_path": "include/unicode/char16ptr.h",
+                "path_type": "hardlink",
+                "sha256": "786a1ca310b6247e4ba207edfd35a8ea043c07a479e9453c5d910afc489bd3b2",
+                "sha256_in_prefix": "786a1ca310b6247e4ba207edfd35a8ea043c07a479e9453c5d910afc489bd3b2",
+                "size_in_bytes": 11250
+            },
+            {
+                "_path": "include/unicode/chariter.h",
+                "path_type": "hardlink",
+                "sha256": "a04a0244e45be558e7d3df3e25202d4e6c010558bcccda551f32a004e66d8417",
+                "sha256_in_prefix": "a04a0244e45be558e7d3df3e25202d4e6c010558bcccda551f32a004e66d8417",
+                "size_in_bytes": 24408
+            },
+            {
+                "_path": "include/unicode/choicfmt.h",
+                "path_type": "hardlink",
+                "sha256": "e3668a9fb58f87106aec28647b76438ce46c078cb509a2877de72ffd60bc8715",
+                "sha256_in_prefix": "e3668a9fb58f87106aec28647b76438ce46c078cb509a2877de72ffd60bc8715",
+                "size_in_bytes": 24563
+            },
+            {
+                "_path": "include/unicode/coleitr.h",
+                "path_type": "hardlink",
+                "sha256": "0dc8a249570fb75bf6a63239b40096272c9e85e4ac68b7db98cf0b21e854a5eb",
+                "sha256_in_prefix": "0dc8a249570fb75bf6a63239b40096272c9e85e4ac68b7db98cf0b21e854a5eb",
+                "size_in_bytes": 14071
+            },
+            {
+                "_path": "include/unicode/coll.h",
+                "path_type": "hardlink",
+                "sha256": "e55d66b72729447ceacaa72a6342d721ef8c1437a0b8d5e9cdf98d1c02741f55",
+                "sha256_in_prefix": "e55d66b72729447ceacaa72a6342d721ef8c1437a0b8d5e9cdf98d1c02741f55",
+                "size_in_bytes": 60928
+            },
+            {
+                "_path": "include/unicode/compactdecimalformat.h",
+                "path_type": "hardlink",
+                "sha256": "d8c2ea41c5ebdf4ad0a0d012f05b6953c655e4f9f1305a93e51cbb704b7f8b50",
+                "sha256_in_prefix": "d8c2ea41c5ebdf4ad0a0d012f05b6953c655e4f9f1305a93e51cbb704b7f8b50",
+                "size_in_bytes": 7041
+            },
+            {
+                "_path": "include/unicode/curramt.h",
+                "path_type": "hardlink",
+                "sha256": "fd1ade445f57d40a4db4ea209f5a1fa77670861147552521dc3bc51c0da74125",
+                "sha256_in_prefix": "fd1ade445f57d40a4db4ea209f5a1fa77670861147552521dc3bc51c0da74125",
+                "size_in_bytes": 3824
+            },
+            {
+                "_path": "include/unicode/currpinf.h",
+                "path_type": "hardlink",
+                "sha256": "6bdf1611b4bdaa1914ac92a7cd926702da85f06f277f54f09c2bba237ee9fd9f",
+                "sha256_in_prefix": "6bdf1611b4bdaa1914ac92a7cd926702da85f06f277f54f09c2bba237ee9fd9f",
+                "size_in_bytes": 7479
+            },
+            {
+                "_path": "include/unicode/currunit.h",
+                "path_type": "hardlink",
+                "sha256": "44faf80ebc7021931bf149c2635802ea369d459653158f16129ebf2d7e624a39",
+                "sha256_in_prefix": "44faf80ebc7021931bf149c2635802ea369d459653158f16129ebf2d7e624a39",
+                "size_in_bytes": 4166
+            },
+            {
+                "_path": "include/unicode/datefmt.h",
+                "path_type": "hardlink",
+                "sha256": "b246c310fe5bfa60f4f0a566c0295cf5a5dc7006f6a887f478b3e22ee1baa0e2",
+                "sha256_in_prefix": "b246c310fe5bfa60f4f0a566c0295cf5a5dc7006f6a887f478b3e22ee1baa0e2",
+                "size_in_bytes": 42284
+            },
+            {
+                "_path": "include/unicode/dbbi.h",
+                "path_type": "hardlink",
+                "sha256": "e581695e25e5eb36d29444d67efe125a5c59b96d80b69fc590673a4edbc90d82",
+                "sha256_in_prefix": "e581695e25e5eb36d29444d67efe125a5c59b96d80b69fc590673a4edbc90d82",
+                "size_in_bytes": 1223
+            },
+            {
+                "_path": "include/unicode/dcfmtsym.h",
+                "path_type": "hardlink",
+                "sha256": "b67e7a462932cc84ad2483fa5fb55763073868b18daadefdd067f2f3ae16605b",
+                "sha256_in_prefix": "b67e7a462932cc84ad2483fa5fb55763073868b18daadefdd067f2f3ae16605b",
+                "size_in_bytes": 21782
+            },
+            {
+                "_path": "include/unicode/decimfmt.h",
+                "path_type": "hardlink",
+                "sha256": "65ebed77dc174a258ac6a0141e7e2d5552e70b4f5c8adbf5b6b6c8d6d9a9ddc8",
+                "sha256_in_prefix": "65ebed77dc174a258ac6a0141e7e2d5552e70b4f5c8adbf5b6b6c8d6d9a9ddc8",
+                "size_in_bytes": 89552
+            },
+            {
+                "_path": "include/unicode/displayoptions.h",
+                "path_type": "hardlink",
+                "sha256": "f5cd643267e806718c20546d9216e79f7b8ee612c2c68971d0d8e9fe1830a96d",
+                "sha256_in_prefix": "f5cd643267e806718c20546d9216e79f7b8ee612c2c68971d0d8e9fe1830a96d",
+                "size_in_bytes": 7252
+            },
+            {
+                "_path": "include/unicode/docmain.h",
+                "path_type": "hardlink",
+                "sha256": "2c7027e1ca22e1de782202f4762027adeddf14ea70f7f04312d80690d456cb18",
+                "sha256_in_prefix": "2c7027e1ca22e1de782202f4762027adeddf14ea70f7f04312d80690d456cb18",
+                "size_in_bytes": 7839
+            },
+            {
+                "_path": "include/unicode/dtfmtsym.h",
+                "path_type": "hardlink",
+                "sha256": "d110e1c8a806f70237800a27d748a2c68a9322e8a6ab866352d30ff9f1e9fea3",
+                "sha256_in_prefix": "d110e1c8a806f70237800a27d748a2c68a9322e8a6ab866352d30ff9f1e9fea3",
+                "size_in_bytes": 44537
+            },
+            {
+                "_path": "include/unicode/dtintrv.h",
+                "path_type": "hardlink",
+                "sha256": "8f1000fa13bcc252aa72a45234cab3aa28bb474c240f841535a7cdac409c97b6",
+                "sha256_in_prefix": "8f1000fa13bcc252aa72a45234cab3aa28bb474c240f841535a7cdac409c97b6",
+                "size_in_bytes": 3948
+            },
+            {
+                "_path": "include/unicode/dtitvfmt.h",
+                "path_type": "hardlink",
+                "sha256": "8c00a35315cf34bc597107a82eb17662229a5a22d388d578eb5d6095d51c5d8c",
+                "sha256_in_prefix": "8c00a35315cf34bc597107a82eb17662229a5a22d388d578eb5d6095d51c5d8c",
+                "size_in_bytes": 50198
+            },
+            {
+                "_path": "include/unicode/dtitvinf.h",
+                "path_type": "hardlink",
+                "sha256": "8339f482aa51b74c6d72048f601f8e648c31f2b055a3b2206b0751b036363991",
+                "sha256_in_prefix": "8339f482aa51b74c6d72048f601f8e648c31f2b055a3b2206b0751b036363991",
+                "size_in_bytes": 18981
+            },
+            {
+                "_path": "include/unicode/dtptngen.h",
+                "path_type": "hardlink",
+                "sha256": "b9d2844741b06f2779ca665b7eab1b6ab6f43f08b0a6a0fca33c61c982ea3ef8",
+                "sha256_in_prefix": "b9d2844741b06f2779ca665b7eab1b6ab6f43f08b0a6a0fca33c61c982ea3ef8",
+                "size_in_bytes": 30015
+            },
+            {
+                "_path": "include/unicode/dtrule.h",
+                "path_type": "hardlink",
+                "sha256": "55ed2079e84912b88ea304afa10080630a52abbc1283c66f28612b07c80f679c",
+                "sha256_in_prefix": "55ed2079e84912b88ea304afa10080630a52abbc1283c66f28612b07c80f679c",
+                "size_in_bytes": 8864
+            },
+            {
+                "_path": "include/unicode/edits.h",
+                "path_type": "hardlink",
+                "sha256": "b812fe42d72ee5632d710413cbd825c6bb2086969672bb40a1b64c6222a3c66d",
+                "sha256_in_prefix": "b812fe42d72ee5632d710413cbd825c6bb2086969672bb40a1b64c6222a3c66d",
+                "size_in_bytes": 21440
+            },
+            {
+                "_path": "include/unicode/enumset.h",
+                "path_type": "hardlink",
+                "sha256": "b6353fe9c78b1aa896ed6d73cb8308b44afad8d647fa3838cee40059a80bdbcf",
+                "sha256_in_prefix": "b6353fe9c78b1aa896ed6d73cb8308b44afad8d647fa3838cee40059a80bdbcf",
+                "size_in_bytes": 2155
+            },
+            {
+                "_path": "include/unicode/errorcode.h",
+                "path_type": "hardlink",
+                "sha256": "df62cfcdae6471abc2991ba4966fc2a4a039b87424f4f9fe7da0eb5743a82bc9",
+                "sha256_in_prefix": "df62cfcdae6471abc2991ba4966fc2a4a039b87424f4f9fe7da0eb5743a82bc9",
+                "size_in_bytes": 4986
+            },
+            {
+                "_path": "include/unicode/fieldpos.h",
+                "path_type": "hardlink",
+                "sha256": "1cb1abc1d60ab4240157b7aff64301c0ad8ab282db1585ef5d5b0a7c0b6dd2b0",
+                "sha256_in_prefix": "1cb1abc1d60ab4240157b7aff64301c0ad8ab282db1585ef5d5b0a7c0b6dd2b0",
+                "size_in_bytes": 8896
+            },
+            {
+                "_path": "include/unicode/filteredbrk.h",
+                "path_type": "hardlink",
+                "sha256": "945a4366e5a11fd17ff77a4c325dd26df4fb02eb4c3b71d67b468843271938fc",
+                "sha256_in_prefix": "945a4366e5a11fd17ff77a4c325dd26df4fb02eb4c3b71d67b468843271938fc",
+                "size_in_bytes": 5501
+            },
+            {
+                "_path": "include/unicode/fmtable.h",
+                "path_type": "hardlink",
+                "sha256": "bcdece58e392f298f069bfe189fe31dbce9d987ff87c31b9ad3f15e250ab3be9",
+                "sha256_in_prefix": "bcdece58e392f298f069bfe189fe31dbce9d987ff87c31b9ad3f15e250ab3be9",
+                "size_in_bytes": 24945
+            },
+            {
+                "_path": "include/unicode/format.h",
+                "path_type": "hardlink",
+                "sha256": "7a07d51942b9c844870b5aecfe0db107b3c686ce5328294b2ea3221bc9c1385a",
+                "sha256_in_prefix": "7a07d51942b9c844870b5aecfe0db107b3c686ce5328294b2ea3221bc9c1385a",
+                "size_in_bytes": 13083
+            },
+            {
+                "_path": "include/unicode/formattednumber.h",
+                "path_type": "hardlink",
+                "sha256": "737661765917c8434b6a186c00290a87897b7ad11682d8edf77ba0923ecff557",
+                "sha256_in_prefix": "737661765917c8434b6a186c00290a87897b7ad11682d8edf77ba0923ecff557",
+                "size_in_bytes": 6403
+            },
+            {
+                "_path": "include/unicode/formattedvalue.h",
+                "path_type": "hardlink",
+                "sha256": "33c0e70172c87d3e1dcb3d656c08f23efd927d96d19d1c4f7264a757f0a5e238",
+                "sha256_in_prefix": "33c0e70172c87d3e1dcb3d656c08f23efd927d96d19d1c4f7264a757f0a5e238",
+                "size_in_bytes": 9987
+            },
+            {
+                "_path": "include/unicode/fpositer.h",
+                "path_type": "hardlink",
+                "sha256": "d6d7ad9ac5cce345c5f611bad6807eca4b622bf88109b3fb81c26c42a5b02d25",
+                "sha256_in_prefix": "d6d7ad9ac5cce345c5f611bad6807eca4b622bf88109b3fb81c26c42a5b02d25",
+                "size_in_bytes": 3103
+            },
+            {
+                "_path": "include/unicode/gender.h",
+                "path_type": "hardlink",
+                "sha256": "60023d302e5204cbd934e216730278e91468bd20694045c5136d5d7f2420d519",
+                "sha256_in_prefix": "60023d302e5204cbd934e216730278e91468bd20694045c5136d5d7f2420d519",
+                "size_in_bytes": 3426
+            },
+            {
+                "_path": "include/unicode/gregocal.h",
+                "path_type": "hardlink",
+                "sha256": "57fd2c3d5146530c9e36f0d85df4da7d8e236ccde0afe1172a39d65a09c56219",
+                "sha256_in_prefix": "57fd2c3d5146530c9e36f0d85df4da7d8e236ccde0afe1172a39d65a09c56219",
+                "size_in_bytes": 30770
+            },
+            {
+                "_path": "include/unicode/icudataver.h",
+                "path_type": "hardlink",
+                "sha256": "5b127ee0c08b297cc97db14da06f9f52ab119e54c6fcc8732c89ff50d0e69ae8",
+                "sha256_in_prefix": "5b127ee0c08b297cc97db14da06f9f52ab119e54c6fcc8732c89ff50d0e69ae8",
+                "size_in_bytes": 1049
+            },
+            {
+                "_path": "include/unicode/icuplug.h",
+                "path_type": "hardlink",
+                "sha256": "ad242b1bc97dc8a27f4f05697154ba2ef912defe674971e4f0df20bf45a3e2a3",
+                "sha256_in_prefix": "ad242b1bc97dc8a27f4f05697154ba2ef912defe674971e4f0df20bf45a3e2a3",
+                "size_in_bytes": 12456
+            },
+            {
+                "_path": "include/unicode/idna.h",
+                "path_type": "hardlink",
+                "sha256": "b99c2adddcb785155f6ea1a682cf244eed7029fea160decec5029de76e8bf24a",
+                "sha256_in_prefix": "b99c2adddcb785155f6ea1a682cf244eed7029fea160decec5029de76e8bf24a",
+                "size_in_bytes": 13363
+            },
+            {
+                "_path": "include/unicode/listformatter.h",
+                "path_type": "hardlink",
+                "sha256": "0c4d621f5f7b30b38f5d932f404305f55668836b89372a2d5664aafc004a48d1",
+                "sha256_in_prefix": "0c4d621f5f7b30b38f5d932f404305f55668836b89372a2d5664aafc004a48d1",
+                "size_in_bytes": 8799
+            },
+            {
+                "_path": "include/unicode/localebuilder.h",
+                "path_type": "hardlink",
+                "sha256": "e9c9714d0eb3efa11b6f09da85d40c69b06a2ee5ca06e6c3ec359368ed3867bf",
+                "sha256_in_prefix": "e9c9714d0eb3efa11b6f09da85d40c69b06a2ee5ca06e6c3ec359368ed3867bf",
+                "size_in_bytes": 11551
+            },
+            {
+                "_path": "include/unicode/localematcher.h",
+                "path_type": "hardlink",
+                "sha256": "71b210fe5b57668639e0f98eded53256d892b14017e1fd9921d8f3e490a775a3",
+                "sha256_in_prefix": "71b210fe5b57668639e0f98eded53256d892b14017e1fd9921d8f3e490a775a3",
+                "size_in_bytes": 28055
+            },
+            {
+                "_path": "include/unicode/localpointer.h",
+                "path_type": "hardlink",
+                "sha256": "1bd0a9dbb81d396e44901947aa8f62c8982b498e493affe41bb788c32a7ffba3",
+                "sha256_in_prefix": "1bd0a9dbb81d396e44901947aa8f62c8982b498e493affe41bb788c32a7ffba3",
+                "size_in_bytes": 20159
+            },
+            {
+                "_path": "include/unicode/locdspnm.h",
+                "path_type": "hardlink",
+                "sha256": "fef427953f0183324218d159cfecb8db982d23dc024d146e137641e3315b3e3c",
+                "sha256_in_prefix": "fef427953f0183324218d159cfecb8db982d23dc024d146e137641e3315b3e3c",
+                "size_in_bytes": 7642
+            },
+            {
+                "_path": "include/unicode/locid.h",
+                "path_type": "hardlink",
+                "sha256": "c7fa06d69bfebddcc7e8f9b013ac893559de2911733483a67815660e542d824b",
+                "sha256_in_prefix": "c7fa06d69bfebddcc7e8f9b013ac893559de2911733483a67815660e542d824b",
+                "size_in_bytes": 55968
+            },
+            {
+                "_path": "include/unicode/measfmt.h",
+                "path_type": "hardlink",
+                "sha256": "57cd5e67808ae3c762b8232a84dc14d6dfb49a0acaa1562e7df0d0b306df971a",
+                "sha256_in_prefix": "57cd5e67808ae3c762b8232a84dc14d6dfb49a0acaa1562e7df0d0b306df971a",
+                "size_in_bytes": 11688
+            },
+            {
+                "_path": "include/unicode/measunit.h",
+                "path_type": "hardlink",
+                "sha256": "a348189eb3c2c536efec0aa86ad81a412c4c6a6498a605ef525cd32e99ffc65c",
+                "sha256_in_prefix": "a348189eb3c2c536efec0aa86ad81a412c4c6a6498a605ef525cd32e99ffc65c",
+                "size_in_bytes": 138477
+            },
+            {
+                "_path": "include/unicode/measure.h",
+                "path_type": "hardlink",
+                "sha256": "6c757cfb6896d88844a133aa2f438dcb0ce74c91b0cd4092afb196e2862886b6",
+                "sha256_in_prefix": "6c757cfb6896d88844a133aa2f438dcb0ce74c91b0cd4092afb196e2862886b6",
+                "size_in_bytes": 4738
+            },
+            {
+                "_path": "include/unicode/messageformat2.h",
+                "path_type": "hardlink",
+                "sha256": "57567df1ac56d8abca5bf5fba5d77924ab1ad63ce6c272d42b6db5d4eff9b664",
+                "sha256_in_prefix": "57567df1ac56d8abca5bf5fba5d77924ab1ad63ce6c272d42b6db5d4eff9b664",
+                "size_in_bytes": 26102
+            },
+            {
+                "_path": "include/unicode/messageformat2_arguments.h",
+                "path_type": "hardlink",
+                "sha256": "70443776dd8a44c2512ba9faaaa9d84e651c4459de3f201b01bbde0a892bb59a",
+                "sha256_in_prefix": "70443776dd8a44c2512ba9faaaa9d84e651c4459de3f201b01bbde0a892bb59a",
+                "size_in_bytes": 3936
+            },
+            {
+                "_path": "include/unicode/messageformat2_data_model.h",
+                "path_type": "hardlink",
+                "sha256": "da7e9768af10f3d9236676887faed9fe4a232aac75a6105d33a437ea689a9211",
+                "sha256_in_prefix": "da7e9768af10f3d9236676887faed9fe4a232aac75a6105d33a437ea689a9211",
+                "size_in_bytes": 99089
+            },
+            {
+                "_path": "include/unicode/messageformat2_data_model_names.h",
+                "path_type": "hardlink",
+                "sha256": "bb0a47f78c1561ba3613556b32e11ce3fb922109cc20a2ab5598588e0edcf3f7",
+                "sha256_in_prefix": "bb0a47f78c1561ba3613556b32e11ce3fb922109cc20a2ab5598588e0edcf3f7",
+                "size_in_bytes": 784
+            },
+            {
+                "_path": "include/unicode/messageformat2_formattable.h",
+                "path_type": "hardlink",
+                "sha256": "4c0cd1bdf3cb07ba93e9aeee0cc2df13a84a842aeeedae9e092ff75572954407",
+                "sha256_in_prefix": "4c0cd1bdf3cb07ba93e9aeee0cc2df13a84a842aeeedae9e092ff75572954407",
+                "size_in_bytes": 27800
+            },
+            {
+                "_path": "include/unicode/messageformat2_function_registry.h",
+                "path_type": "hardlink",
+                "sha256": "5d58f7b32549cafc06937d9bf1d1e8bfcfa8bd4f1288e993c77cedb51600f431",
+                "sha256_in_prefix": "5d58f7b32549cafc06937d9bf1d1e8bfcfa8bd4f1288e993c77cedb51600f431",
+                "size_in_bytes": 26197
+            },
+            {
+                "_path": "include/unicode/messagepattern.h",
+                "path_type": "hardlink",
+                "sha256": "bde98a2499de0d4662ed5145ab78df46d98a9794ecb2ae971e33d94b5ea4d152",
+                "sha256_in_prefix": "bde98a2499de0d4662ed5145ab78df46d98a9794ecb2ae971e33d94b5ea4d152",
+                "size_in_bytes": 34873
+            },
+            {
+                "_path": "include/unicode/msgfmt.h",
+                "path_type": "hardlink",
+                "sha256": "1cdc1ceebb242eb02e552a3922f5c9eb849c1dd11f1fd7530051fde9e9bff500",
+                "sha256_in_prefix": "1cdc1ceebb242eb02e552a3922f5c9eb849c1dd11f1fd7530051fde9e9bff500",
+                "size_in_bytes": 46016
+            },
+            {
+                "_path": "include/unicode/normalizer2.h",
+                "path_type": "hardlink",
+                "sha256": "6b09861e17862c1c221009ad361eaf11907e325b2c5febcb903be5961af874d5",
+                "sha256_in_prefix": "6b09861e17862c1c221009ad361eaf11907e325b2c5febcb903be5961af874d5",
+                "size_in_bytes": 35702
+            },
+            {
+                "_path": "include/unicode/normlzr.h",
+                "path_type": "hardlink",
+                "sha256": "b9631172d3d7977ecb5785cd0a4edce4987becc342b6e6f712e4a51e3d6dfdc4",
+                "sha256_in_prefix": "b9631172d3d7977ecb5785cd0a4edce4987becc342b6e6f712e4a51e3d6dfdc4",
+                "size_in_bytes": 31593
+            },
+            {
+                "_path": "include/unicode/nounit.h",
+                "path_type": "hardlink",
+                "sha256": "1451bb22dd6e00ee945dc26740cf2714672f04563077c5cb8560d33d40ce57bf",
+                "sha256_in_prefix": "1451bb22dd6e00ee945dc26740cf2714672f04563077c5cb8560d33d40ce57bf",
+                "size_in_bytes": 2294
+            },
+            {
+                "_path": "include/unicode/numberformatter.h",
+                "path_type": "hardlink",
+                "sha256": "b978d21b323997b8ecf76cad869e639d8c719efa0f9e70ea10b986d1b59e600e",
+                "sha256_in_prefix": "b978d21b323997b8ecf76cad869e639d8c719efa0f9e70ea10b986d1b59e600e",
+                "size_in_bytes": 92898
+            },
+            {
+                "_path": "include/unicode/numberrangeformatter.h",
+                "path_type": "hardlink",
+                "sha256": "bef3632c29082d650dc5e87ef1265da62ea1fe5fcb97c0798f7e486513818d33",
+                "sha256_in_prefix": "bef3632c29082d650dc5e87ef1265da62ea1fe5fcb97c0798f7e486513818d33",
+                "size_in_bytes": 26294
+            },
+            {
+                "_path": "include/unicode/numfmt.h",
+                "path_type": "hardlink",
+                "sha256": "c0a19ea7e8082f5321ee5a5b21dbbfa9826600072dbf22876511825306a36b13",
+                "sha256_in_prefix": "c0a19ea7e8082f5321ee5a5b21dbbfa9826600072dbf22876511825306a36b13",
+                "size_in_bytes": 51249
+            },
+            {
+                "_path": "include/unicode/numsys.h",
+                "path_type": "hardlink",
+                "sha256": "1ddf0e494c432adb08576763769d6771ae222312455e2c5f1b82f856d6aa4a76",
+                "sha256_in_prefix": "1ddf0e494c432adb08576763769d6771ae222312455e2c5f1b82f856d6aa4a76",
+                "size_in_bytes": 7397
+            },
+            {
+                "_path": "include/unicode/parseerr.h",
+                "path_type": "hardlink",
+                "sha256": "85336d61449740ae90a0c2c36cfd671e0aa3200c92d94e07afc3e82aacb19b35",
+                "sha256_in_prefix": "85336d61449740ae90a0c2c36cfd671e0aa3200c92d94e07afc3e82aacb19b35",
+                "size_in_bytes": 3155
+            },
+            {
+                "_path": "include/unicode/parsepos.h",
+                "path_type": "hardlink",
+                "sha256": "d02d0202ebdba872b0907cbd0373b4cc5cdc95e0c834763720fa4f754a5d1497",
+                "sha256_in_prefix": "d02d0202ebdba872b0907cbd0373b4cc5cdc95e0c834763720fa4f754a5d1497",
+                "size_in_bytes": 5723
+            },
+            {
+                "_path": "include/unicode/platform.h",
+                "path_type": "hardlink",
+                "sha256": "30f2ca2f454d76875942ead588175ab93bb3abdca53766f39ef2620a3a67f904",
+                "sha256_in_prefix": "30f2ca2f454d76875942ead588175ab93bb3abdca53766f39ef2620a3a67f904",
+                "size_in_bytes": 29302
+            },
+            {
+                "_path": "include/unicode/plurfmt.h",
+                "path_type": "hardlink",
+                "sha256": "f4b235aac6e214c7844305c385e0aa7c9aca3fcffbb008976ed36d5a663578b7",
+                "sha256_in_prefix": "f4b235aac6e214c7844305c385e0aa7c9aca3fcffbb008976ed36d5a663578b7",
+                "size_in_bytes": 26126
+            },
+            {
+                "_path": "include/unicode/plurrule.h",
+                "path_type": "hardlink",
+                "sha256": "cdfa432b21be9e868e0c253f9ce738b3fcaf70f35e2841fa972095562ae094f9",
+                "sha256_in_prefix": "cdfa432b21be9e868e0c253f9ce738b3fcaf70f35e2841fa972095562ae094f9",
+                "size_in_bytes": 21128
+            },
+            {
+                "_path": "include/unicode/ptypes.h",
+                "path_type": "hardlink",
+                "sha256": "38d6cb8bfd4fa9a86ed741e373a1a4198521183bac55329a518ff1e28ab91be7",
+                "sha256_in_prefix": "38d6cb8bfd4fa9a86ed741e373a1a4198521183bac55329a518ff1e28ab91be7",
+                "size_in_bytes": 2211
+            },
+            {
+                "_path": "include/unicode/putil.h",
+                "path_type": "hardlink",
+                "sha256": "2583f4ea86136be8366527c79121721d4f917ed4b21137667333249ff83b1fad",
+                "sha256_in_prefix": "2583f4ea86136be8366527c79121721d4f917ed4b21137667333249ff83b1fad",
+                "size_in_bytes": 6471
+            },
+            {
+                "_path": "include/unicode/rbbi.h",
+                "path_type": "hardlink",
+                "sha256": "caea304a2f568e090c7d1a32483d26b575a2f59d120a9f2e6f5506c40e0ca57c",
+                "sha256_in_prefix": "caea304a2f568e090c7d1a32483d26b575a2f59d120a9f2e6f5506c40e0ca57c",
+                "size_in_bytes": 32885
+            },
+            {
+                "_path": "include/unicode/rbnf.h",
+                "path_type": "hardlink",
+                "sha256": "2b877d33a3acab1543b4cd73176ec3d9322c9e59920394e1e4f02aa8d099e1b8",
+                "sha256_in_prefix": "2b877d33a3acab1543b4cd73176ec3d9322c9e59920394e1e4f02aa8d099e1b8",
+                "size_in_bytes": 58717
+            },
+            {
+                "_path": "include/unicode/rbtz.h",
+                "path_type": "hardlink",
+                "sha256": "5c573e628c053395fe84049a08a13e5f961c433022bb31eb8a8010603a207f6b",
+                "sha256_in_prefix": "5c573e628c053395fe84049a08a13e5f961c433022bb31eb8a8010603a207f6b",
+                "size_in_bytes": 16123
+            },
+            {
+                "_path": "include/unicode/regex.h",
+                "path_type": "hardlink",
+                "sha256": "0684d6723b84ca8fd44bb35329a28b73e4919006d56155a77408d7ba00abdd25",
+                "sha256_in_prefix": "0684d6723b84ca8fd44bb35329a28b73e4919006d56155a77408d7ba00abdd25",
+                "size_in_bytes": 85847
+            },
+            {
+                "_path": "include/unicode/region.h",
+                "path_type": "hardlink",
+                "sha256": "49caadba94d869ce3cc78e6a47d5270ab2751d95088aeea2522d136796e02465",
+                "sha256_in_prefix": "49caadba94d869ce3cc78e6a47d5270ab2751d95088aeea2522d136796e02465",
+                "size_in_bytes": 9417
+            },
+            {
+                "_path": "include/unicode/reldatefmt.h",
+                "path_type": "hardlink",
+                "sha256": "e64a8bc6a0569f834fb568e3ec22bcb7c8e0b4bf1973b884ca132ad14cc9fd5c",
+                "sha256_in_prefix": "e64a8bc6a0569f834fb568e3ec22bcb7c8e0b4bf1973b884ca132ad14cc9fd5c",
+                "size_in_bytes": 23231
+            },
+            {
+                "_path": "include/unicode/rep.h",
+                "path_type": "hardlink",
+                "sha256": "6645d1ddc42feefeb2442c920dc9bdd5b21af85e28c6f146d5dce0a3dd87e283",
+                "sha256_in_prefix": "6645d1ddc42feefeb2442c920dc9bdd5b21af85e28c6f146d5dce0a3dd87e283",
+                "size_in_bytes": 9556
+            },
+            {
+                "_path": "include/unicode/resbund.h",
+                "path_type": "hardlink",
+                "sha256": "061f95e7c5f00f15bd92b734f15584430ebb15d25d1e34e6d3a8bf5eb75182ce",
+                "sha256_in_prefix": "061f95e7c5f00f15bd92b734f15584430ebb15d25d1e34e6d3a8bf5eb75182ce",
+                "size_in_bytes": 18551
+            },
+            {
+                "_path": "include/unicode/schriter.h",
+                "path_type": "hardlink",
+                "sha256": "4863980458c8d262bd9b83e7640c05005dc966c67244ee0f2fd7e2cf4cecd3b9",
+                "sha256_in_prefix": "4863980458c8d262bd9b83e7640c05005dc966c67244ee0f2fd7e2cf4cecd3b9",
+                "size_in_bytes": 6245
+            },
+            {
+                "_path": "include/unicode/scientificnumberformatter.h",
+                "path_type": "hardlink",
+                "sha256": "72b42cde8149d05439510be75ceaa74f71c37a6d07d847fc0561b392bf51864f",
+                "sha256_in_prefix": "72b42cde8149d05439510be75ceaa74f71c37a6d07d847fc0561b392bf51864f",
+                "size_in_bytes": 6598
+            },
+            {
+                "_path": "include/unicode/search.h",
+                "path_type": "hardlink",
+                "sha256": "3239eea2abd89c0d7cd0055c24b94d2f91a50afe03929b4ffa3f4e68cf5141b2",
+                "sha256_in_prefix": "3239eea2abd89c0d7cd0055c24b94d2f91a50afe03929b4ffa3f4e68cf5141b2",
+                "size_in_bytes": 22640
+            },
+            {
+                "_path": "include/unicode/selfmt.h",
+                "path_type": "hardlink",
+                "sha256": "be0ec4c9c2008be01b0e735c1d9dcc37ffa6874752c108e79bced0b1fcf4b432",
+                "sha256_in_prefix": "be0ec4c9c2008be01b0e735c1d9dcc37ffa6874752c108e79bced0b1fcf4b432",
+                "size_in_bytes": 14691
+            },
+            {
+                "_path": "include/unicode/simpleformatter.h",
+                "path_type": "hardlink",
+                "sha256": "f4f43e5d7f09f2de0671a7a65c7a4406547ba9b5ba1887216e9fb54204425604",
+                "sha256_in_prefix": "f4f43e5d7f09f2de0671a7a65c7a4406547ba9b5ba1887216e9fb54204425604",
+                "size_in_bytes": 13173
+            },
+            {
+                "_path": "include/unicode/simplenumberformatter.h",
+                "path_type": "hardlink",
+                "sha256": "5989ac246508781328c21c265abf895add71fd641572a99f0cd3652bb206ee8c",
+                "sha256_in_prefix": "5989ac246508781328c21c265abf895add71fd641572a99f0cd3652bb206ee8c",
+                "size_in_bytes": 9083
+            },
+            {
+                "_path": "include/unicode/simpletz.h",
+                "path_type": "hardlink",
+                "sha256": "48caca80de435fd3057409495fe11e7c00cbd732b6ca90ca72bd7fc17c9754ec",
+                "sha256_in_prefix": "48caca80de435fd3057409495fe11e7c00cbd732b6ca90ca72bd7fc17c9754ec",
+                "size_in_bytes": 46716
+            },
+            {
+                "_path": "include/unicode/smpdtfmt.h",
+                "path_type": "hardlink",
+                "sha256": "0d8f4d9b8b73b9415f2aa145256d370d3e0b19be724676f5be33873b717b4785",
+                "sha256_in_prefix": "0d8f4d9b8b73b9415f2aa145256d370d3e0b19be724676f5be33873b717b4785",
+                "size_in_bytes": 59067
+            },
+            {
+                "_path": "include/unicode/sortkey.h",
+                "path_type": "hardlink",
+                "sha256": "bc5f5fb8a5d9900f0026c6b6025ec46cee3bf3744dd2c300463e0fcf195ed87f",
+                "sha256_in_prefix": "bc5f5fb8a5d9900f0026c6b6025ec46cee3bf3744dd2c300463e0fcf195ed87f",
+                "size_in_bytes": 11396
+            },
+            {
+                "_path": "include/unicode/std_string.h",
+                "path_type": "hardlink",
+                "sha256": "2f5197b3e654925b3aeddae520a362f2544dd95242c140d3cf32b67ca83f6489",
+                "sha256_in_prefix": "2f5197b3e654925b3aeddae520a362f2544dd95242c140d3cf32b67ca83f6489",
+                "size_in_bytes": 1076
+            },
+            {
+                "_path": "include/unicode/strenum.h",
+                "path_type": "hardlink",
+                "sha256": "50b1c3ef5da20b21c826ff0b27317b9c5a19a04dfeca4fe4b4bcd76bd4677666",
+                "sha256_in_prefix": "50b1c3ef5da20b21c826ff0b27317b9c5a19a04dfeca4fe4b4bcd76bd4677666",
+                "size_in_bytes": 10270
+            },
+            {
+                "_path": "include/unicode/stringoptions.h",
+                "path_type": "hardlink",
+                "sha256": "931533a849801ebb07e324f877f9e5d65c16b782d708d678f4918bf7fa206908",
+                "sha256_in_prefix": "931533a849801ebb07e324f877f9e5d65c16b782d708d678f4918bf7fa206908",
+                "size_in_bytes": 5926
+            },
+            {
+                "_path": "include/unicode/stringpiece.h",
+                "path_type": "hardlink",
+                "sha256": "8641910f18ee64cad2391643a8b6ca56eae55d92bac3dc68f90f2b2130345088",
+                "sha256_in_prefix": "8641910f18ee64cad2391643a8b6ca56eae55d92bac3dc68f90f2b2130345088",
+                "size_in_bytes": 10685
+            },
+            {
+                "_path": "include/unicode/stringtriebuilder.h",
+                "path_type": "hardlink",
+                "sha256": "fb0aa6e3809b53ef242cfcaa5917bf4ea171570c376101d27b743a33a5120293",
+                "sha256_in_prefix": "fb0aa6e3809b53ef242cfcaa5917bf4ea171570c376101d27b743a33a5120293",
+                "size_in_bytes": 16112
+            },
+            {
+                "_path": "include/unicode/stsearch.h",
+                "path_type": "hardlink",
+                "sha256": "6e0a6826cbf49dc1eef0d396295d711e34fac4d691534a24e9982370933af6ca",
+                "sha256_in_prefix": "6e0a6826cbf49dc1eef0d396295d711e34fac4d691534a24e9982370933af6ca",
+                "size_in_bytes": 21870
+            },
+            {
+                "_path": "include/unicode/symtable.h",
+                "path_type": "hardlink",
+                "sha256": "f72e286b1127287b754ea1f440a7a8877998507d09dbbc3f131a965ee22e0e05",
+                "sha256_in_prefix": "f72e286b1127287b754ea1f440a7a8877998507d09dbbc3f131a965ee22e0e05",
+                "size_in_bytes": 4763
+            },
+            {
+                "_path": "include/unicode/tblcoll.h",
+                "path_type": "hardlink",
+                "sha256": "e4f8c44d901460e0eef3844c3599271a30cf1ea36a568bfa2e5c490a61a4a8ac",
+                "sha256_in_prefix": "e4f8c44d901460e0eef3844c3599271a30cf1ea36a568bfa2e5c490a61a4a8ac",
+                "size_in_bytes": 39679
+            },
+            {
+                "_path": "include/unicode/timezone.h",
+                "path_type": "hardlink",
+                "sha256": "2a5760d97366aa6a8277e56c6edde645bbd56e011557c88906ec3e6bdadb5393",
+                "sha256_in_prefix": "2a5760d97366aa6a8277e56c6edde645bbd56e011557c88906ec3e6bdadb5393",
+                "size_in_bytes": 46808
+            },
+            {
+                "_path": "include/unicode/tmunit.h",
+                "path_type": "hardlink",
+                "sha256": "8d8c7928483fdcdd49f4c36df408f92c0f0619e6f09797277f1f3c16d03ba1b7",
+                "sha256_in_prefix": "8d8c7928483fdcdd49f4c36df408f92c0f0619e6f09797277f1f3c16d03ba1b7",
+                "size_in_bytes": 3452
+            },
+            {
+                "_path": "include/unicode/tmutamt.h",
+                "path_type": "hardlink",
+                "sha256": "6b5e608c55395618ffa4d715af802d73a53af7db88103aa2e575f16041c53cc4",
+                "sha256_in_prefix": "6b5e608c55395618ffa4d715af802d73a53af7db88103aa2e575f16041c53cc4",
+                "size_in_bytes": 5019
+            },
+            {
+                "_path": "include/unicode/tmutfmt.h",
+                "path_type": "hardlink",
+                "sha256": "b6505fa5bc73679994da3a8cc0a56f2d2214674ace9f3495ddf547fc2b5fce12",
+                "sha256_in_prefix": "b6505fa5bc73679994da3a8cc0a56f2d2214674ace9f3495ddf547fc2b5fce12",
+                "size_in_bytes": 7594
+            },
+            {
+                "_path": "include/unicode/translit.h",
+                "path_type": "hardlink",
+                "sha256": "5b58fd108581782d004e46edd81882fb42c496db545c543f1a05f420f48ecec8",
+                "sha256_in_prefix": "5b58fd108581782d004e46edd81882fb42c496db545c543f1a05f420f48ecec8",
+                "size_in_bytes": 67155
+            },
+            {
+                "_path": "include/unicode/tzfmt.h",
+                "path_type": "hardlink",
+                "sha256": "7f23c03309d4efa1b5ac2a1f8cd4f9b3c394255e1d2735007388184f57c229a7",
+                "sha256_in_prefix": "7f23c03309d4efa1b5ac2a1f8cd4f9b3c394255e1d2735007388184f57c229a7",
+                "size_in_bytes": 45679
+            },
+            {
+                "_path": "include/unicode/tznames.h",
+                "path_type": "hardlink",
+                "sha256": "5d05deb9e5f403a4fc2d30c0d72941485245a7680cdfb862bd1ff57eb7a503a4",
+                "sha256_in_prefix": "5d05deb9e5f403a4fc2d30c0d72941485245a7680cdfb862bd1ff57eb7a503a4",
+                "size_in_bytes": 17297
+            },
+            {
+                "_path": "include/unicode/tzrule.h",
+                "path_type": "hardlink",
+                "sha256": "999747ab299f959603c295f8a6708c1f6b39906ad9631a5b7d8e2afdd7dcd38d",
+                "sha256_in_prefix": "999747ab299f959603c295f8a6708c1f6b39906ad9631a5b7d8e2afdd7dcd38d",
+                "size_in_bytes": 35646
+            },
+            {
+                "_path": "include/unicode/tztrans.h",
+                "path_type": "hardlink",
+                "sha256": "dfc1367805e62e85a13494b3ca77d0d899f332e5d739f020b482dd64f023c92a",
+                "sha256_in_prefix": "dfc1367805e62e85a13494b3ca77d0d899f332e5d739f020b482dd64f023c92a",
+                "size_in_bytes": 6258
+            },
+            {
+                "_path": "include/unicode/ubidi.h",
+                "path_type": "hardlink",
+                "sha256": "ea8bf13458735dee8695e7099383b02a6ccd6382296c5bc7ef4b5f96ca722517",
+                "sha256_in_prefix": "ea8bf13458735dee8695e7099383b02a6ccd6382296c5bc7ef4b5f96ca722517",
+                "size_in_bytes": 97307
+            },
+            {
+                "_path": "include/unicode/ubiditransform.h",
+                "path_type": "hardlink",
+                "sha256": "a447338adc4b448fc6a6daa7a771d646b4dea95aff5c10f2711aacaa21587533",
+                "sha256_in_prefix": "a447338adc4b448fc6a6daa7a771d646b4dea95aff5c10f2711aacaa21587533",
+                "size_in_bytes": 13010
+            },
+            {
+                "_path": "include/unicode/ubrk.h",
+                "path_type": "hardlink",
+                "sha256": "6a7a58fc8241c7d50c0022bc34ba3cab088e35b0cf54eef466cbdb664cedc57b",
+                "sha256_in_prefix": "6a7a58fc8241c7d50c0022bc34ba3cab088e35b0cf54eef466cbdb664cedc57b",
+                "size_in_bytes": 25059
+            },
+            {
+                "_path": "include/unicode/ucal.h",
+                "path_type": "hardlink",
+                "sha256": "bfaf93471662a12c3b619b5c676fa5cf2d734c496c70a3a1e30b151efc5ea8fb",
+                "sha256_in_prefix": "bfaf93471662a12c3b619b5c676fa5cf2d734c496c70a3a1e30b151efc5ea8fb",
+                "size_in_bytes": 65489
+            },
+            {
+                "_path": "include/unicode/ucasemap.h",
+                "path_type": "hardlink",
+                "sha256": "47c335f26f0642e38b9bb7924e062c60de33c2b97b1ca735be5d4fb8aa0ee54b",
+                "sha256_in_prefix": "47c335f26f0642e38b9bb7924e062c60de33c2b97b1ca735be5d4fb8aa0ee54b",
+                "size_in_bytes": 15665
+            },
+            {
+                "_path": "include/unicode/ucat.h",
+                "path_type": "hardlink",
+                "sha256": "52988167d6a0e1bf6647f7fffb2c0e2d85dbc8918159170678f72e8994d1228c",
+                "sha256_in_prefix": "52988167d6a0e1bf6647f7fffb2c0e2d85dbc8918159170678f72e8994d1228c",
+                "size_in_bytes": 5542
+            },
+            {
+                "_path": "include/unicode/uchar.h",
+                "path_type": "hardlink",
+                "sha256": "78e675972325a14296971ffa89a12667ac55ee3f8753d4414cad27526d7c7983",
+                "sha256_in_prefix": "78e675972325a14296971ffa89a12667ac55ee3f8753d4414cad27526d7c7983",
+                "size_in_bytes": 157352
+            },
+            {
+                "_path": "include/unicode/ucharstrie.h",
+                "path_type": "hardlink",
+                "sha256": "51936e3f0d049d6cb90b23c9ba8ace3f667e4a6c73c686faa1ab43390ccf477d",
+                "sha256_in_prefix": "51936e3f0d049d6cb90b23c9ba8ace3f667e4a6c73c686faa1ab43390ccf477d",
+                "size_in_bytes": 23654
+            },
+            {
+                "_path": "include/unicode/ucharstriebuilder.h",
+                "path_type": "hardlink",
+                "sha256": "d315ed6df9c0a08c731341afb31b12702280f81740d1a2f83b4a7722eb74bec5",
+                "sha256_in_prefix": "d315ed6df9c0a08c731341afb31b12702280f81740d1a2f83b4a7722eb74bec5",
+                "size_in_bytes": 7823
+            },
+            {
+                "_path": "include/unicode/uchriter.h",
+                "path_type": "hardlink",
+                "sha256": "e90d3b90d95e7a0d431a4a9012c716aeb0e05d57f21476291a7162cf13b0c537",
+                "sha256_in_prefix": "e90d3b90d95e7a0d431a4a9012c716aeb0e05d57f21476291a7162cf13b0c537",
+                "size_in_bytes": 13621
+            },
+            {
+                "_path": "include/unicode/uclean.h",
+                "path_type": "hardlink",
+                "sha256": "aa830039beacbb53f782a5b7f41972942f63cb01b02d38c6540288af76141128",
+                "sha256_in_prefix": "aa830039beacbb53f782a5b7f41972942f63cb01b02d38c6540288af76141128",
+                "size_in_bytes": 11386
+            },
+            {
+                "_path": "include/unicode/ucnv.h",
+                "path_type": "hardlink",
+                "sha256": "69d0b8ad7c111db4d11b894ed54dbb12013a154df9fcbbf76135549282aec6cd",
+                "sha256_in_prefix": "69d0b8ad7c111db4d11b894ed54dbb12013a154df9fcbbf76135549282aec6cd",
+                "size_in_bytes": 85348
+            },
+            {
+                "_path": "include/unicode/ucnv_cb.h",
+                "path_type": "hardlink",
+                "sha256": "ecac71191cbd4574ddcc7e7fb88f514af6ccc0271524819eff57bfc3ce082ea7",
+                "sha256_in_prefix": "ecac71191cbd4574ddcc7e7fb88f514af6ccc0271524819eff57bfc3ce082ea7",
+                "size_in_bytes": 6742
+            },
+            {
+                "_path": "include/unicode/ucnv_err.h",
+                "path_type": "hardlink",
+                "sha256": "b9b5001cfdd9cde9df391b7ec350816c8d266a325ee8423a45a0266b5030181d",
+                "sha256_in_prefix": "b9b5001cfdd9cde9df391b7ec350816c8d266a325ee8423a45a0266b5030181d",
+                "size_in_bytes": 21486
+            },
+            {
+                "_path": "include/unicode/ucnvsel.h",
+                "path_type": "hardlink",
+                "sha256": "3ca9b2e57ca850684e94b8a44de43306f7f9485fbddf36263efa800c44cf567f",
+                "sha256_in_prefix": "3ca9b2e57ca850684e94b8a44de43306f7f9485fbddf36263efa800c44cf567f",
+                "size_in_bytes": 6532
+            },
+            {
+                "_path": "include/unicode/ucol.h",
+                "path_type": "hardlink",
+                "sha256": "a6b696625c2f0dba2f08c642fca49ddfe005698f7a36b51e38c615157afa175a",
+                "sha256_in_prefix": "a6b696625c2f0dba2f08c642fca49ddfe005698f7a36b51e38c615157afa175a",
+                "size_in_bytes": 68969
+            },
+            {
+                "_path": "include/unicode/ucoleitr.h",
+                "path_type": "hardlink",
+                "sha256": "c9636f96e2a04d5b59ec89d805151e46524fe150c32ef0a871561514e477520a",
+                "sha256_in_prefix": "c9636f96e2a04d5b59ec89d805151e46524fe150c32ef0a871561514e477520a",
+                "size_in_bytes": 10056
+            },
+            {
+                "_path": "include/unicode/uconfig.h",
+                "path_type": "hardlink",
+                "sha256": "12708680c633e73fa2cbdaec82bf30f0fc104cd135f46354d39e9e9002a92514",
+                "sha256_in_prefix": "12708680c633e73fa2cbdaec82bf30f0fc104cd135f46354d39e9e9002a92514",
+                "size_in_bytes": 12859
+            },
+            {
+                "_path": "include/unicode/ucpmap.h",
+                "path_type": "hardlink",
+                "sha256": "e29a3d648799fbd8d756768a080e580dfe61a5da55cf2bdb9f45e8a03b78c80b",
+                "sha256_in_prefix": "e29a3d648799fbd8d756768a080e580dfe61a5da55cf2bdb9f45e8a03b78c80b",
+                "size_in_bytes": 5674
+            },
+            {
+                "_path": "include/unicode/ucptrie.h",
+                "path_type": "hardlink",
+                "sha256": "7ac33919c94a6d7f3923c076ddb33258fab3fadc51bae26a28a9a943cbb221f8",
+                "sha256_in_prefix": "7ac33919c94a6d7f3923c076ddb33258fab3fadc51bae26a28a9a943cbb221f8",
+                "size_in_bytes": 23140
+            },
+            {
+                "_path": "include/unicode/ucsdet.h",
+                "path_type": "hardlink",
+                "sha256": "927f80ff49d9997edcbfef9b5a77e972b5f77df7c6ab8045a53b4b0bb2cf3317",
+                "sha256_in_prefix": "927f80ff49d9997edcbfef9b5a77e972b5f77df7c6ab8045a53b4b0bb2cf3317",
+                "size_in_bytes": 15043
+            },
+            {
+                "_path": "include/unicode/ucurr.h",
+                "path_type": "hardlink",
+                "sha256": "536d520d7aed1d8337bd2573db9169f625d09fe0c4d9803d5a2e6d025943b9fb",
+                "sha256_in_prefix": "536d520d7aed1d8337bd2573db9169f625d09fe0c4d9803d5a2e6d025943b9fb",
+                "size_in_bytes": 17449
+            },
+            {
+                "_path": "include/unicode/udat.h",
+                "path_type": "hardlink",
+                "sha256": "dcc1549dcda254e0a8fda095c7f600501a383b7f37aa4ba342b9a715c93d3b90",
+                "sha256_in_prefix": "dcc1549dcda254e0a8fda095c7f600501a383b7f37aa4ba342b9a715c93d3b90",
+                "size_in_bytes": 64159
+            },
+            {
+                "_path": "include/unicode/udata.h",
+                "path_type": "hardlink",
+                "sha256": "b4d62de0821016c9a02e4e8fe44b9be8bf158950f360c44df3b70709d79f487b",
+                "sha256_in_prefix": "b4d62de0821016c9a02e4e8fe44b9be8bf158950f360c44df3b70709d79f487b",
+                "size_in_bytes": 16022
+            },
+            {
+                "_path": "include/unicode/udateintervalformat.h",
+                "path_type": "hardlink",
+                "sha256": "d77cf70386e72c9b935950e6ef7dc2935f4dc424253a00ce66259aa775e0ed01",
+                "sha256_in_prefix": "d77cf70386e72c9b935950e6ef7dc2935f4dc424253a00ce66259aa775e0ed01",
+                "size_in_bytes": 12218
+            },
+            {
+                "_path": "include/unicode/udatpg.h",
+                "path_type": "hardlink",
+                "sha256": "ff17ebb6ba814b81619d9bb7ae51f6d41b86b84da50f27aea3af09501e58377f",
+                "sha256_in_prefix": "ff17ebb6ba814b81619d9bb7ae51f6d41b86b84da50f27aea3af09501e58377f",
+                "size_in_bytes": 30851
+            },
+            {
+                "_path": "include/unicode/udisplaycontext.h",
+                "path_type": "hardlink",
+                "sha256": "e93cb0753e3a73e0c3115aa94302ac24639d2ab8be3589823dcafeb7be1189a6",
+                "sha256_in_prefix": "e93cb0753e3a73e0c3115aa94302ac24639d2ab8be3589823dcafeb7be1189a6",
+                "size_in_bytes": 6084
+            },
+            {
+                "_path": "include/unicode/udisplayoptions.h",
+                "path_type": "hardlink",
+                "sha256": "c02c968355e45bd0182c939ab2c415cfc12ff95fe5cd5680ecf53781ea49f7bf",
+                "sha256_in_prefix": "c02c968355e45bd0182c939ab2c415cfc12ff95fe5cd5680ecf53781ea49f7bf",
+                "size_in_bytes": 9073
+            },
+            {
+                "_path": "include/unicode/uenum.h",
+                "path_type": "hardlink",
+                "sha256": "092fec9449f29cf49ecb0720cc31b00723461ca45e96ae1830c896b682843022",
+                "sha256_in_prefix": "092fec9449f29cf49ecb0720cc31b00723461ca45e96ae1830c896b682843022",
+                "size_in_bytes": 8117
+            },
+            {
+                "_path": "include/unicode/ufieldpositer.h",
+                "path_type": "hardlink",
+                "sha256": "8d11d66f9798b20e81921fa44278ab66345a45945aad83cebd9a501563daac58",
+                "sha256_in_prefix": "8d11d66f9798b20e81921fa44278ab66345a45945aad83cebd9a501563daac58",
+                "size_in_bytes": 4513
+            },
+            {
+                "_path": "include/unicode/uformattable.h",
+                "path_type": "hardlink",
+                "sha256": "29ab86f391609a1026ef6ec4753605d3dae754fa9ad453a1cf9fa7d78bcf2dbf",
+                "sha256_in_prefix": "29ab86f391609a1026ef6ec4753605d3dae754fa9ad453a1cf9fa7d78bcf2dbf",
+                "size_in_bytes": 11233
+            },
+            {
+                "_path": "include/unicode/uformattednumber.h",
+                "path_type": "hardlink",
+                "sha256": "7b0c30394bdc621e55ea822c2c499300e6e0871c7c0a1cb8cbcc8854d2b314be",
+                "sha256_in_prefix": "7b0c30394bdc621e55ea822c2c499300e6e0871c7c0a1cb8cbcc8854d2b314be",
+                "size_in_bytes": 8281
+            },
+            {
+                "_path": "include/unicode/uformattedvalue.h",
+                "path_type": "hardlink",
+                "sha256": "dd20bb3e987f42107b64b8d5a287f7a2cd61e8b964696a40fe036df97c714af3",
+                "sha256_in_prefix": "dd20bb3e987f42107b64b8d5a287f7a2cd61e8b964696a40fe036df97c714af3",
+                "size_in_bytes": 12549
+            },
+            {
+                "_path": "include/unicode/ugender.h",
+                "path_type": "hardlink",
+                "sha256": "58248eb398ac7e3985927b19eccd29d541afa684f2cd6e462d821a8ff0ac0c5a",
+                "sha256_in_prefix": "58248eb398ac7e3985927b19eccd29d541afa684f2cd6e462d821a8ff0ac0c5a",
+                "size_in_bytes": 2106
+            },
+            {
+                "_path": "include/unicode/uidna.h",
+                "path_type": "hardlink",
+                "sha256": "4c99120063c20d8f4fd920c80e13c5d8527c2efae57c21e3086ec3ae3fff8b81",
+                "sha256_in_prefix": "4c99120063c20d8f4fd920c80e13c5d8527c2efae57c21e3086ec3ae3fff8b81",
+                "size_in_bytes": 34936
+            },
+            {
+                "_path": "include/unicode/uiter.h",
+                "path_type": "hardlink",
+                "sha256": "79177406907ab5ecd861cf729238d1da884f84f0db0e3e3ea48b4e0b8601e901",
+                "sha256_in_prefix": "79177406907ab5ecd861cf729238d1da884f84f0db0e3e3ea48b4e0b8601e901",
+                "size_in_bytes": 23299
+            },
+            {
+                "_path": "include/unicode/uldnames.h",
+                "path_type": "hardlink",
+                "sha256": "0254229e0073eeb13507f7faec18fc65afb194032c92acd437fec2e494da9997",
+                "sha256_in_prefix": "0254229e0073eeb13507f7faec18fc65afb194032c92acd437fec2e494da9997",
+                "size_in_bytes": 10749
+            },
+            {
+                "_path": "include/unicode/ulistformatter.h",
+                "path_type": "hardlink",
+                "sha256": "64f1a741a64210c6e7f44dad23a2a97b864b5f58e6f6af3286c7f227d4ac7f7b",
+                "sha256_in_prefix": "64f1a741a64210c6e7f44dad23a2a97b864b5f58e6f6af3286c7f227d4ac7f7b",
+                "size_in_bytes": 11043
+            },
+            {
+                "_path": "include/unicode/uloc.h",
+                "path_type": "hardlink",
+                "sha256": "aeb062d273601f7b49eb5bf1be257524932bddfa84b3bfb9580901ea97aa51a2",
+                "sha256_in_prefix": "aeb062d273601f7b49eb5bf1be257524932bddfa84b3bfb9580901ea97aa51a2",
+                "size_in_bytes": 56774
+            },
+            {
+                "_path": "include/unicode/ulocale.h",
+                "path_type": "hardlink",
+                "sha256": "b15bc1e65c95f07e84ec78742bddc13a510daa1e259dc71208f803501f5129a8",
+                "sha256_in_prefix": "b15bc1e65c95f07e84ec78742bddc13a510daa1e259dc71208f803501f5129a8",
+                "size_in_bytes": 6568
+            },
+            {
+                "_path": "include/unicode/ulocbuilder.h",
+                "path_type": "hardlink",
+                "sha256": "6fd1b85154fe9baa8ecaeac1e548de127aad41db10d5ecb307b848b8eaab0b69",
+                "sha256_in_prefix": "6fd1b85154fe9baa8ecaeac1e548de127aad41db10d5ecb307b848b8eaab0b69",
+                "size_in_bytes": 17069
+            },
+            {
+                "_path": "include/unicode/ulocdata.h",
+                "path_type": "hardlink",
+                "sha256": "a2fb165abd7b51d325ff6b763f2ddbc9a482a92a177b1d04af5ea728f35be562",
+                "sha256_in_prefix": "a2fb165abd7b51d325ff6b763f2ddbc9a482a92a177b1d04af5ea728f35be562",
+                "size_in_bytes": 11568
+            },
+            {
+                "_path": "include/unicode/umachine.h",
+                "path_type": "hardlink",
+                "sha256": "a66233f12532fe25dbdbeaff4816e8a13511a37af224f598264903059d63c4b6",
+                "sha256_in_prefix": "a66233f12532fe25dbdbeaff4816e8a13511a37af224f598264903059d63c4b6",
+                "size_in_bytes": 15615
+            },
+            {
+                "_path": "include/unicode/umisc.h",
+                "path_type": "hardlink",
+                "sha256": "d473d64e27ebff77b4f582d2d11ef3a0fd505e6b7d147f5e0c32f76a9e6e2322",
+                "sha256_in_prefix": "d473d64e27ebff77b4f582d2d11ef3a0fd505e6b7d147f5e0c32f76a9e6e2322",
+                "size_in_bytes": 1372
+            },
+            {
+                "_path": "include/unicode/umsg.h",
+                "path_type": "hardlink",
+                "sha256": "afcdc924e1de120678c0f688e769a76c24925a1d79b2dc5c991f2e1e3a7d730d",
+                "sha256_in_prefix": "afcdc924e1de120678c0f688e769a76c24925a1d79b2dc5c991f2e1e3a7d730d",
+                "size_in_bytes": 24832
+            },
+            {
+                "_path": "include/unicode/umutablecptrie.h",
+                "path_type": "hardlink",
+                "sha256": "d7aafce91d4497b5fc0dc50cedce20780510c65d63efa18df1badd2b8f7cd795",
+                "sha256_in_prefix": "d7aafce91d4497b5fc0dc50cedce20780510c65d63efa18df1badd2b8f7cd795",
+                "size_in_bytes": 8501
+            },
+            {
+                "_path": "include/unicode/unifilt.h",
+                "path_type": "hardlink",
+                "sha256": "e960808ebcbc3d2497d1c38a10d1af05348091dc8eafad505b10b61b04df2f64",
+                "sha256_in_prefix": "e960808ebcbc3d2497d1c38a10d1af05348091dc8eafad505b10b61b04df2f64",
+                "size_in_bytes": 4108
+            },
+            {
+                "_path": "include/unicode/unifunct.h",
+                "path_type": "hardlink",
+                "sha256": "2d33da404407637cc4cdf965318790b32e8b3bc564ecefb88dfee1d394f82342",
+                "sha256_in_prefix": "2d33da404407637cc4cdf965318790b32e8b3bc564ecefb88dfee1d394f82342",
+                "size_in_bytes": 4177
+            },
+            {
+                "_path": "include/unicode/unimatch.h",
+                "path_type": "hardlink",
+                "sha256": "a94b0818dcf75a5f449c9d398987b1f1a8411bdc4f266a479fbd64d92b3cf84e",
+                "sha256_in_prefix": "a94b0818dcf75a5f449c9d398987b1f1a8411bdc4f266a479fbd64d92b3cf84e",
+                "size_in_bytes": 6261
+            },
+            {
+                "_path": "include/unicode/unirepl.h",
+                "path_type": "hardlink",
+                "sha256": "69f5cf697cbff3cc1e097bff33f3c2fe089ee3f33128aa897f007050a37aa604",
+                "sha256_in_prefix": "69f5cf697cbff3cc1e097bff33f3c2fe089ee3f33128aa897f007050a37aa604",
+                "size_in_bytes": 3464
+            },
+            {
+                "_path": "include/unicode/uniset.h",
+                "path_type": "hardlink",
+                "sha256": "d52876fa8d39c85c0130f2036f338c386786d2de13fa75914537ffb44e9f709a",
+                "sha256_in_prefix": "d52876fa8d39c85c0130f2036f338c386786d2de13fa75914537ffb44e9f709a",
+                "size_in_bytes": 71701
+            },
+            {
+                "_path": "include/unicode/unistr.h",
+                "path_type": "hardlink",
+                "sha256": "4565638471598b5f24ecfe9b1cb6484d01c48c05cecd9f0948ebc4c49964eb2b",
+                "sha256_in_prefix": "4565638471598b5f24ecfe9b1cb6484d01c48c05cecd9f0948ebc4c49964eb2b",
+                "size_in_bytes": 192536
+            },
+            {
+                "_path": "include/unicode/unorm.h",
+                "path_type": "hardlink",
+                "sha256": "3c4e6918c77b1a857953a646d2a17bc19300b41298ed428e6e20e771a1aa63ab",
+                "sha256_in_prefix": "3c4e6918c77b1a857953a646d2a17bc19300b41298ed428e6e20e771a1aa63ab",
+                "size_in_bytes": 21042
+            },
+            {
+                "_path": "include/unicode/unorm2.h",
+                "path_type": "hardlink",
+                "sha256": "b02f3cb189d6f0648fbecf4468f63ff7a417a37c35e3c8ac45b9bb2741ac0457",
+                "sha256_in_prefix": "b02f3cb189d6f0648fbecf4468f63ff7a417a37c35e3c8ac45b9bb2741ac0457",
+                "size_in_bytes": 26351
+            },
+            {
+                "_path": "include/unicode/unum.h",
+                "path_type": "hardlink",
+                "sha256": "140c398fe2f59a2cdd27edb78f517eaebfadd075b51203950d4b73c6aba87699",
+                "sha256_in_prefix": "140c398fe2f59a2cdd27edb78f517eaebfadd075b51203950d4b73c6aba87699",
+                "size_in_bytes": 56486
+            },
+            {
+                "_path": "include/unicode/unumberformatter.h",
+                "path_type": "hardlink",
+                "sha256": "916709fd918ab8b0dc36f9ff805a58f61535b9b72010b62e3b0b443ef9cd3069",
+                "sha256_in_prefix": "916709fd918ab8b0dc36f9ff805a58f61535b9b72010b62e3b0b443ef9cd3069",
+                "size_in_bytes": 20153
+            },
+            {
+                "_path": "include/unicode/unumberoptions.h",
+                "path_type": "hardlink",
+                "sha256": "695da5215f3950ccc969c812cd1143f77ce880b72cdef716c96c18d907efec03",
+                "sha256_in_prefix": "695da5215f3950ccc969c812cd1143f77ce880b72cdef716c96c18d907efec03",
+                "size_in_bytes": 5360
+            },
+            {
+                "_path": "include/unicode/unumberrangeformatter.h",
+                "path_type": "hardlink",
+                "sha256": "833d43cb997eb1bf8507eac342fdde8eeec42a46c4ae3a65223d8aaa861b9997",
+                "sha256_in_prefix": "833d43cb997eb1bf8507eac342fdde8eeec42a46c4ae3a65223d8aaa861b9997",
+                "size_in_bytes": 15722
+            },
+            {
+                "_path": "include/unicode/unumsys.h",
+                "path_type": "hardlink",
+                "sha256": "a3ac9ab2207b898873781380498d0f371e4a99b3bf10f64aea47c0a45f329644",
+                "sha256_in_prefix": "a3ac9ab2207b898873781380498d0f371e4a99b3bf10f64aea47c0a45f329644",
+                "size_in_bytes": 7430
+            },
+            {
+                "_path": "include/unicode/uobject.h",
+                "path_type": "hardlink",
+                "sha256": "be4ffdc514e780c91cfe0d6fdb5c109b329c8a4c632df9f45c0f2dcce9d94ce7",
+                "sha256_in_prefix": "be4ffdc514e780c91cfe0d6fdb5c109b329c8a4c632df9f45c0f2dcce9d94ce7",
+                "size_in_bytes": 10859
+            },
+            {
+                "_path": "include/unicode/upluralrules.h",
+                "path_type": "hardlink",
+                "sha256": "25ca023eaef36e25fdeeac27de073a33f20f94db1f231496cd4725c46c970f06",
+                "sha256_in_prefix": "25ca023eaef36e25fdeeac27de073a33f20f94db1f231496cd4725c46c970f06",
+                "size_in_bytes": 8997
+            },
+            {
+                "_path": "include/unicode/uregex.h",
+                "path_type": "hardlink",
+                "sha256": "cb069fb56ec8807cab04560ba64ef3fde37d535e67f74b4d33b4f32be13e9b4b",
+                "sha256_in_prefix": "cb069fb56ec8807cab04560ba64ef3fde37d535e67f74b4d33b4f32be13e9b4b",
+                "size_in_bytes": 73719
+            },
+            {
+                "_path": "include/unicode/uregion.h",
+                "path_type": "hardlink",
+                "sha256": "38e3fad54db2129215b3d88342b0e83a554eb19509469970ac24af9d3e122507",
+                "sha256_in_prefix": "38e3fad54db2129215b3d88342b0e83a554eb19509469970ac24af9d3e122507",
+                "size_in_bytes": 10047
+            },
+            {
+                "_path": "include/unicode/ureldatefmt.h",
+                "path_type": "hardlink",
+                "sha256": "c1deef931fb267eaa93cb1c39a4862221e53b2583d68549ce321b9f021cd30a0",
+                "sha256_in_prefix": "c1deef931fb267eaa93cb1c39a4862221e53b2583d68549ce321b9f021cd30a0",
+                "size_in_bytes": 17386
+            },
+            {
+                "_path": "include/unicode/urename.h",
+                "path_type": "hardlink",
+                "sha256": "90f1230f30f641fa10a53300ed55951c436c0fc5c734b59a980709c5570ad06c",
+                "sha256_in_prefix": "90f1230f30f641fa10a53300ed55951c436c0fc5c734b59a980709c5570ad06c",
+                "size_in_bytes": 145766
+            },
+            {
+                "_path": "include/unicode/urep.h",
+                "path_type": "hardlink",
+                "sha256": "45327525a9a08ac044f401d7edcf60c7574a7cdbc29d2930d533987d6a214a48",
+                "sha256_in_prefix": "45327525a9a08ac044f401d7edcf60c7574a7cdbc29d2930d533987d6a214a48",
+                "size_in_bytes": 5507
+            },
+            {
+                "_path": "include/unicode/ures.h",
+                "path_type": "hardlink",
+                "sha256": "8813e0c7977119f699b6fb69ee5d9d63e6c7391d4ca7b1f9c9c9dbde2a724b64",
+                "sha256_in_prefix": "8813e0c7977119f699b6fb69ee5d9d63e6c7391d4ca7b1f9c9c9dbde2a724b64",
+                "size_in_bytes": 38075
+            },
+            {
+                "_path": "include/unicode/uscript.h",
+                "path_type": "hardlink",
+                "sha256": "f9c56142c7ddd79ea73e90b06d2549bcfe8c257556204ea625d0e7276e7cee52",
+                "sha256_in_prefix": "f9c56142c7ddd79ea73e90b06d2549bcfe8c257556204ea625d0e7276e7cee52",
+                "size_in_bytes": 29824
+            },
+            {
+                "_path": "include/unicode/usearch.h",
+                "path_type": "hardlink",
+                "sha256": "42209f2378dcfb8824a5488efb4dead91549d2399ed91fc3a9be2dc1571dd9a9",
+                "sha256_in_prefix": "42209f2378dcfb8824a5488efb4dead91549d2399ed91fc3a9be2dc1571dd9a9",
+                "size_in_bytes": 40153
+            },
+            {
+                "_path": "include/unicode/uset.h",
+                "path_type": "hardlink",
+                "sha256": "ed82c058346f7356077cc4f84002aae1650c8b402779bf5bab03d0c7664efaa6",
+                "sha256_in_prefix": "ed82c058346f7356077cc4f84002aae1650c8b402779bf5bab03d0c7664efaa6",
+                "size_in_bytes": 64865
+            },
+            {
+                "_path": "include/unicode/usetiter.h",
+                "path_type": "hardlink",
+                "sha256": "0926d3323924cca4731001042463a5f5d3650722400286fb846763f334729224",
+                "sha256_in_prefix": "0926d3323924cca4731001042463a5f5d3650722400286fb846763f334729224",
+                "size_in_bytes": 9907
+            },
+            {
+                "_path": "include/unicode/ushape.h",
+                "path_type": "hardlink",
+                "sha256": "f81bb11d208a5dd0f44925ad0b2220e8bc0ad5ccd03285e9d59e0d87433c409c",
+                "sha256_in_prefix": "f81bb11d208a5dd0f44925ad0b2220e8bc0ad5ccd03285e9d59e0d87433c409c",
+                "size_in_bytes": 18430
+            },
+            {
+                "_path": "include/unicode/usimplenumberformatter.h",
+                "path_type": "hardlink",
+                "sha256": "735ba473e6a346814b7dfdaf0b3763f14ef6e9a21bdbd95cf9c0d73a1cee9d51",
+                "sha256_in_prefix": "735ba473e6a346814b7dfdaf0b3763f14ef6e9a21bdbd95cf9c0d73a1cee9d51",
+                "size_in_bytes": 7481
+            },
+            {
+                "_path": "include/unicode/uspoof.h",
+                "path_type": "hardlink",
+                "sha256": "68c035bdeeeae564e10517aa355b5de05a6bb4b2ff609bdfc7368ad68718c84b",
+                "sha256_in_prefix": "68c035bdeeeae564e10517aa355b5de05a6bb4b2ff609bdfc7368ad68718c84b",
+                "size_in_bytes": 81921
+            },
+            {
+                "_path": "include/unicode/usprep.h",
+                "path_type": "hardlink",
+                "sha256": "999242c7048f3fc5da8f7b552df180182bab482cbdf1185541907a2a6c29c627",
+                "sha256_in_prefix": "999242c7048f3fc5da8f7b552df180182bab482cbdf1185541907a2a6c29c627",
+                "size_in_bytes": 8382
+            },
+            {
+                "_path": "include/unicode/ustdio.h",
+                "path_type": "hardlink",
+                "sha256": "695e299313d3eeacf3e1fcabf2e06f3c8346a5e0a337d5fc51784b9187173027",
+                "sha256_in_prefix": "695e299313d3eeacf3e1fcabf2e06f3c8346a5e0a337d5fc51784b9187173027",
+                "size_in_bytes": 39502
+            },
+            {
+                "_path": "include/unicode/ustream.h",
+                "path_type": "hardlink",
+                "sha256": "7843c061c7b88335e8afe4e719577444ba69de8a6d23873060f722b69dca3c5a",
+                "sha256_in_prefix": "7843c061c7b88335e8afe4e719577444ba69de8a6d23873060f722b69dca3c5a",
+                "size_in_bytes": 1934
+            },
+            {
+                "_path": "include/unicode/ustring.h",
+                "path_type": "hardlink",
+                "sha256": "5f8bd7bdd8a6eb02ad4a5713994b9b34f14870864ccb4ce23c369d4615b401a1",
+                "sha256_in_prefix": "5f8bd7bdd8a6eb02ad4a5713994b9b34f14870864ccb4ce23c369d4615b401a1",
+                "size_in_bytes": 74859
+            },
+            {
+                "_path": "include/unicode/ustringtrie.h",
+                "path_type": "hardlink",
+                "sha256": "5c9caacdad2a74a72890e24071fa6b1a96cd0ebb774452afba79e1d1ff7aa4eb",
+                "sha256_in_prefix": "5c9caacdad2a74a72890e24071fa6b1a96cd0ebb774452afba79e1d1ff7aa4eb",
+                "size_in_bytes": 3224
+            },
+            {
+                "_path": "include/unicode/utext.h",
+                "path_type": "hardlink",
+                "sha256": "641bbc7391d724b8cb0205dcd62a600b96277a696cb3cc821b49b79592cb8c06",
+                "sha256_in_prefix": "641bbc7391d724b8cb0205dcd62a600b96277a696cb3cc821b49b79592cb8c06",
+                "size_in_bytes": 60087
+            },
+            {
+                "_path": "include/unicode/utf.h",
+                "path_type": "hardlink",
+                "sha256": "2ffaf48902db98fa656ed94a54dd2eadd71faf94d829816a11ea4dc930450955",
+                "sha256_in_prefix": "2ffaf48902db98fa656ed94a54dd2eadd71faf94d829816a11ea4dc930450955",
+                "size_in_bytes": 8860
+            },
+            {
+                "_path": "include/unicode/utf16.h",
+                "path_type": "hardlink",
+                "sha256": "020083494bab47cb5d1cfd9b626bd6214a445d3d12fa0742ae38889faad27972",
+                "sha256_in_prefix": "020083494bab47cb5d1cfd9b626bd6214a445d3d12fa0742ae38889faad27972",
+                "size_in_bytes": 23910
+            },
+            {
+                "_path": "include/unicode/utf32.h",
+                "path_type": "hardlink",
+                "sha256": "5d011b08161a4ad3cbe0d31bfeb0c76fffb6c6fe832eb9c76f4d2fde1e00b1c6",
+                "sha256_in_prefix": "5d011b08161a4ad3cbe0d31bfeb0c76fffb6c6fe832eb9c76f4d2fde1e00b1c6",
+                "size_in_bytes": 763
+            },
+            {
+                "_path": "include/unicode/utf8.h",
+                "path_type": "hardlink",
+                "sha256": "114be262bddb1385e1287ebc0dd93e51413069b39fc98f704a9f5c22c990ed43",
+                "sha256_in_prefix": "114be262bddb1385e1287ebc0dd93e51413069b39fc98f704a9f5c22c990ed43",
+                "size_in_bytes": 32412
+            },
+            {
+                "_path": "include/unicode/utf_old.h",
+                "path_type": "hardlink",
+                "sha256": "812e249c68d3a45846428a1b6284250077fcd9aa3a418ecbfa9f6448b00a45f7",
+                "sha256_in_prefix": "812e249c68d3a45846428a1b6284250077fcd9aa3a418ecbfa9f6448b00a45f7",
+                "size_in_bytes": 46954
+            },
+            {
+                "_path": "include/unicode/utfiterator.h",
+                "path_type": "hardlink",
+                "sha256": "4e443a3c88e410cb77d96d8a50975d5a6d8721219048968482188d4f9d9679cc",
+                "sha256_in_prefix": "4e443a3c88e410cb77d96d8a50975d5a6d8721219048968482188d4f9d9679cc",
+                "size_in_bytes": 100015
+            },
+            {
+                "_path": "include/unicode/utfstring.h",
+                "path_type": "hardlink",
+                "sha256": "5ea9a26e152f9e0366d67680c208d26f02b029f89bf197e2ad7f475ed4ef7e67",
+                "sha256_in_prefix": "5ea9a26e152f9e0366d67680c208d26f02b029f89bf197e2ad7f475ed4ef7e67",
+                "size_in_bytes": 5065
+            },
+            {
+                "_path": "include/unicode/utmscale.h",
+                "path_type": "hardlink",
+                "sha256": "fe47d8d7ec43b5b753d4a0b75fa59dad351e15a9755c2f861a5b91f52466e8f4",
+                "sha256_in_prefix": "fe47d8d7ec43b5b753d4a0b75fa59dad351e15a9755c2f861a5b91f52466e8f4",
+                "size_in_bytes": 14107
+            },
+            {
+                "_path": "include/unicode/utrace.h",
+                "path_type": "hardlink",
+                "sha256": "7961fc39b7cc8dfacd408e1c902e8367e76a79ecf55251484c44a4da51e77991",
+                "sha256_in_prefix": "7961fc39b7cc8dfacd408e1c902e8367e76a79ecf55251484c44a4da51e77991",
+                "size_in_bytes": 17595
+            },
+            {
+                "_path": "include/unicode/utrans.h",
+                "path_type": "hardlink",
+                "sha256": "344ed6e76086019e72e30ffd68fd6e49333439fc30972e1b8b6d1d11a2d9b7b1",
+                "sha256_in_prefix": "344ed6e76086019e72e30ffd68fd6e49333439fc30972e1b8b6d1d11a2d9b7b1",
+                "size_in_bytes": 26157
+            },
+            {
+                "_path": "include/unicode/utypes.h",
+                "path_type": "hardlink",
+                "sha256": "06a0ac9480188241823732292674033faf5b3500f879c5eb06393ad4dad3a812",
+                "sha256_in_prefix": "06a0ac9480188241823732292674033faf5b3500f879c5eb06393ad4dad3a812",
+                "size_in_bytes": 38454
+            },
+            {
+                "_path": "include/unicode/uvernum.h",
+                "path_type": "hardlink",
+                "sha256": "c8a9be80c171aaab6ff78c8ca8c8b62ef0bd3adf0a84296c2ecf3bf1c2b9059f",
+                "sha256_in_prefix": "c8a9be80c171aaab6ff78c8ca8c8b62ef0bd3adf0a84296c2ecf3bf1c2b9059f",
+                "size_in_bytes": 6480
+            },
+            {
+                "_path": "include/unicode/uversion.h",
+                "path_type": "hardlink",
+                "sha256": "afeaae15c2f90945594ed45dc24d6c2d2f50ad0b2c393ad5e0834275640768dd",
+                "sha256_in_prefix": "afeaae15c2f90945594ed45dc24d6c2d2f50ad0b2c393ad5e0834275640768dd",
+                "size_in_bytes": 8348
+            },
+            {
+                "_path": "include/unicode/vtzone.h",
+                "path_type": "hardlink",
+                "sha256": "ea0cdfc73ef8cedce36215a81072229fb2b451b54cc76c46e0206622fff9472d",
+                "sha256_in_prefix": "ea0cdfc73ef8cedce36215a81072229fb2b451b54cc76c46e0206622fff9472d",
+                "size_in_bytes": 21172
+            },
+            {
+                "_path": "lib/icu/79.1/Makefile.inc",
+                "path_type": "hardlink",
+                "sha256": "b36613f965894e833078006db0ac1e71e3b79552b1f8e28c475f83f6fbad6017",
+                "sha256_in_prefix": "ebe9cc47a8d22a9e3c3ac77754eb4e2cbb9facedd839aa24738e40cc9aefd711",
+                "size_in_bytes": 10138
+            },
+            {
+                "_path": "lib/icu/79.1/pkgdata.inc",
+                "path_type": "hardlink",
+                "sha256": "92bc0336725238d7323fe73f1ab53d4a3c132227cadd5a9c77317be0412609a0",
+                "sha256_in_prefix": "6bfb3ab3019724de8b5eb43851135bb07dc1924cc3b23dd37e33a27279ee7683",
+                "size_in_bytes": 3960
+            },
+            {
+                "_path": "lib/icu/Makefile.inc",
+                "path_type": "softlink",
+                "sha256_in_prefix": "ebe9cc47a8d22a9e3c3ac77754eb4e2cbb9facedd839aa24738e40cc9aefd711",
+                "size_in_bytes": 20
+            },
+            {
+                "_path": "lib/icu/current",
+                "path_type": "softlink",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "size_in_bytes": 4
+            },
+            {
+                "_path": "lib/icu/pkgdata.inc",
+                "path_type": "softlink",
+                "sha256_in_prefix": "6bfb3ab3019724de8b5eb43851135bb07dc1924cc3b23dd37e33a27279ee7683",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/libicudata.79.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "4dbe784bda66b6eb0348f1d84e225f5e339ab11a1d9ca90be945341758d96f41",
+                "sha256_in_prefix": "4dbe784bda66b6eb0348f1d84e225f5e339ab11a1d9ca90be945341758d96f41",
+                "size_in_bytes": 33851456
+            },
+            {
+                "_path": "lib/libicudata.79.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "4dbe784bda66b6eb0348f1d84e225f5e339ab11a1d9ca90be945341758d96f41",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libicudata.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "4dbe784bda66b6eb0348f1d84e225f5e339ab11a1d9ca90be945341758d96f41",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libicui18n.79.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "22f3ad745ba3f9ba41c978bcc2a338fe3b1937aff9158613776cef79a9f4f0e1",
+                "sha256_in_prefix": "22f3ad745ba3f9ba41c978bcc2a338fe3b1937aff9158613776cef79a9f4f0e1",
+                "size_in_bytes": 3532464
+            },
+            {
+                "_path": "lib/libicui18n.79.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "22f3ad745ba3f9ba41c978bcc2a338fe3b1937aff9158613776cef79a9f4f0e1",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libicui18n.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "22f3ad745ba3f9ba41c978bcc2a338fe3b1937aff9158613776cef79a9f4f0e1",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libicuio.79.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "048c1615807b51b6cac5cdc6b5976a9ed8b6ca9536a8921b191b854d17a0fa2a",
+                "sha256_in_prefix": "048c1615807b51b6cac5cdc6b5976a9ed8b6ca9536a8921b191b854d17a0fa2a",
+                "size_in_bytes": 117792
+            },
+            {
+                "_path": "lib/libicuio.79.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "048c1615807b51b6cac5cdc6b5976a9ed8b6ca9536a8921b191b854d17a0fa2a",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/libicuio.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "048c1615807b51b6cac5cdc6b5976a9ed8b6ca9536a8921b191b854d17a0fa2a",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/libicutest.79.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "eaca794d0e17f73d6906fbdc32fe9173de8cf83c2cdf0ab20c9803c35cbbbf0b",
+                "sha256_in_prefix": "eaca794d0e17f73d6906fbdc32fe9173de8cf83c2cdf0ab20c9803c35cbbbf0b",
+                "size_in_bytes": 124608
+            },
+            {
+                "_path": "lib/libicutest.79.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "eaca794d0e17f73d6906fbdc32fe9173de8cf83c2cdf0ab20c9803c35cbbbf0b",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libicutest.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "eaca794d0e17f73d6906fbdc32fe9173de8cf83c2cdf0ab20c9803c35cbbbf0b",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libicutu.79.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "88276b27c88d789b1a329ff144cb485153621c687e2421e5e8f7c3951d2ce0fc",
+                "sha256_in_prefix": "88276b27c88d789b1a329ff144cb485153621c687e2421e5e8f7c3951d2ce0fc",
+                "size_in_bytes": 274384
+            },
+            {
+                "_path": "lib/libicutu.79.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "88276b27c88d789b1a329ff144cb485153621c687e2421e5e8f7c3951d2ce0fc",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/libicutu.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "88276b27c88d789b1a329ff144cb485153621c687e2421e5e8f7c3951d2ce0fc",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/libicuuc.79.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "9b7e1f45e81dcffa400871d4edceab71c1c6576ea36a9f5a018ad07bc7d267e1",
+                "sha256_in_prefix": "9b7e1f45e81dcffa400871d4edceab71c1c6576ea36a9f5a018ad07bc7d267e1",
+                "size_in_bytes": 2142624
+            },
+            {
+                "_path": "lib/libicuuc.79.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "9b7e1f45e81dcffa400871d4edceab71c1c6576ea36a9f5a018ad07bc7d267e1",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/libicuuc.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "9b7e1f45e81dcffa400871d4edceab71c1c6576ea36a9f5a018ad07bc7d267e1",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/pkgconfig/icu-i18n.pc",
+                "path_type": "hardlink",
+                "sha256": "5dc943ce53611db156ae3bc426bd6510c51b6a45e040cb00ff934675eceb1bee",
+                "sha256_in_prefix": "cc16027d8a4fc61e1ad8ad98cc07c2b26e8353864293f39d83c90e9d4edb9cdc",
+                "size_in_bytes": 1526
+            },
+            {
+                "_path": "lib/pkgconfig/icu-io.pc",
+                "path_type": "hardlink",
+                "sha256": "e195cf14cd7ad7797fff42c48f1b434951e56ac29e40f5676f03296308162db3",
+                "sha256_in_prefix": "4192f907c6950bb6cac442f086761bb57a9f6943fb9a57f955d6c7a8b1c93385",
+                "size_in_bytes": 1518
+            },
+            {
+                "_path": "lib/pkgconfig/icu-uc.pc",
+                "path_type": "hardlink",
+                "sha256": "fee13141fc6810e6ce8a43baa7f4ad95267619915c6a44736db8629fdb7da233",
+                "sha256_in_prefix": "5dcad7028ca1ecc9ebee8491a01e9ebd14e2877e597a5d0033a1719949824143",
+                "size_in_bytes": 1530
+            },
+            {
+                "_path": "share/icu/79.1/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "e09827667e0bb3c808b2a463548ba814a5e6249b67353234d70c8dfc2bcc417d",
+                "sha256_in_prefix": "e09827667e0bb3c808b2a463548ba814a5e6249b67353234d70c8dfc2bcc417d",
+                "size_in_bytes": 27718
+            },
+            {
+                "_path": "share/icu/79.1/config/mh-darwin",
+                "path_type": "hardlink",
+                "sha256": "c556945f39b816c9a1218c50d950f874d0c2ff0858752b422c653bb142239f44",
+                "sha256_in_prefix": "c556945f39b816c9a1218c50d950f874d0c2ff0858752b422c653bb142239f44",
+                "size_in_bytes": 3169
+            },
+            {
+                "_path": "share/icu/79.1/install-sh",
+                "path_type": "hardlink",
+                "sha256": "810eb763e74ce800e5e90b8b2500137c45cedc05411f05da36a147d37cc1e20d",
+                "sha256_in_prefix": "810eb763e74ce800e5e90b8b2500137c45cedc05411f05da36a147d37cc1e20d",
+                "size_in_bytes": 5598
+            },
+            {
+                "_path": "share/icu/79.1/mkinstalldirs",
+                "path_type": "hardlink",
+                "sha256": "8a9a3519bcec07a6688201483dd0dab54c5e2cb056a708d7df45486203d33d5f",
+                "sha256_in_prefix": "8a9a3519bcec07a6688201483dd0dab54c5e2cb056a708d7df45486203d33d5f",
+                "size_in_bytes": 1057
+            },
+            {
+                "_path": "share/man/man1/derb.1",
+                "path_type": "hardlink",
+                "sha256": "22b30bfb1a54c241e8d9341c565818efb3bdc0ebc9be11a911ccd7d173c3efbe",
+                "sha256_in_prefix": "22b30bfb1a54c241e8d9341c565818efb3bdc0ebc9be11a911ccd7d173c3efbe",
+                "size_in_bytes": 4913
+            },
+            {
+                "_path": "share/man/man1/genbrk.1",
+                "path_type": "hardlink",
+                "sha256": "50717f9f8dc12dbef072a8b3eb0740bd658f7605d9f4f09efd684d7d18b5a335",
+                "sha256_in_prefix": "50717f9f8dc12dbef072a8b3eb0740bd658f7605d9f4f09efd684d7d18b5a335",
+                "size_in_bytes": 2957
+            },
+            {
+                "_path": "share/man/man1/gencfu.1",
+                "path_type": "hardlink",
+                "sha256": "2db52e2a34d9d73e2df325d12add05d4958deb8ace327f0355b3f12129f25cbf",
+                "sha256_in_prefix": "2db52e2a34d9d73e2df325d12add05d4958deb8ace327f0355b3f12129f25cbf",
+                "size_in_bytes": 2460
+            },
+            {
+                "_path": "share/man/man1/gencnval.1",
+                "path_type": "hardlink",
+                "sha256": "4696b7e2efa9472c024e87039f2a0261ff04ce8c73be4e073e497a98c12e0b64",
+                "sha256_in_prefix": "4696b7e2efa9472c024e87039f2a0261ff04ce8c73be4e073e497a98c12e0b64",
+                "size_in_bytes": 2395
+            },
+            {
+                "_path": "share/man/man1/gendict.1",
+                "path_type": "hardlink",
+                "sha256": "61f719eeebc13d145d82298c1b6da7763088ae34efb682ab26372deabb92c927",
+                "sha256_in_prefix": "61f719eeebc13d145d82298c1b6da7763088ae34efb682ab26372deabb92c927",
+                "size_in_bytes": 3399
+            },
+            {
+                "_path": "share/man/man1/genrb.1",
+                "path_type": "hardlink",
+                "sha256": "b278f4c34ae6ca53223c5fe0b491a0ee3beea0842f051858b8b48babbbd68d4e",
+                "sha256_in_prefix": "b278f4c34ae6ca53223c5fe0b491a0ee3beea0842f051858b8b48babbbd68d4e",
+                "size_in_bytes": 3916
+            },
+            {
+                "_path": "share/man/man1/icu-config.1",
+                "path_type": "hardlink",
+                "sha256": "2884319ff9ed9bb716fec63589c2fffdd7ca71cd2c039be72d9d3c3175b6bc4c",
+                "sha256_in_prefix": "2884319ff9ed9bb716fec63589c2fffdd7ca71cd2c039be72d9d3c3175b6bc4c",
+                "size_in_bytes": 7453
+            },
+            {
+                "_path": "share/man/man1/icuexportdata.1",
+                "path_type": "hardlink",
+                "sha256": "46846252caf2c11e15dbf0fd533657554490941db0c6dd9e43ef07e76fc439c8",
+                "sha256_in_prefix": "46846252caf2c11e15dbf0fd533657554490941db0c6dd9e43ef07e76fc439c8",
+                "size_in_bytes": 452
+            },
+            {
+                "_path": "share/man/man1/makeconv.1",
+                "path_type": "hardlink",
+                "sha256": "ab0a958047dbf5d3957b2c8e33161b0d5c7ebb965d345fba4168f54bdffe9f4e",
+                "sha256_in_prefix": "ab0a958047dbf5d3957b2c8e33161b0d5c7ebb965d345fba4168f54bdffe9f4e",
+                "size_in_bytes": 3362
+            },
+            {
+                "_path": "share/man/man1/pkgdata.1",
+                "path_type": "hardlink",
+                "sha256": "5e58fbef6482324addc30ed5432c94626660f912481094ff5b756fbeb898868d",
+                "sha256_in_prefix": "5e58fbef6482324addc30ed5432c94626660f912481094ff5b756fbeb898868d",
+                "size_in_bytes": 7089
+            },
+            {
+                "_path": "share/man/man8/genccode.8",
+                "path_type": "hardlink",
+                "sha256": "58f2e7a995e97e2a27539bf5d3b67f5521b038e073427e2b844b5c8fa4ace2a8",
+                "sha256_in_prefix": "58f2e7a995e97e2a27539bf5d3b67f5521b038e073427e2b844b5c8fa4ace2a8",
+                "size_in_bytes": 2934
+            },
+            {
+                "_path": "share/man/man8/gencmn.8",
+                "path_type": "hardlink",
+                "sha256": "f04607ffeef8f6c2e41e31e88f930f9bdaa35d21cf7919e05c83014f726039e5",
+                "sha256_in_prefix": "f04607ffeef8f6c2e41e31e88f930f9bdaa35d21cf7919e05c83014f726039e5",
+                "size_in_bytes": 3332
+            },
+            {
+                "_path": "share/man/man8/gensprep.8",
+                "path_type": "hardlink",
+                "sha256": "5084b8874c538b00bdc137df390c44293290e58432349bf36ee0d7ec2daed195",
+                "sha256_in_prefix": "5084b8874c538b00bdc137df390c44293290e58432349bf36ee0d7ec2daed195",
+                "size_in_bytes": 2719
+            },
+            {
+                "_path": "share/man/man8/icupkg.8",
+                "path_type": "hardlink",
+                "sha256": "e903265488183b4dc962772ac62fb2b1f4e587ddfbd8ed429971d31efbaa732f",
+                "sha256_in_prefix": "e903265488183b4dc962772ac62fb2b1f4e587ddfbd8ed429971d31efbaa732f",
+                "size_in_bytes": 5109
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "45c4961b3bdf4e95b9f37f69fe9531449789a3737dc4006b8e582747c6c2dc09",
+    "size": 14115951,
+    "subdir": "osx-arm64",
+    "timestamp": 1792691562690,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/icu-79.1-py311h7f96da7_0.conda",
+    "version": "79.1"
+}

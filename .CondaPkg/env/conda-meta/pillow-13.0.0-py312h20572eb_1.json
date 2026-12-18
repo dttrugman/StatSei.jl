@@ -1,0 +1,1791 @@
+{
+    "arch": "arm64",
+    "build": "py312h20572eb_1",
+    "build_number": 1,
+    "build_string": "py312h20572eb_1",
+    "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+    "constrains": [],
+    "depends": [
+        "python",
+        "__osx >=11.0",
+        "python_abi 3.12.* *_cp312",
+        "zlib-ng >=2.3.3,<2.4.0a0",
+        "libwebp-base >=1.6.0,<2.0a0",
+        "lcms2 >=2.20,<3.0a0",
+        "libfreetype >=2.14.3",
+        "libfreetype6 >=2.14.3",
+        "tk >=8.6.13,<8.7.0a0",
+        "libjpeg-turbo >=3.2.1,<4.0a0",
+        "openjpeg >=2.5.4,<3.0a0",
+        "libtiff >=4.7.2,<4.8.0a0",
+        "libxcb >=1.17.0,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/pillow-13.0.0-py312h20572eb_1",
+    "files": [
+        "lib/python3.12/site-packages/PIL/AvifImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/BdfFontFile.py",
+        "lib/python3.12/site-packages/PIL/BlpImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/BmpImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/BufrStubImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/ContainerIO.py",
+        "lib/python3.12/site-packages/PIL/CurImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/DcxImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/DdsImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/EpsImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/ExifTags.py",
+        "lib/python3.12/site-packages/PIL/FitsImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/FliImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/FontFile.py",
+        "lib/python3.12/site-packages/PIL/FpxImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/FtexImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/GbrImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/GdImageFile.py",
+        "lib/python3.12/site-packages/PIL/GifImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/GimpGradientFile.py",
+        "lib/python3.12/site-packages/PIL/GimpPaletteFile.py",
+        "lib/python3.12/site-packages/PIL/GribStubImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/Hdf5StubImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/IcnsImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/IcoImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/ImImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/Image.py",
+        "lib/python3.12/site-packages/PIL/ImageChops.py",
+        "lib/python3.12/site-packages/PIL/ImageCms.py",
+        "lib/python3.12/site-packages/PIL/ImageColor.py",
+        "lib/python3.12/site-packages/PIL/ImageDraw.py",
+        "lib/python3.12/site-packages/PIL/ImageDraw2.py",
+        "lib/python3.12/site-packages/PIL/ImageEnhance.py",
+        "lib/python3.12/site-packages/PIL/ImageFile.py",
+        "lib/python3.12/site-packages/PIL/ImageFilter.py",
+        "lib/python3.12/site-packages/PIL/ImageFont.py",
+        "lib/python3.12/site-packages/PIL/ImageGrab.py",
+        "lib/python3.12/site-packages/PIL/ImageMath.py",
+        "lib/python3.12/site-packages/PIL/ImageMode.py",
+        "lib/python3.12/site-packages/PIL/ImageMorph.py",
+        "lib/python3.12/site-packages/PIL/ImageOps.py",
+        "lib/python3.12/site-packages/PIL/ImagePalette.py",
+        "lib/python3.12/site-packages/PIL/ImagePath.py",
+        "lib/python3.12/site-packages/PIL/ImageQt.py",
+        "lib/python3.12/site-packages/PIL/ImageSequence.py",
+        "lib/python3.12/site-packages/PIL/ImageShow.py",
+        "lib/python3.12/site-packages/PIL/ImageStat.py",
+        "lib/python3.12/site-packages/PIL/ImageText.py",
+        "lib/python3.12/site-packages/PIL/ImageTk.py",
+        "lib/python3.12/site-packages/PIL/ImageTransform.py",
+        "lib/python3.12/site-packages/PIL/ImageWin.py",
+        "lib/python3.12/site-packages/PIL/ImtImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/IptcImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/Jpeg2KImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/JpegImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/JpegPresets.py",
+        "lib/python3.12/site-packages/PIL/McIdasImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/MicImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/MpegImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/MpoImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/MspImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/PSDraw.py",
+        "lib/python3.12/site-packages/PIL/PaletteFile.py",
+        "lib/python3.12/site-packages/PIL/PalmImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/PcdImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/PcfFontFile.py",
+        "lib/python3.12/site-packages/PIL/PcxImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/PdfImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/PdfParser.py",
+        "lib/python3.12/site-packages/PIL/PixarImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/PngImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/PpmImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/PsdImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/QoiImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/SgiImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/SpiderImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/SunImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/TarIO.py",
+        "lib/python3.12/site-packages/PIL/TgaImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/TiffImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/TiffTags.py",
+        "lib/python3.12/site-packages/PIL/WalImageFile.py",
+        "lib/python3.12/site-packages/PIL/WebPImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/WmfImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/XVThumbImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/XbmImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/XpmImagePlugin.py",
+        "lib/python3.12/site-packages/PIL/__init__.py",
+        "lib/python3.12/site-packages/PIL/__main__.py",
+        "lib/python3.12/site-packages/PIL/__pycache__/AvifImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/BdfFontFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/BlpImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/BmpImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/BufrStubImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ContainerIO.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/CurImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/DcxImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/DdsImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/EpsImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ExifTags.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/FitsImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/FliImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/FontFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/FpxImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/FtexImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/GbrImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/GdImageFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/GifImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/GimpGradientFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/GimpPaletteFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/GribStubImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/Hdf5StubImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/IcnsImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/IcoImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/Image.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageChops.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageCms.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageColor.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageDraw.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageDraw2.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageEnhance.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageFilter.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageFont.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageGrab.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageMath.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageMode.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageMorph.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageOps.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImagePalette.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImagePath.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageQt.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageSequence.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageShow.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageStat.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageText.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageTk.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageTransform.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImageWin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/ImtImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/IptcImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/Jpeg2KImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/JpegImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/JpegPresets.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/McIdasImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/MicImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/MpegImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/MpoImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/MspImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PSDraw.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PaletteFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PalmImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PcdImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PcfFontFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PcxImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PdfImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PdfParser.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PixarImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PngImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PpmImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/PsdImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/QoiImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/SgiImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/SpiderImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/SunImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/TarIO.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/TgaImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/TiffImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/TiffTags.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/WalImageFile.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/WebPImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/WmfImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/XVThumbImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/XbmImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/XpmImagePlugin.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/__init__.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/__main__.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/_binary.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/_deprecate.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/_tkinter_finder.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/_typing.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/_util.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/_version.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/features.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/__pycache__/report.cpython-312.pyc",
+        "lib/python3.12/site-packages/PIL/_avif.pyi",
+        "lib/python3.12/site-packages/PIL/_binary.py",
+        "lib/python3.12/site-packages/PIL/_deprecate.py",
+        "lib/python3.12/site-packages/PIL/_imaging.cpython-312-darwin.so",
+        "lib/python3.12/site-packages/PIL/_imaging.pyi",
+        "lib/python3.12/site-packages/PIL/_imagingcms.cpython-312-darwin.so",
+        "lib/python3.12/site-packages/PIL/_imagingcms.pyi",
+        "lib/python3.12/site-packages/PIL/_imagingft.cpython-312-darwin.so",
+        "lib/python3.12/site-packages/PIL/_imagingft.pyi",
+        "lib/python3.12/site-packages/PIL/_imagingmath.cpython-312-darwin.so",
+        "lib/python3.12/site-packages/PIL/_imagingmath.pyi",
+        "lib/python3.12/site-packages/PIL/_imagingmorph.cpython-312-darwin.so",
+        "lib/python3.12/site-packages/PIL/_imagingmorph.pyi",
+        "lib/python3.12/site-packages/PIL/_imagingtk.cpython-312-darwin.so",
+        "lib/python3.12/site-packages/PIL/_imagingtk.pyi",
+        "lib/python3.12/site-packages/PIL/_tkinter_finder.py",
+        "lib/python3.12/site-packages/PIL/_typing.py",
+        "lib/python3.12/site-packages/PIL/_util.py",
+        "lib/python3.12/site-packages/PIL/_version.py",
+        "lib/python3.12/site-packages/PIL/_webp.cpython-312-darwin.so",
+        "lib/python3.12/site-packages/PIL/_webp.pyi",
+        "lib/python3.12/site-packages/PIL/features.py",
+        "lib/python3.12/site-packages/PIL/py.typed",
+        "lib/python3.12/site-packages/PIL/report.py",
+        "lib/python3.12/site-packages/pillow-13.0.0.dist-info/INSTALLER",
+        "lib/python3.12/site-packages/pillow-13.0.0.dist-info/METADATA",
+        "lib/python3.12/site-packages/pillow-13.0.0.dist-info/RECORD",
+        "lib/python3.12/site-packages/pillow-13.0.0.dist-info/REQUESTED",
+        "lib/python3.12/site-packages/pillow-13.0.0.dist-info/WHEEL",
+        "lib/python3.12/site-packages/pillow-13.0.0.dist-info/direct_url.json",
+        "lib/python3.12/site-packages/pillow-13.0.0.dist-info/licenses/LICENSE",
+        "lib/python3.12/site-packages/pillow-13.0.0.dist-info/top_level.txt"
+    ],
+    "fn": "pillow-13.0.0-py312h20572eb_1.conda",
+    "license": "HPND",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/pillow-13.0.0-py312h20572eb_1",
+        "type": 1
+    },
+    "md5": "3002886a5ac47b048c9a4779c53df339",
+    "name": "pillow",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/pillow-13.0.0-py312h20572eb_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.12/site-packages/PIL/AvifImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "7d5c9addebc40cdbb6d9d7643e303c388bb9fd302838a750319565f6090dddb9",
+                "sha256_in_prefix": "7d5c9addebc40cdbb6d9d7643e303c388bb9fd302838a750319565f6090dddb9",
+                "size_in_bytes": 9419
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/BdfFontFile.py",
+                "path_type": "hardlink",
+                "sha256": "77ca2d9ac0cfd7fe08f70cb82298f743ccc546f478cd28feecbbe55056dc4556",
+                "sha256_in_prefix": "77ca2d9ac0cfd7fe08f70cb82298f743ccc546f478cd28feecbbe55056dc4556",
+                "size_in_bytes": 3260
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/BlpImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "8f603c8fbe741c044577f8a5852c678ffe9c57a573b9db2b904e8094a3aa0e32",
+                "sha256_in_prefix": "8f603c8fbe741c044577f8a5852c678ffe9c57a573b9db2b904e8094a3aa0e32",
+                "size_in_bytes": 16529
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/BmpImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "778ffbc6dfb15b7cba970a5962dafaf721cf8784ff13a140dccab25436c0ac9c",
+                "sha256_in_prefix": "778ffbc6dfb15b7cba970a5962dafaf721cf8784ff13a140dccab25436c0ac9c",
+                "size_in_bytes": 20391
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/BufrStubImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "20cd04cee3c05601e94ff56ea735dc397269c504fa667dc68a6740d05cb9b618",
+                "sha256_in_prefix": "20cd04cee3c05601e94ff56ea735dc397269c504fa667dc68a6740d05cb9b618",
+                "size_in_bytes": 1675
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ContainerIO.py",
+                "path_type": "hardlink",
+                "sha256": "b90898580337cba237436dacf897048e414d3d96e009a80877c441046b514d3c",
+                "sha256_in_prefix": "b90898580337cba237436dacf897048e414d3d96e009a80877c441046b514d3c",
+                "size_in_bytes": 4647
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/CurImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "ac6d237f4fafcfa8fe76e4b087cca78f2a42103ef99062ab8e755ad2de6b5ee0",
+                "sha256_in_prefix": "ac6d237f4fafcfa8fe76e4b087cca78f2a42103ef99062ab8e755ad2de6b5ee0",
+                "size_in_bytes": 2747
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/DcxImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "1b5cf45c25491a78e417ddf8c67b7e56de97885c2b5bfa69868790b226078e3d",
+                "sha256_in_prefix": "1b5cf45c25491a78e417ddf8c67b7e56de97885c2b5bfa69868790b226078e3d",
+                "size_in_bytes": 2318
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/DdsImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "133b4bfe48e78e3096e065431cfe873d00b7abb4b5039833b297692e7fa38c9c",
+                "sha256_in_prefix": "133b4bfe48e78e3096e065431cfe873d00b7abb4b5039833b297692e7fa38c9c",
+                "size_in_bytes": 19182
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/EpsImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "a6f288068186c0a0cf3ca3709552df4e7c7b332069d8907fd7618c7a43a04460",
+                "sha256_in_prefix": "a6f288068186c0a0cf3ca3709552df4e7c7b332069d8907fd7618c7a43a04460",
+                "size_in_bytes": 17133
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ExifTags.py",
+                "path_type": "hardlink",
+                "sha256": "8bf09947c265a4cdadb0daaeeab597ec52820f79e1d3dc236e518e873dd0ec4f",
+                "sha256_in_prefix": "8bf09947c265a4cdadb0daaeeab597ec52820f79e1d3dc236e518e873dd0ec4f",
+                "size_in_bytes": 9918
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/FitsImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "0033984c0c8f97e8d03a46f75cb421293b43fc7ed79e2031695e576d6213c464",
+                "sha256_in_prefix": "0033984c0c8f97e8d03a46f75cb421293b43fc7ed79e2031695e576d6213c464",
+                "size_in_bytes": 5365
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/FliImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "fdec8e67a3019152ab5365234d60686524f4c3bebbafb946bf1cf72ced6cda19",
+                "sha256_in_prefix": "fdec8e67a3019152ab5365234d60686524f4c3bebbafb946bf1cf72ced6cda19",
+                "size_in_bytes": 5170
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/FontFile.py",
+                "path_type": "hardlink",
+                "sha256": "f1ad4c036be09fce0a08765d42e0ccf65c784c1e238f41b5c3f7a85f8f04fe3f",
+                "sha256_in_prefix": "f1ad4c036be09fce0a08765d42e0ccf65c784c1e238f41b5c3f7a85f8f04fe3f",
+                "size_in_bytes": 4323
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/FpxImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "40a859a4573cf5e94ba4e9041b4485ebeed9f5dedd38054e3a99473c55d90864",
+                "sha256_in_prefix": "40a859a4573cf5e94ba4e9041b4485ebeed9f5dedd38054e3a99473c55d90864",
+                "size_in_bytes": 7498
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/FtexImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "7f95e8baf6ad63c1569870d93beb4dd49b763d93430290654ec2ac3e5f942b63",
+                "sha256_in_prefix": "7f95e8baf6ad63c1569870d93beb4dd49b763d93430290654ec2ac3e5f942b63",
+                "size_in_bytes": 3713
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/GbrImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "3545646e393680d5cc635aa3643d634131a9c6213b9cc3c4cc276fc269fb7044",
+                "sha256_in_prefix": "3545646e393680d5cc635aa3643d634131a9c6213b9cc3c4cc276fc269fb7044",
+                "size_in_bytes": 3065
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/GdImageFile.py",
+                "path_type": "hardlink",
+                "sha256": "5f73e93245a796a0cd8ee1ed1ae20dd7a3c2d7ebe7fa98c0b3e37f64a381a77c",
+                "sha256_in_prefix": "5f73e93245a796a0cd8ee1ed1ae20dd7a3c2d7ebe7fa98c0b3e37f64a381a77c",
+                "size_in_bytes": 2932
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/GifImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "10de47f8b414ee9d1478b469a0f7ed38fe5cf4da2a14313989ecc75469c798cb",
+                "sha256_in_prefix": "10de47f8b414ee9d1478b469a0f7ed38fe5cf4da2a14313989ecc75469c798cb",
+                "size_in_bytes": 39604
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/GimpGradientFile.py",
+                "path_type": "hardlink",
+                "sha256": "3456596b4ad84c9492482deb3820573a15b817a1ce3b55eab0069f9e542021d7",
+                "sha256_in_prefix": "3456596b4ad84c9492482deb3820573a15b817a1ce3b55eab0069f9e542021d7",
+                "size_in_bytes": 4027
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/GimpPaletteFile.py",
+                "path_type": "hardlink",
+                "sha256": "0f5b7cebe76f5bc92951c4eac9a6bc5875c2a7a683c42de438e6ecdbc176d98f",
+                "sha256_in_prefix": "0f5b7cebe76f5bc92951c4eac9a6bc5875c2a7a683c42de438e6ecdbc176d98f",
+                "size_in_bytes": 1888
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/GribStubImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "b192ff430da9a39cb25c51b4a401d443558634e4fc7b25d4b58097d89f0da1d8",
+                "sha256_in_prefix": "b192ff430da9a39cb25c51b4a401d443558634e4fc7b25d4b58097d89f0da1d8",
+                "size_in_bytes": 1704
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/Hdf5StubImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "9f8a32aa127b0215c53f06f8a11dccc5aa807c0daf4e8ab14d531f1723c46b38",
+                "sha256_in_prefix": "9f8a32aa127b0215c53f06f8a11dccc5aa807c0daf4e8ab14d531f1723c46b38",
+                "size_in_bytes": 1686
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/IcnsImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "c4d2de3c0cddbb8458aaf6b872d1e8a3dbcefa39bac9a4aec71fdbe335e113a8",
+                "sha256_in_prefix": "c4d2de3c0cddbb8458aaf6b872d1e8a3dbcefa39bac9a4aec71fdbe335e113a8",
+                "size_in_bytes": 12479
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/IcoImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "b771b2582490349e83ad296df2727036bca5f4b8ea87e1b756193cc59f08741b",
+                "sha256_in_prefix": "b771b2582490349e83ad296df2727036bca5f4b8ea87e1b756193cc59f08741b",
+                "size_in_bytes": 13817
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "10e53c037685b09bdf0dfb546b0fe0f2f56a6162ee15b9c902327d552238a37e",
+                "sha256_in_prefix": "10e53c037685b09bdf0dfb546b0fe0f2f56a6162ee15b9c902327d552238a37e",
+                "size_in_bytes": 11832
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/Image.py",
+                "path_type": "hardlink",
+                "sha256": "04050c2d4dd67931ce8c3cfdbc49ac4a6944d379d037c8f1d5eeeb67fba29a10",
+                "sha256_in_prefix": "04050c2d4dd67931ce8c3cfdbc49ac4a6944d379d037c8f1d5eeeb67fba29a10",
+                "size_in_bytes": 153846
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageChops.py",
+                "path_type": "hardlink",
+                "sha256": "9443089e2ab9bba37caf454bb6509c8c05b947275b9895b891f8fab9fe8b476a",
+                "sha256_in_prefix": "9443089e2ab9bba37caf454bb6509c8c05b947275b9895b891f8fab9fe8b476a",
+                "size_in_bytes": 7077
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageCms.py",
+                "path_type": "hardlink",
+                "sha256": "9e161faa0807179b599d8fd7fa1de1078010ba34087201e092a77d7c9194b1fc",
+                "sha256_in_prefix": "9e161faa0807179b599d8fd7fa1de1078010ba34087201e092a77d7c9194b1fc",
+                "size_in_bytes": 40163
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageColor.py",
+                "path_type": "hardlink",
+                "sha256": "a20b0d2eab7e6d2d095fd36e3da71446d874f408f296e2641875ddfc78295070",
+                "sha256_in_prefix": "a20b0d2eab7e6d2d095fd36e3da71446d874f408f296e2641875ddfc78295070",
+                "size_in_bytes": 9488
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageDraw.py",
+                "path_type": "hardlink",
+                "sha256": "9f4f14b890236731df684c3c9334487af7704bf1b83434481aa8636c5892ffe1",
+                "sha256_in_prefix": "9f4f14b890236731df684c3c9334487af7704bf1b83434481aa8636c5892ffe1",
+                "size_in_bytes": 35407
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageDraw2.py",
+                "path_type": "hardlink",
+                "sha256": "d4da845bca46ba0812fcc04b686616fb08e2d506f18551db6f0f065c4e8d3047",
+                "sha256_in_prefix": "d4da845bca46ba0812fcc04b686616fb08e2d506f18551db6f0f065c4e8d3047",
+                "size_in_bytes": 7334
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageEnhance.py",
+                "path_type": "hardlink",
+                "sha256": "cdd4a9458df340bce21680153f5b8065c091c1d79d9530974317ad5d1034caf5",
+                "sha256_in_prefix": "cdd4a9458df340bce21680153f5b8065c091c1d79d9530974317ad5d1034caf5",
+                "size_in_bytes": 3582
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageFile.py",
+                "path_type": "hardlink",
+                "sha256": "55a48a69263e4b4d52fc3b419103c92836cf259a4f6383f93d65e1f22aab0c04",
+                "sha256_in_prefix": "55a48a69263e4b4d52fc3b419103c92836cf259a4f6383f93d65e1f22aab0c04",
+                "size_in_bytes": 30240
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageFilter.py",
+                "path_type": "hardlink",
+                "sha256": "d54985fcaec43ced7bfeb4eba4600dea4482559a2811ff0e7caad1a72f6b5f43",
+                "sha256_in_prefix": "d54985fcaec43ced7bfeb4eba4600dea4482559a2811ff0e7caad1a72f6b5f43",
+                "size_in_bytes": 18937
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageFont.py",
+                "path_type": "hardlink",
+                "sha256": "9182befa0e4047e8df244ca9e8534fdb52312bcf10219629c608c91efe8a6821",
+                "sha256_in_prefix": "9182befa0e4047e8df244ca9e8534fdb52312bcf10219629c608c91efe8a6821",
+                "size_in_bytes": 63900
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageGrab.py",
+                "path_type": "hardlink",
+                "sha256": "54b1f0c2a04541f23503c8ec6dc0aeac3dde9df9063f6d3147c82af2232680ab",
+                "sha256_in_prefix": "54b1f0c2a04541f23503c8ec6dc0aeac3dde9df9063f6d3147c82af2232680ab",
+                "size_in_bytes": 8096
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageMath.py",
+                "path_type": "hardlink",
+                "sha256": "5cfa1434c498968fbd4a7708760c5d2c7cfafbc334b68de87758549f3047b839",
+                "sha256_in_prefix": "5cfa1434c498968fbd4a7708760c5d2c7cfafbc334b68de87758549f3047b839",
+                "size_in_bytes": 10338
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageMode.py",
+                "path_type": "hardlink",
+                "sha256": "b673e835526da9d855402d4c025d4eca56272d132e63b145d309d2ebe5476001",
+                "sha256_in_prefix": "b673e835526da9d855402d4c025d4eca56272d132e63b145d309d2ebe5476001",
+                "size_in_bytes": 2395
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageMorph.py",
+                "path_type": "hardlink",
+                "sha256": "4c5a1a35a50288d9c356ede25d8d67a056407c1e107398db357e4496024dd1ed",
+                "sha256_in_prefix": "4c5a1a35a50288d9c356ede25d8d67a056407c1e107398db357e4496024dd1ed",
+                "size_in_bytes": 10385
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageOps.py",
+                "path_type": "hardlink",
+                "sha256": "ab8f2f995bb77b95e71e69f985ba8d1087e138e8f362a1183fc7a252c457604d",
+                "sha256_in_prefix": "ab8f2f995bb77b95e71e69f985ba8d1087e138e8f362a1183fc7a252c457604d",
+                "size_in_bytes": 27782
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImagePalette.py",
+                "path_type": "hardlink",
+                "sha256": "62299569a0a3304fcbcbbed5bbe442cf5760e12ca7834a99aba4651e333a73ab",
+                "sha256_in_prefix": "62299569a0a3304fcbcbbed5bbe442cf5760e12ca7834a99aba4651e333a73ab",
+                "size_in_bytes": 10096
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImagePath.py",
+                "path_type": "hardlink",
+                "sha256": "e72506e570948a5d4a2934c0ffc3e01a172683e9a7b9ef862b41704c19618f0e",
+                "sha256_in_prefix": "e72506e570948a5d4a2934c0ffc3e01a172683e9a7b9ef862b41704c19618f0e",
+                "size_in_bytes": 371
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageQt.py",
+                "path_type": "hardlink",
+                "sha256": "47febee43f5d77222f464edce61e7eae03d627db558af78cb88410aff501745e",
+                "sha256_in_prefix": "47febee43f5d77222f464edce61e7eae03d627db558af78cb88410aff501745e",
+                "size_in_bytes": 7055
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageSequence.py",
+                "path_type": "hardlink",
+                "sha256": "023ad8b469f345224cedec8e31655d72a5b8b30dfec1830bbe4284c12fd7055b",
+                "sha256_in_prefix": "023ad8b469f345224cedec8e31655d72a5b8b30dfec1830bbe4284c12fd7055b",
+                "size_in_bytes": 2317
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageShow.py",
+                "path_type": "hardlink",
+                "sha256": "aa6687ceef56beaf630785b7c14796b8ccb3b32d5321c89c29faef6d2505cf70",
+                "sha256_in_prefix": "aa6687ceef56beaf630785b7c14796b8ccb3b32d5321c89c29faef6d2505cf70",
+                "size_in_bytes": 10406
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageStat.py",
+                "path_type": "hardlink",
+                "sha256": "e761e894621ed0b9460f85cf07c0289e931ab4abd70bd5e7367b4f97f1991a12",
+                "sha256_in_prefix": "e761e894621ed0b9460f85cf07c0289e931ab4abd70bd5e7367b4f97f1991a12",
+                "size_in_bytes": 5507
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageText.py",
+                "path_type": "hardlink",
+                "sha256": "8d5880474c51cc437b8f3ef6c7920a5189aff77339db53a5b9f508de719e3590",
+                "sha256_in_prefix": "8d5880474c51cc437b8f3ef6c7920a5189aff77339db53a5b9f508de719e3590",
+                "size_in_bytes": 18657
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageTk.py",
+                "path_type": "hardlink",
+                "sha256": "c04c6493e880620007f07bf3fcf30e190b805ec573e6e43c6b4fed70357947f5",
+                "sha256_in_prefix": "c04c6493e880620007f07bf3fcf30e190b805ec573e6e43c6b4fed70357947f5",
+                "size_in_bytes": 8172
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageTransform.py",
+                "path_type": "hardlink",
+                "sha256": "51c71f789a92fa3909ef0dd375abe150159f6bf257f2e5d6d63512c69e6a48a0",
+                "sha256_in_prefix": "51c71f789a92fa3909ef0dd375abe150159f6bf257f2e5d6d63512c69e6a48a0",
+                "size_in_bytes": 3964
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImageWin.py",
+                "path_type": "hardlink",
+                "sha256": "c451019b8890649af73ec1aeb07788724ce4331f188bcc3946b50f24a1a4d202",
+                "sha256_in_prefix": "c451019b8890649af73ec1aeb07788724ce4331f188bcc3946b50f24a1a4d202",
+                "size_in_bytes": 8098
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/ImtImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "86d45657568be5006a8432cc70a33535a592fffd3046341c2cc6b4dbb8b7d57d",
+                "sha256_in_prefix": "86d45657568be5006a8432cc70a33535a592fffd3046341c2cc6b4dbb8b7d57d",
+                "size_in_bytes": 2665
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/IptcImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "6337bf6c2e5849799dac3f30b3d6f4bdb9f7aa05084312136eddc669ceeef835",
+                "sha256_in_prefix": "6337bf6c2e5849799dac3f30b3d6f4bdb9f7aa05084312136eddc669ceeef835",
+                "size_in_bytes": 6491
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/Jpeg2KImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "f50e79ef315d2fb9b14a70225082373e5a3905e15646aa8c4c781a943a1360df",
+                "sha256_in_prefix": "f50e79ef315d2fb9b14a70225082373e5a3905e15646aa8c4c781a943a1360df",
+                "size_in_bytes": 14834
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/JpegImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "43ede4e4c76826e9c4ce9b7dbcfbae61abb09b9955816a88a0d775de28220bba",
+                "sha256_in_prefix": "43ede4e4c76826e9c4ce9b7dbcfbae61abb09b9955816a88a0d775de28220bba",
+                "size_in_bytes": 32038
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/JpegPresets.py",
+                "path_type": "hardlink",
+                "sha256": "c4a931b287992b806da20472a6fd53beae5b43d6bf8d914ae33b469b99a1b018",
+                "sha256_in_prefix": "c4a931b287992b806da20472a6fd53beae5b43d6bf8d914ae33b469b99a1b018",
+                "size_in_bytes": 12371
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/McIdasImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "bdd9412edd3924ad3696d87463eadef11ce9a2faec7b7c0f3e439880bf0bab44",
+                "sha256_in_prefix": "bdd9412edd3924ad3696d87463eadef11ce9a2faec7b7c0f3e439880bf0bab44",
+                "size_in_bytes": 1908
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/MicImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "63a00f44c8a639fe4a937f851d59e6618db4c0cf70c867a3a255e804b40e4c65",
+                "sha256_in_prefix": "63a00f44c8a639fe4a937f851d59e6618db4c0cf70c867a3a255e804b40e4c65",
+                "size_in_bytes": 2688
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/MpegImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "d5aec9c58619b3cb4f1784c3fd7cc12c83b874ef8ac5e6604ebcffe455d4883a",
+                "sha256_in_prefix": "d5aec9c58619b3cb4f1784c3fd7cc12c83b874ef8ac5e6604ebcffe455d4883a",
+                "size_in_bytes": 2091
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/MpoImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "73480afd2311cc30d20fce9ee0d6eba750de90876d4b1f4520ed0f0b5c7c6dfa",
+                "sha256_in_prefix": "73480afd2311cc30d20fce9ee0d6eba750de90876d4b1f4520ed0f0b5c7c6dfa",
+                "size_in_bytes": 6997
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/MspImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "8e28773c59bae649f034c22b68d64ae4cdc9c26605947e34114e254dd458f8e6",
+                "sha256_in_prefix": "8e28773c59bae649f034c22b68d64ae4cdc9c26605947e34114e254dd458f8e6",
+                "size_in_bytes": 6142
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PSDraw.py",
+                "path_type": "hardlink",
+                "sha256": "9a107fec78589c500caed175d40e7ce03cf65cb6cded1e360e2b06280ace4026",
+                "sha256_in_prefix": "9a107fec78589c500caed175d40e7ce03cf65cb6cded1e360e2b06280ace4026",
+                "size_in_bytes": 7496
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PaletteFile.py",
+                "path_type": "hardlink",
+                "sha256": "8954b01a8d43c1f232131d3d285636f3cd34986b5f429e3c9aa0246de74a658b",
+                "sha256_in_prefix": "8954b01a8d43c1f232131d3d285636f3cd34986b5f429e3c9aa0246de74a658b",
+                "size_in_bytes": 1296
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PalmImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "d2dded0bdcbff2961cbcea04c260463484ce9db40a21fb13c5693a0fd234e698",
+                "sha256_in_prefix": "d2dded0bdcbff2961cbcea04c260463484ce9db40a21fb13c5693a0fd234e698",
+                "size_in_bytes": 8822
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PcdImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "fa09cc52a407d11f9a963b1dde7652f5e048d63ef98a3583fc765f69d13746c4",
+                "sha256_in_prefix": "fa09cc52a407d11f9a963b1dde7652f5e048d63ef98a3583fc765f69d13746c4",
+                "size_in_bytes": 1774
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PcfFontFile.py",
+                "path_type": "hardlink",
+                "sha256": "062b00838e08338a8757943a9292a89b37eeabba76304a38bf04f555ac8561b3",
+                "sha256_in_prefix": "062b00838e08338a8757943a9292a89b37eeabba76304a38bf04f555ac8561b3",
+                "size_in_bytes": 7009
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PcxImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "f6c031982ad43a0c28d39ca5dc03a96a33a8b32b9e669355bba4dc43ef5e0c34",
+                "sha256_in_prefix": "f6c031982ad43a0c28d39ca5dc03a96a33a8b32b9e669355bba4dc43ef5e0c34",
+                "size_in_bytes": 6444
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PdfImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "7de6837a2807fe1326ec521650ac869d2cce410973cf6bdda8319f0a1275ecce",
+                "sha256_in_prefix": "7de6837a2807fe1326ec521650ac869d2cce410973cf6bdda8319f0a1275ecce",
+                "size_in_bytes": 9173
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PdfParser.py",
+                "path_type": "hardlink",
+                "sha256": "1931bff76826dcbeb0702383a35c0fbf85310d7c49a7d92401fe3fc60fa3fff1",
+                "sha256_in_prefix": "1931bff76826dcbeb0702383a35c0fbf85310d7c49a7d92401fe3fc60fa3fff1",
+                "size_in_bytes": 39984
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PixarImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "2f60af2f631b194149cbbc95efad2045e2b96d04992741c396fe4c746bf320cd",
+                "sha256_in_prefix": "2f60af2f631b194149cbbc95efad2045e2b96d04992741c396fe4c746bf320cd",
+                "size_in_bytes": 1794
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PngImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "67608f9c458e2d1350997580bb6604a3ca4f351b3103f78430393b3c23d5e50d",
+                "sha256_in_prefix": "67608f9c458e2d1350997580bb6604a3ca4f351b3103f78430393b3c23d5e50d",
+                "size_in_bytes": 54151
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PpmImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "1a6b4dcb85493f97b2dca8ec4069cd66cb4947e6e1b30905404604e7be14e3e9",
+                "sha256_in_prefix": "1a6b4dcb85493f97b2dca8ec4069cd66cb4947e6e1b30905404604e7be14e3e9",
+                "size_in_bytes": 12433
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/PsdImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "7154b3a26d27236e33d318e68663c6dd763ae4a00b143c4f63bcab2108e12969",
+                "sha256_in_prefix": "7154b3a26d27236e33d318e68663c6dd763ae4a00b143c4f63bcab2108e12969",
+                "size_in_bytes": 8984
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/QoiImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "40ce66160adbd3bc0f5abf5c831de81b23b2851e4fbeb28e9e88bf97e40972ee",
+                "sha256_in_prefix": "40ce66160adbd3bc0f5abf5c831de81b23b2851e4fbeb28e9e88bf97e40972ee",
+                "size_in_bytes": 9020
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/SgiImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "b8d23659cfb6fd3cc7eb5c4174141a5e6931cb64f15b10f22c4fd0ba8a0c13b9",
+                "sha256_in_prefix": "b8d23659cfb6fd3cc7eb5c4174141a5e6931cb64f15b10f22c4fd0ba8a0c13b9",
+                "size_in_bytes": 6462
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/SpiderImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "f3b2147519e8ab919f528358e1386473432a2f7173e2b667a49b0a96934a8ebb",
+                "sha256_in_prefix": "f3b2147519e8ab919f528358e1386473432a2f7173e2b667a49b0a96934a8ebb",
+                "size_in_bytes": 10294
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/SunImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "f2151329b8c9deb24d753fc46eadce72fc8f0c5037e1181ec80785cd5ca12d59",
+                "sha256_in_prefix": "f2151329b8c9deb24d753fc46eadce72fc8f0c5037e1181ec80785cd5ca12d59",
+                "size_in_bytes": 4625
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/TarIO.py",
+                "path_type": "hardlink",
+                "sha256": "f058a10a3fe047a39d80b7d8b10494005cf9520dca78b39dd7d7827ade66f2c8",
+                "sha256_in_prefix": "f058a10a3fe047a39d80b7d8b10494005cf9520dca78b39dd7d7827ade66f2c8",
+                "size_in_bytes": 1640
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/TgaImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "eeb961e08ffd2e8a5e5d31a66fef4404a498e7874942e5b7f1c6e698880e8296",
+                "sha256_in_prefix": "eeb961e08ffd2e8a5e5d31a66fef4404a498e7874942e5b7f1c6e698880e8296",
+                "size_in_bytes": 8088
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/TiffImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "81838cc770909955b0d7021fac49071b3ce3d4c69f9305b03da12a4a0b0c5043",
+                "sha256_in_prefix": "81838cc770909955b0d7021fac49071b3ce3d4c69f9305b03da12a4a0b0c5043",
+                "size_in_bytes": 88258
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/TiffTags.py",
+                "path_type": "hardlink",
+                "sha256": "1aedff2bce1102bd7857bb5f894986bc788bc6c811c5b2753c38d493d25be964",
+                "sha256_in_prefix": "1aedff2bce1102bd7857bb5f894986bc788bc6c811c5b2753c38d493d25be964",
+                "size_in_bytes": 17323
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/WalImageFile.py",
+                "path_type": "hardlink",
+                "sha256": "41bfdc25f89430ce348362c9256a7c2ace8629a0bf44bff342b356ec9940ce07",
+                "sha256_in_prefix": "41bfdc25f89430ce348362c9256a7c2ace8629a0bf44bff342b356ec9940ce07",
+                "size_in_bytes": 5847
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/WebPImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "99cf0cad0c42b71a91ed83122c8c1aac20d60db32e3c897d3abd995e75dd6ec7",
+                "sha256_in_prefix": "99cf0cad0c42b71a91ed83122c8c1aac20d60db32e3c897d3abd995e75dd6ec7",
+                "size_in_bytes": 11105
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/WmfImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "0e116aa192a249d9d7469f4aad4d141afcd8295bb15c6da24c016d4d278bd7ab",
+                "sha256_in_prefix": "0e116aa192a249d9d7469f4aad4d141afcd8295bb15c6da24c016d4d278bd7ab",
+                "size_in_bytes": 5522
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/XVThumbImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "3ef75a7f971b193da344dc8b4c918e0368629ecfbc04b5e5ad3ae80b1b69d69a",
+                "sha256_in_prefix": "3ef75a7f971b193da344dc8b4c918e0368629ecfbc04b5e5ad3ae80b1b69d69a",
+                "size_in_bytes": 2126
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/XbmImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "208212c895882d4f86f6611359ef471070db41f6b956c96e90336fb7aa056395",
+                "sha256_in_prefix": "208212c895882d4f86f6611359ef471070db41f6b956c96e90336fb7aa056395",
+                "size_in_bytes": 3721
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/XpmImagePlugin.py",
+                "path_type": "hardlink",
+                "sha256": "b47dd3e03c01803b10acd2dc0e69e96405579dd2b9b7d287233e69cf5ac763fd",
+                "sha256_in_prefix": "b47dd3e03c01803b10acd2dc0e69e96405579dd2b9b7d287233e69cf5ac763fd",
+                "size_in_bytes": 5125
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "7361b6ad3878589affe5956e4a4da24d71398b0891fd3a8c15e9362217b4ca01",
+                "sha256_in_prefix": "7361b6ad3878589affe5956e4a4da24d71398b0891fd3a8c15e9362217b4ca01",
+                "size_in_bytes": 2035
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__main__.py",
+                "path_type": "hardlink",
+                "sha256": "2e98f8bde7fc988ee3035b1109402855869e78f0ff51cf3df3117973b5cbc750",
+                "sha256_in_prefix": "2e98f8bde7fc988ee3035b1109402855869e78f0ff51cf3df3117973b5cbc750",
+                "size_in_bytes": 133
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/AvifImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "e7abc5c2b2081c48af5f60bdc7440d78887b56d1eb9247226731352d7862c797",
+                "sha256_in_prefix": "e7abc5c2b2081c48af5f60bdc7440d78887b56d1eb9247226731352d7862c797",
+                "size_in_bytes": 12444
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/BdfFontFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "3379c599c92faec8a7b5a2ee8a2bf6b534271731509c42c9021b1fd7eec62e67",
+                "sha256_in_prefix": "3379c599c92faec8a7b5a2ee8a2bf6b534271731509c42c9021b1fd7eec62e67",
+                "size_in_bytes": 4408
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/BlpImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "036ca0b99139d32a50bf0ace695ae5f348962c6fe0267728fd98048d89974703",
+                "sha256_in_prefix": "036ca0b99139d32a50bf0ace695ae5f348962c6fe0267728fd98048d89974703",
+                "size_in_bytes": 23906
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/BmpImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "e5bd17998c8c0c953c11c699b073e20527bd9652e27b82a1ec76aec8b855453b",
+                "sha256_in_prefix": "e5bd17998c8c0c953c11c699b073e20527bd9652e27b82a1ec76aec8b855453b",
+                "size_in_bytes": 18681
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/BufrStubImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "eece326f72c64087f37d883923fab582a6dd764008751421bed86a30dc401834",
+                "sha256_in_prefix": "eece326f72c64087f37d883923fab582a6dd764008751421bed86a30dc401834",
+                "size_in_bytes": 2750
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ContainerIO.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "35f0c8bf000afc0658cb02fb217b091d60c119ad436f025b8a5b920b8bdde76e",
+                "sha256_in_prefix": "35f0c8bf000afc0658cb02fb217b091d60c119ad436f025b8a5b920b8bdde76e",
+                "size_in_bytes": 7274
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/CurImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "01c401ed5167f340c5ba4266baaf9a85cc6d7edec74f43e4ea177f28d914fbfe",
+                "sha256_in_prefix": "01c401ed5167f340c5ba4266baaf9a85cc6d7edec74f43e4ea177f28d914fbfe",
+                "size_in_bytes": 4445
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/DcxImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "a7231fbfa4546fdbd87dee989c0b1bdf90ef51b86449e5ae6d640fffd3b03745",
+                "sha256_in_prefix": "a7231fbfa4546fdbd87dee989c0b1bdf90ef51b86449e5ae6d640fffd3b03745",
+                "size_in_bytes": 3410
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/DdsImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "50ac368ea7418f0c5ee257558b5ce49aaee6bbf51ad892dfc339644d166cc27f",
+                "sha256_in_prefix": "50ac368ea7418f0c5ee257558b5ce49aaee6bbf51ad892dfc339644d166cc27f",
+                "size_in_bytes": 24655
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/EpsImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "6fb3d0eeeab0c67949cb77e2bdd6e4a33e4c58321fa19f03bd4081c65c178a55",
+                "sha256_in_prefix": "6fb3d0eeeab0c67949cb77e2bdd6e4a33e4c58321fa19f03bd4081c65c178a55",
+                "size_in_bytes": 16591
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ExifTags.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "a55783ae06f79a710c9d5e3fcfa78de0b374e3e701538b5114f0422bb8d7ff50",
+                "sha256_in_prefix": "a55783ae06f79a710c9d5e3fcfa78de0b374e3e701538b5114f0422bb8d7ff50",
+                "size_in_bytes": 11791
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/FitsImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "b376387f8da8d724c209e5667351395f8ada2df19532ea50a48eb06af8850aa6",
+                "sha256_in_prefix": "b376387f8da8d724c209e5667351395f8ada2df19532ea50a48eb06af8850aa6",
+                "size_in_bytes": 7083
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/FliImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "be57f20c2c65d318ae32fe60cda2f0673aaf339f654a610c2e638e297cb100dd",
+                "sha256_in_prefix": "be57f20c2c65d318ae32fe60cda2f0673aaf339f654a610c2e638e297cb100dd",
+                "size_in_bytes": 7519
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/FontFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "20a22df0e385c05eecb543c524f7ca474562f37a9d227ec53bdbb405a6507799",
+                "sha256_in_prefix": "20a22df0e385c05eecb543c524f7ca474562f37a9d227ec53bdbb405a6507799",
+                "size_in_bytes": 5896
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/FpxImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "faec73d0c527b501ab9a2ae453a3668df0b2dc012a939d8e3c04a050de79fe96",
+                "sha256_in_prefix": "faec73d0c527b501ab9a2ae453a3668df0b2dc012a939d8e3c04a050de79fe96",
+                "size_in_bytes": 8160
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/FtexImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "4a4745ddcab328ef707373f27fafad960461ea36c7e970d9b881b621ce1e9302",
+                "sha256_in_prefix": "4a4745ddcab328ef707373f27fafad960461ea36c7e970d9b881b621ce1e9302",
+                "size_in_bytes": 5707
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/GbrImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "18d6d69f505d0bb7d5feae75aa0d8068962fefb6d234d16b21cf324c2fc55694",
+                "sha256_in_prefix": "18d6d69f505d0bb7d5feae75aa0d8068962fefb6d234d16b21cf324c2fc55694",
+                "size_in_bytes": 4121
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/GdImageFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "23cd15aea50bf6cc5a7ab43f114c7aa4f34bd93d1c17001621c31a7c214bcfa0",
+                "sha256_in_prefix": "23cd15aea50bf6cc5a7ab43f114c7aa4f34bd93d1c17001621c31a7c214bcfa0",
+                "size_in_bytes": 3836
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/GifImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "78e172645d21b3c44176113721b0b585ee31054fa55f41e3483aada95cc26928",
+                "sha256_in_prefix": "78e172645d21b3c44176113721b0b585ee31054fa55f41e3483aada95cc26928",
+                "size_in_bytes": 44623
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/GimpGradientFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "f05bb91d63ebe1f7191677016d46a6de3d58d1fd90318abb0960f8b5ffa28514",
+                "sha256_in_prefix": "f05bb91d63ebe1f7191677016d46a6de3d58d1fd90318abb0960f8b5ffa28514",
+                "size_in_bytes": 5799
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/GimpPaletteFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "38ffd3f2386743615d61628c1f4be8e1d225822ca37c08445d0d0b80dbde9de6",
+                "sha256_in_prefix": "38ffd3f2386743615d61628c1f4be8e1d225822ca37c08445d0d0b80dbde9de6",
+                "size_in_bytes": 3025
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/GribStubImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "32a138bf9755e38499a078e08a48dfc336e49d0622a015328d167cc1bbfc45d9",
+                "sha256_in_prefix": "32a138bf9755e38499a078e08a48dfc336e49d0622a015328d167cc1bbfc45d9",
+                "size_in_bytes": 2838
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/Hdf5StubImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "0ec3fc2e1009bc2fe6d39af01e7573edbe43e32e41febc4d3d5095466650b707",
+                "sha256_in_prefix": "0ec3fc2e1009bc2fe6d39af01e7573edbe43e32e41febc4d3d5095466650b707",
+                "size_in_bytes": 2756
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/IcnsImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "29185cf164171f408a1b1dc097130985212de2145db754cdf1049f456d0a8fa4",
+                "sha256_in_prefix": "29185cf164171f408a1b1dc097130985212de2145db754cdf1049f456d0a8fa4",
+                "size_in_bytes": 17075
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/IcoImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "4bf3fe8efd89d01a59c4307674a92eb1fe20239ac8c58ddef0cc8954ceda508c",
+                "sha256_in_prefix": "4bf3fe8efd89d01a59c4307674a92eb1fe20239ac8c58ddef0cc8954ceda508c",
+                "size_in_bytes": 16483
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "d27ff770188615dfb9d40fb718403f91a49f9bfe9b08c2178c0107534e70cafa",
+                "sha256_in_prefix": "d27ff770188615dfb9d40fb718403f91a49f9bfe9b08c2178c0107534e70cafa",
+                "size_in_bytes": 13650
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/Image.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "0263098f7a9e2483e2135213de99eb881e94a9a0a2a08f6cc3f63ef11c436cd0",
+                "sha256_in_prefix": "0263098f7a9e2483e2135213de99eb881e94a9a0a2a08f6cc3f63ef11c436cd0",
+                "size_in_bytes": 181116
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageChops.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "c91c0a00aaf0186b040bf5e0b73e1bc1500beadefd1d992807ef530d071de41d",
+                "sha256_in_prefix": "c91c0a00aaf0186b040bf5e0b73e1bc1500beadefd1d992807ef530d071de41d",
+                "size_in_bytes": 10525
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageCms.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "bb057b03151bfa281236955c136bb9c22e022f4e57fce4d1c3e2207f527a6455",
+                "sha256_in_prefix": "bb057b03151bfa281236955c136bb9c22e022f4e57fce4d1c3e2207f527a6455",
+                "size_in_bytes": 41926
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageColor.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "c949d3868e8bae3744594003b6b467da8f68d0a37e3e35cda719b88aa59c4ccc",
+                "sha256_in_prefix": "c949d3868e8bae3744594003b6b467da8f68d0a37e3e35cda719b88aa59c4ccc",
+                "size_in_bytes": 13020
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageDraw.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "d3e63f6acabafa362f93a2ed22bd85301304cade9098334b6f07f01ef4223a35",
+                "sha256_in_prefix": "d3e63f6acabafa362f93a2ed22bd85301304cade9098334b6f07f01ef4223a35",
+                "size_in_bytes": 38813
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageDraw2.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "56912df200b6e0dd6ab5f69675ec3685f4f1adc1c3042cb2d5853760a2ac6abb",
+                "sha256_in_prefix": "56912df200b6e0dd6ab5f69675ec3685f4f1adc1c3042cb2d5853760a2ac6abb",
+                "size_in_bytes": 10110
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageEnhance.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "efbd2ff390b1a79c89cb4e40d88527a1f2d5a3a7c32463a025c0fbb1a09bb676",
+                "sha256_in_prefix": "efbd2ff390b1a79c89cb4e40d88527a1f2d5a3a7c32463a025c0fbb1a09bb676",
+                "size_in_bytes": 5570
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "51b4d8c8cb6440b90c2113cee11969e5c5a7fef4c6bce2e8a82cca40bab6fc0a",
+                "sha256_in_prefix": "51b4d8c8cb6440b90c2113cee11969e5c5a7fef4c6bce2e8a82cca40bab6fc0a",
+                "size_in_bytes": 36223
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageFilter.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "44540054faca6d48e34a0b8d15a266f1fe6d41628b631084afeb969fa7896859",
+                "sha256_in_prefix": "44540054faca6d48e34a0b8d15a266f1fe6d41628b631084afeb969fa7896859",
+                "size_in_bytes": 24008
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageFont.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "f41f98a036022f716d944238d4d95f9289248736175f41385b1605c90f65c142",
+                "sha256_in_prefix": "f41f98a036022f716d944238d4d95f9289248736175f41385b1605c90f65c142",
+                "size_in_bytes": 69550
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageGrab.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "874150f2c125a846939113e2c07dde230d62854efa144858ffe8f88d6008094a",
+                "sha256_in_prefix": "874150f2c125a846939113e2c07dde230d62854efa144858ffe8f88d6008094a",
+                "size_in_bytes": 8346
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageMath.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "7031f00a85b3fefbe28e8c81c06248e1e331fbb86aaec7f2bcea34e795afd7da",
+                "sha256_in_prefix": "7031f00a85b3fefbe28e8c81c06248e1e331fbb86aaec7f2bcea34e795afd7da",
+                "size_in_bytes": 14611
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageMode.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "bcb4f16cd331bfb0583b713961d570a9d20c1ec61446260a211ab486cc5eb165",
+                "sha256_in_prefix": "bcb4f16cd331bfb0583b713961d570a9d20c1ec61446260a211ab486cc5eb165",
+                "size_in_bytes": 2797
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageMorph.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "b22d9930ef8126002bb9732ad17cf21f7883001aac40ed519d32f91605dfa41b",
+                "sha256_in_prefix": "b22d9930ef8126002bb9732ad17cf21f7883001aac40ed519d32f91605dfa41b",
+                "size_in_bytes": 13236
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageOps.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "d0c5a190d4206a450177c04ec76c515a3d63c2718d156fd1d52bbf2c2c3997c2",
+                "sha256_in_prefix": "d0c5a190d4206a450177c04ec76c515a3d63c2718d156fd1d52bbf2c2c3997c2",
+                "size_in_bytes": 33100
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImagePalette.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "ae08986b2528c8e89e3ac05842143361176b49a50382e5ec440d541960fcd23d",
+                "sha256_in_prefix": "ae08986b2528c8e89e3ac05842143361176b49a50382e5ec440d541960fcd23d",
+                "size_in_bytes": 13635
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImagePath.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "7ef3d76c9200f2c9ccac02a0f3b581a6f04a6fa84963285912709519217cce1b",
+                "sha256_in_prefix": "7ef3d76c9200f2c9ccac02a0f3b581a6f04a6fa84963285912709519217cce1b",
+                "size_in_bytes": 563
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageQt.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "af74c04aed36ae8084188556cfa59911a25cfc563ea119d773849203160e059f",
+                "sha256_in_prefix": "af74c04aed36ae8084188556cfa59911a25cfc563ea119d773849203160e059f",
+                "size_in_bytes": 8533
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageSequence.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "200a01ef6da81d13ed8a80efdd59ac134bad50fd7133c8940717bd70938107bd",
+                "sha256_in_prefix": "200a01ef6da81d13ed8a80efdd59ac134bad50fd7133c8940717bd70938107bd",
+                "size_in_bytes": 3756
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageShow.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "af65c8e9002cde819127a7ad9d601026425ef7e880a9a1640c3eb8e7d334de2e",
+                "sha256_in_prefix": "af65c8e9002cde819127a7ad9d601026425ef7e880a9a1640c3eb8e7d334de2e",
+                "size_in_bytes": 14565
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageStat.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "b3f4fb4e30772e1d971f806b0a4e0d4a53c8fa0232f212568ce490136c57f5c7",
+                "sha256_in_prefix": "b3f4fb4e30772e1d971f806b0a4e0d4a53c8fa0232f212568ce490136c57f5c7",
+                "size_in_bytes": 7744
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageText.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "08a780777b1a7284cfeae8842952b5dba954078ec4ca5dbeb034319371af45cd",
+                "sha256_in_prefix": "08a780777b1a7284cfeae8842952b5dba954078ec4ca5dbeb034319371af45cd",
+                "size_in_bytes": 20410
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageTk.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "1e41ddc5f7f539b15bdc780f8b4cf54a421e9b5338a77e1b304eeca6988a560d",
+                "sha256_in_prefix": "1e41ddc5f7f539b15bdc780f8b4cf54a421e9b5338a77e1b304eeca6988a560d",
+                "size_in_bytes": 9640
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageTransform.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "c14306145f04e652291a261d15ed52e26e140d3ddeafb7334a31aacdf95cff02",
+                "sha256_in_prefix": "c14306145f04e652291a261d15ed52e26e140d3ddeafb7334a31aacdf95cff02",
+                "size_in_bytes": 5628
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImageWin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "e8625592c4b7c686b21f23c4c6cd6d2fc7b2d696aac5b988eee6bacba337939e",
+                "sha256_in_prefix": "e8625592c4b7c686b21f23c4c6cd6d2fc7b2d696aac5b988eee6bacba337939e",
+                "size_in_bytes": 12093
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/ImtImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "6006c18f7ce2544d146f0a63f29338173e363cf7b732602ddf48bceeb04c4e96",
+                "sha256_in_prefix": "6006c18f7ce2544d146f0a63f29338173e363cf7b732602ddf48bceeb04c4e96",
+                "size_in_bytes": 2759
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/IptcImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "57b078f08f692359a1cfd1ab99559b0dbfecacf3dc4c49bfddfa4c0f1cfb4fa8",
+                "sha256_in_prefix": "57b078f08f692359a1cfd1ab99559b0dbfecacf3dc4c49bfddfa4c0f1cfb4fa8",
+                "size_in_bytes": 8554
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/Jpeg2KImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "71af65c2e04ba4b457681bbc9221d6f9eca9d661bf1b294d209842c726e37776",
+                "sha256_in_prefix": "71af65c2e04ba4b457681bbc9221d6f9eca9d661bf1b294d209842c726e37776",
+                "size_in_bytes": 19081
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/JpegImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "fa893ce6ab0ddd229911fa15ff8681dcbde24b393d94551dd6d11bbc872b54c4",
+                "sha256_in_prefix": "fa893ce6ab0ddd229911fa15ff8681dcbde24b393d94551dd6d11bbc872b54c4",
+                "size_in_bytes": 34131
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/JpegPresets.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "33925be8c1057f15ef14dcc9163d5a82f37924732daee4a1c422159866066c99",
+                "sha256_in_prefix": "33925be8c1057f15ef14dcc9163d5a82f37924732daee4a1c422159866066c99",
+                "size_in_bytes": 8342
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/McIdasImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "e46277ee03f70446c16a4ed800f990b6490ef14f18bdc08a7cfb4186d25ae027",
+                "sha256_in_prefix": "e46277ee03f70446c16a4ed800f990b6490ef14f18bdc08a7cfb4186d25ae027",
+                "size_in_bytes": 2474
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/MicImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "229fd03e8ef1be598161c0f55b9c9794f3cde17ba56d8148d115c2520588b119",
+                "sha256_in_prefix": "229fd03e8ef1be598161c0f55b9c9794f3cde17ba56d8148d115c2520588b119",
+                "size_in_bytes": 4137
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/MpegImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "8e0d2dc42de9df7e7456236cca5f9ed53c955907841652f48978db0c8009f3df",
+                "sha256_in_prefix": "8e0d2dc42de9df7e7456236cca5f9ed53c955907841652f48978db0c8009f3df",
+                "size_in_bytes": 3919
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/MpoImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "975f9131cb700a6507928a9767d356f358dc80ed939ba6aab3055c436f7b07c8",
+                "sha256_in_prefix": "975f9131cb700a6507928a9767d356f358dc80ed939ba6aab3055c436f7b07c8",
+                "size_in_bytes": 9380
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/MspImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "ba4faf09d5acfb73b72d5d06daa52717b92576658b0b09b7063c3b10bd3e5afb",
+                "sha256_in_prefix": "ba4faf09d5acfb73b72d5d06daa52717b92576658b0b09b7063c3b10bd3e5afb",
+                "size_in_bytes": 6420
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PSDraw.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "20339372d63d0666d50bfa18109c411fb61e4778364337360bea3c1fb8cd1f52",
+                "sha256_in_prefix": "20339372d63d0666d50bfa18109c411fb61e4778364337360bea3c1fb8cd1f52",
+                "size_in_bytes": 8583
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PaletteFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "c4f6ba5812a9572de07daec49527467807b12cd3f202a9b039d365ed3d993ba4",
+                "sha256_in_prefix": "c4f6ba5812a9572de07daec49527467807b12cd3f202a9b039d365ed3d993ba4",
+                "size_in_bytes": 2224
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PalmImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "15a5277776cdfaa94f396e4c68e4aab273fff4268cfee63453a717c63b45e29e",
+                "sha256_in_prefix": "15a5277776cdfaa94f396e4c68e4aab273fff4268cfee63453a717c63b45e29e",
+                "size_in_bytes": 9439
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PcdImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "df5a6527b875358cfd5569fce9c668e27e2bda62ff697ede217a5efd4794574a",
+                "sha256_in_prefix": "df5a6527b875358cfd5569fce9c668e27e2bda62ff697ede217a5efd4794574a",
+                "size_in_bytes": 2686
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PcfFontFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "c2b9026f5c100a78a546016beeaefbaef24e51c525eaeacffb2b7c8db5f8f105",
+                "sha256_in_prefix": "c2b9026f5c100a78a546016beeaefbaef24e51c525eaeacffb2b7c8db5f8f105",
+                "size_in_bytes": 10435
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PcxImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "934da5972638c0f5e493ed7a219c39d409875c8e1122855bb63adaf0049f718b",
+                "sha256_in_prefix": "934da5972638c0f5e493ed7a219c39d409875c8e1122855bb63adaf0049f718b",
+                "size_in_bytes": 7866
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PdfImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "cd6fe88eab0301ca574bb4ef5ced8529376ef7c34256c864dbfb8462bf8dd81e",
+                "sha256_in_prefix": "cd6fe88eab0301ca574bb4ef5ced8529376ef7c34256c864dbfb8462bf8dd81e",
+                "size_in_bytes": 9627
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PdfParser.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "7342d87e89301b74f6a5669ab1ae011ab486b2f435bef3fa6d3d51ac0713a55d",
+                "sha256_in_prefix": "7342d87e89301b74f6a5669ab1ae011ab486b2f435bef3fa6d3d51ac0713a55d",
+                "size_in_bytes": 54697
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PixarImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "bbb9e253bedf4920f8e7a88372ce29aff9c3d49467f1742cde6dc31759f0f830",
+                "sha256_in_prefix": "bbb9e253bedf4920f8e7a88372ce29aff9c3d49467f1742cde6dc31759f0f830",
+                "size_in_bytes": 2227
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PngImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "a74eef71a305f65a76c296854366931c6836edff66d2caa5dea64df639681c33",
+                "sha256_in_prefix": "a74eef71a305f65a76c296854366931c6836edff66d2caa5dea64df639681c33",
+                "size_in_bytes": 64583
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PpmImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "27a8b52ed585f7c5a84c8d5453b7ab4e75e216d3958e4e5ae740370227ee4fb6",
+                "sha256_in_prefix": "27a8b52ed585f7c5a84c8d5453b7ab4e75e216d3958e4e5ae740370227ee4fb6",
+                "size_in_bytes": 14436
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/PsdImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "bdb27beacd6ccc0161e2f9d279bd92639a24c3231836cc80d2a507676a2e4b59",
+                "sha256_in_prefix": "bdb27beacd6ccc0161e2f9d279bd92639a24c3231836cc80d2a507676a2e4b59",
+                "size_in_bytes": 11601
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/QoiImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "0a0add37f4da3d183c88fe671d52edc36b308252c62bec9115df9ee201b16000",
+                "sha256_in_prefix": "0a0add37f4da3d183c88fe671d52edc36b308252c62bec9115df9ee201b16000",
+                "size_in_bytes": 11815
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/SgiImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "2395d97e94c1d68b41b08b947ec6a485ae64c9bc2f5489c9ba9bac12927feb24",
+                "sha256_in_prefix": "2395d97e94c1d68b41b08b947ec6a485ae64c9bc2f5489c9ba9bac12927feb24",
+                "size_in_bytes": 8310
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/SpiderImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "6c49fa7c0486a990c8968817d928614df140085c2b89b871055764f480207d59",
+                "sha256_in_prefix": "6c49fa7c0486a990c8968817d928614df140085c2b89b871055764f480207d59",
+                "size_in_bytes": 12501
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/SunImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "d3f28d6bed84e56d1aea68c61fbceafdce5102a94ce2b838c7b569e83df3f0fe",
+                "sha256_in_prefix": "d3f28d6bed84e56d1aea68c61fbceafdce5102a94ce2b838c7b569e83df3f0fe",
+                "size_in_bytes": 3685
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/TarIO.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "7f5060944efbeda53ba4059f5dfc2ebee2e45500426b03307e79fbd3ff0c4e41",
+                "sha256_in_prefix": "7f5060944efbeda53ba4059f5dfc2ebee2e45500426b03307e79fbd3ff0c4e41",
+                "size_in_bytes": 2475
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/TgaImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "70745687f1f366b17eb389136622ec19f18e882b8cd5dc7f80360de2f799ebc3",
+                "sha256_in_prefix": "70745687f1f366b17eb389136622ec19f18e882b8cd5dc7f80360de2f799ebc3",
+                "size_in_bytes": 9714
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/TiffImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "9f88e667881ea67ed31a836305d7a8da192a7f35761325e981a2b627259b4a91",
+                "sha256_in_prefix": "9f88e667881ea67ed31a836305d7a8da192a7f35761325e981a2b627259b4a91",
+                "size_in_bytes": 105456
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/TiffTags.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "4675eb6bd73c0eba72ad8377ea4101bc08bdb8b291c19d6f120c76184c32c8fd",
+                "sha256_in_prefix": "4675eb6bd73c0eba72ad8377ea4101bc08bdb8b291c19d6f120c76184c32c8fd",
+                "size_in_bytes": 19227
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/WalImageFile.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "f067a7bf02539f91780a22f37f81b0fd0c6905bba148a8d0600347386d13a30c",
+                "sha256_in_prefix": "f067a7bf02539f91780a22f37f81b0fd0c6905bba148a8d0600347386d13a30c",
+                "size_in_bytes": 4473
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/WebPImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "1544f85d91affd250aad417fd3b45581a0e6a1337f08bccc9a0e91e0b0345088",
+                "sha256_in_prefix": "1544f85d91affd250aad417fd3b45581a0e6a1337f08bccc9a0e91e0b0345088",
+                "size_in_bytes": 14712
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/WmfImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "8de44e47634597dcacf6c65e64437775e9c3a26f6d955236dfbfac958799dad9",
+                "sha256_in_prefix": "8de44e47634597dcacf6c65e64437775e9c3a26f6d955236dfbfac958799dad9",
+                "size_in_bytes": 7171
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/XVThumbImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "6173419db3350048d23a5d2ec12e7b102ed2024de596f5600a24fc6414148d43",
+                "sha256_in_prefix": "6173419db3350048d23a5d2ec12e7b102ed2024de596f5600a24fc6414148d43",
+                "size_in_bytes": 2858
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/XbmImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "c7d5e1ddd1b84bfa07790a26b13ca37da47edfe26069d671696491dbf61b3628",
+                "sha256_in_prefix": "c7d5e1ddd1b84bfa07790a26b13ca37da47edfe26069d671696491dbf61b3628",
+                "size_in_bytes": 4815
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/XpmImagePlugin.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "314bb8d4344dae03dffbbc1ada2ef719068c365bf36b0884101739d4a0249601",
+                "sha256_in_prefix": "314bb8d4344dae03dffbbc1ada2ef719068c365bf36b0884101739d4a0249601",
+                "size_in_bytes": 6967
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/__init__.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "37e1deafed3b65681ae9b42538db2c87b29af0c0fd8af0c8da2ce619d01b8661",
+                "sha256_in_prefix": "37e1deafed3b65681ae9b42538db2c87b29af0c0fd8af0c8da2ce619d01b8661",
+                "size_in_bytes": 2263
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/__main__.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "d8b205303d6a021801a4d7e0a7300d99af360738e47fe8f5777fe158f9a9410b",
+                "sha256_in_prefix": "d8b205303d6a021801a4d7e0a7300d99af360738e47fe8f5777fe158f9a9410b",
+                "size_in_bytes": 607
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/_binary.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "d9e284de6939d49ba3d8e955d715775233df930cc6a01df37c476a7030891daa",
+                "sha256_in_prefix": "d9e284de6939d49ba3d8e955d715775233df930cc6a01df37c476a7030891daa",
+                "size_in_bytes": 3778
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/_deprecate.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "f7336b58316300bbed50e094cad5fbfa78abe3aafb8b13db392a31185882c7ac",
+                "sha256_in_prefix": "f7336b58316300bbed50e094cad5fbfa78abe3aafb8b13db392a31185882c7ac",
+                "size_in_bytes": 2827
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/_tkinter_finder.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "4f6a780538d226de3f09a7123e29ab43559fb0dedd181bc6c095798826b69d42",
+                "sha256_in_prefix": "4f6a780538d226de3f09a7123e29ab43559fb0dedd181bc6c095798826b69d42",
+                "size_in_bytes": 974
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/_typing.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "4ae3b91b125845d2a1b1c0bd0d82c327b5c4e8aac1f30125561a394b03cd9440",
+                "sha256_in_prefix": "4ae3b91b125845d2a1b1c0bd0d82c327b5c4e8aac1f30125561a394b03cd9440",
+                "size_in_bytes": 1887
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/_util.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "861cc17710f0edd7cad959c6a7abe8ec4defe3e0a1343f16f156fff4e6a73df6",
+                "sha256_in_prefix": "861cc17710f0edd7cad959c6a7abe8ec4defe3e0a1343f16f156fff4e6a73df6",
+                "size_in_bytes": 1794
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/_version.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "4ce43e7bbb4e78f08ac9b3b25087d85079639813fa0f0badc2f31fec5aa70232",
+                "sha256_in_prefix": "4ce43e7bbb4e78f08ac9b3b25087d85079639813fa0f0badc2f31fec5aa70232",
+                "size_in_bytes": 479
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/features.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "01bbbcf51b331219b6a577979713b44ea00b27c1ecf293e01708a554892d33c7",
+                "sha256_in_prefix": "01bbbcf51b331219b6a577979713b44ea00b27c1ecf293e01708a554892d33c7",
+                "size_in_bytes": 13791
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/__pycache__/report.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "c5b230ef7da78837e7e383eda3e4dccdc17a03e23d68b57d6003b3accd6f8d12",
+                "sha256_in_prefix": "c5b230ef7da78837e7e383eda3e4dccdc17a03e23d68b57d6003b3accd6f8d12",
+                "size_in_bytes": 541
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_avif.pyi",
+                "path_type": "hardlink",
+                "sha256": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "sha256_in_prefix": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "size_in_bytes": 63
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_binary.py",
+                "path_type": "hardlink",
+                "sha256": "7590dd4a52c7379e18107f2e434478ff5c2876e22f461748e44cddc947fcdbaa",
+                "sha256_in_prefix": "7590dd4a52c7379e18107f2e434478ff5c2876e22f461748e44cddc947fcdbaa",
+                "size_in_bytes": 2613
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_deprecate.py",
+                "path_type": "hardlink",
+                "sha256": "6a0bbb052f12bd49c2194391e9be9e9b38c9abcf9ce6be7a0d0df8179e3943f5",
+                "sha256_in_prefix": "6a0bbb052f12bd49c2194391e9be9e9b38c9abcf9ce6be7a0d0df8179e3943f5",
+                "size_in_bytes": 2067
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imaging.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "f6e11786d25cd17974d553992640381fc0f1a148c995e1a4d23ab38536a929df",
+                "sha256_in_prefix": "f6e11786d25cd17974d553992640381fc0f1a148c995e1a4d23ab38536a929df",
+                "size_in_bytes": 533120
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imaging.pyi",
+                "path_type": "hardlink",
+                "sha256": "7d3f934c6412d24ca6d60bfbee05d3290b49ac098ed4dca74b92ca06d1b71ba3",
+                "sha256_in_prefix": "7d3f934c6412d24ca6d60bfbee05d3290b49ac098ed4dca74b92ca06d1b71ba3",
+                "size_in_bytes": 893
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingcms.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "d3233825f7d2e9c899619087a4e6d650571b82f1823bf3354a93b644e93a85e1",
+                "sha256_in_prefix": "d3233825f7d2e9c899619087a4e6d650571b82f1823bf3354a93b644e93a85e1",
+                "size_in_bytes": 93680
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingcms.pyi",
+                "path_type": "hardlink",
+                "sha256": "659f222288ba10758bbe001d7e6d613c3e42426c62ef92e2265e71f321b16285",
+                "sha256_in_prefix": "659f222288ba10758bbe001d7e6d613c3e42426c62ef92e2265e71f321b16285",
+                "size_in_bytes": 4433
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingft.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "af24d97be1da2916356d78fd4e936f4fe426c47cc3c8f707a6c3484d53780c40",
+                "sha256_in_prefix": "af24d97be1da2916356d78fd4e936f4fe426c47cc3c8f707a6c3484d53780c40",
+                "size_in_bytes": 91024
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingft.pyi",
+                "path_type": "hardlink",
+                "sha256": "718c92cef70a0428873c1b2fb6d3227bd01d7d4704b2a651fb7db9e9842dcf64",
+                "sha256_in_prefix": "718c92cef70a0428873c1b2fb6d3227bd01d7d4704b2a651fb7db9e9842dcf64",
+                "size_in_bytes": 1833
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingmath.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "5de4e60ba0c54c8fd0fda6639ae7a826a9dc821f92c2346d660553b79afb0628",
+                "sha256_in_prefix": "5de4e60ba0c54c8fd0fda6639ae7a826a9dc821f92c2346d660553b79afb0628",
+                "size_in_bytes": 87280
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingmath.pyi",
+                "path_type": "hardlink",
+                "sha256": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "sha256_in_prefix": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "size_in_bytes": 63
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingmorph.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "7dc6113904aa8475e12f6c95deef48c68d564effb0ec1cdc25c072664e0492ca",
+                "sha256_in_prefix": "7dc6113904aa8475e12f6c95deef48c68d564effb0ec1cdc25c072664e0492ca",
+                "size_in_bytes": 69152
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingmorph.pyi",
+                "path_type": "hardlink",
+                "sha256": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "sha256_in_prefix": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "size_in_bytes": 63
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingtk.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "ca1fc8de20cb03a659dd0cefd30c7c4720296cdf498c98f18d9770b15a606758",
+                "sha256_in_prefix": "ca1fc8de20cb03a659dd0cefd30c7c4720296cdf498c98f18d9770b15a606758",
+                "size_in_bytes": 70112
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_imagingtk.pyi",
+                "path_type": "hardlink",
+                "sha256": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "sha256_in_prefix": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "size_in_bytes": 63
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_tkinter_finder.py",
+                "path_type": "hardlink",
+                "sha256": "188678b2d985854a2c987292addc5c8d2b62a1c0cd7f2267ed10627b6496c54d",
+                "sha256_in_prefix": "188678b2d985854a2c987292addc5c8d2b62a1c0cd7f2267ed10627b6496c54d",
+                "size_in_bytes": 538
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_typing.py",
+                "path_type": "hardlink",
+                "sha256": "3c65612aa24fbc54c76dc23d000e41168b05453063922dd39be6ee69ca577bdb",
+                "sha256_in_prefix": "3c65612aa24fbc54c76dc23d000e41168b05453063922dd39be6ee69ca577bdb",
+                "size_in_bytes": 955
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_util.py",
+                "path_type": "hardlink",
+                "sha256": "7f185676b2c04727363ec3203779bdfd4d5d637a1429b57b9a4a0771782879e0",
+                "sha256_in_prefix": "7f185676b2c04727363ec3203779bdfd4d5d637a1429b57b9a4a0771782879e0",
+                "size_in_bytes": 684
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_version.py",
+                "path_type": "hardlink",
+                "sha256": "10a1ea208d5c54ec96416511a6a6811a1da3d97ce2bad18c4f2fe9d73e71dbad",
+                "sha256_in_prefix": "10a1ea208d5c54ec96416511a6a6811a1da3d97ce2bad18c4f2fe9d73e71dbad",
+                "size_in_bytes": 87
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_webp.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "cb3147238369dd85cf2caf54309634c294d13c6d9bc33fde8387b0999dbbc730",
+                "sha256_in_prefix": "cb3147238369dd85cf2caf54309634c294d13c6d9bc33fde8387b0999dbbc730",
+                "size_in_bytes": 74032
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/_webp.pyi",
+                "path_type": "hardlink",
+                "sha256": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "sha256_in_prefix": "ddf071712a6926be84384714a23bdf946dc47a083b96fd90a7474d41020bacfe",
+                "size_in_bytes": 63
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/features.py",
+                "path_type": "hardlink",
+                "sha256": "28a2482eb1e320ab6ffff78bf3f04057f9fe42cb6a1b87d2b492a2e51b28c627",
+                "sha256_in_prefix": "28a2482eb1e320ab6ffff78bf3f04057f9fe42cb6a1b87d2b492a2e51b28c627",
+                "size_in_bytes": 10867
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/PIL/report.py",
+                "path_type": "hardlink",
+                "sha256": "e0963af8853bb07d512ae45b3afcb57d4b74740a22efd157e2d609377a750d3d",
+                "sha256_in_prefix": "e0963af8853bb07d512ae45b3afcb57d4b74740a22efd157e2d609377a750d3d",
+                "size_in_bytes": 100
+            },
+            {
+                "_path": "lib/python3.12/site-packages/pillow-13.0.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.12/site-packages/pillow-13.0.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "dba7fdfe24e302f46bae562f55d66cc367c0618abae9894a1ebec93dc8f0e511",
+                "sha256_in_prefix": "dba7fdfe24e302f46bae562f55d66cc367c0618abae9894a1ebec93dc8f0e511",
+                "size_in_bytes": 9118
+            },
+            {
+                "_path": "lib/python3.12/site-packages/pillow-13.0.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "5f2448b5907f71cf53424f7b4b784dff0e769c286db83df4a06977376b4e07dd",
+                "sha256_in_prefix": "5f2448b5907f71cf53424f7b4b784dff0e769c286db83df4a06977376b4e07dd",
+                "size_in_bytes": 14150
+            },
+            {
+                "_path": "lib/python3.12/site-packages/pillow-13.0.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/pillow-13.0.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "b552d4e718199976ab8c84c02f28428237e14ad290dceda847089b4b65811aa6",
+                "sha256_in_prefix": "b552d4e718199976ab8c84c02f28428237e14ad290dceda847089b4b65811aa6",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.12/site-packages/pillow-13.0.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "3f882502800dbfbc7296ebc31134059b605b2b50d58755cdb882fcfe6b69484f",
+                "sha256_in_prefix": "3f882502800dbfbc7296ebc31134059b605b2b50d58755cdb882fcfe6b69484f",
+                "size_in_bytes": 118
+            },
+            {
+                "_path": "lib/python3.12/site-packages/pillow-13.0.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "15181e7363dca9aed78b79bebebc7fde7f1814b8bd311ea3b87ae8ccadfc185b",
+                "sha256_in_prefix": "15181e7363dca9aed78b79bebebc7fde7f1814b8bd311ea3b87ae8ccadfc185b",
+                "size_in_bytes": 1457
+            },
+            {
+                "_path": "lib/python3.12/site-packages/pillow-13.0.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "ae266aae4fa1c99aa1e5fd59d19c228b774a7f112c07286ef5c53d20e0c5f8d6",
+                "sha256_in_prefix": "ae266aae4fa1c99aa1e5fd59d19c228b774a7f112c07286ef5c53d20e0c5f8d6",
+                "size_in_bytes": 4
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "b22c5b96cc82b3b1a652b6014e0df4333b055db033b415506667cf5ebf35116a",
+    "size": 1002149,
+    "subdir": "osx-arm64",
+    "timestamp": 1795208415078,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pillow-13.0.0-py312h20572eb_1.conda",
+    "version": "13.0.0"
+}

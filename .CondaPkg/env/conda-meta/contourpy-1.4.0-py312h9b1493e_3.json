@@ -1,0 +1,414 @@
+{
+    "arch": "arm64",
+    "build": "py312h9b1493e_3",
+    "build_number": 3,
+    "build_string": "py312h9b1493e_3",
+    "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+    "constrains": [],
+    "depends": [
+        "numpy >=2.0",
+        "python",
+        "__osx >=11.0",
+        "libcxx >=22",
+        "python_abi 3.12.* *_cp312"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/contourpy-1.4.0-py312h9b1493e_3",
+    "files": [
+        "etc/conda/test-files/contourpy/1/tests/__init__.py",
+        "etc/conda/test-files/contourpy/1/tests/test_minimal.py",
+        "etc/conda/test-files/contourpy/1/tests/util_test.py",
+        "lib/python3.12/site-packages/contourpy/__init__.py",
+        "lib/python3.12/site-packages/contourpy/__pycache__/__init__.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/__pycache__/_version.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/__pycache__/array.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/__pycache__/chunk.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/__pycache__/convert.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/__pycache__/dechunk.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/__pycache__/enum_util.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/__pycache__/typecheck.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/__pycache__/types.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/_contourpy.cpython-312-darwin.so",
+        "lib/python3.12/site-packages/contourpy/_contourpy.pyi",
+        "lib/python3.12/site-packages/contourpy/_version.py",
+        "lib/python3.12/site-packages/contourpy/array.py",
+        "lib/python3.12/site-packages/contourpy/chunk.py",
+        "lib/python3.12/site-packages/contourpy/convert.py",
+        "lib/python3.12/site-packages/contourpy/dechunk.py",
+        "lib/python3.12/site-packages/contourpy/enum_util.py",
+        "lib/python3.12/site-packages/contourpy/py.typed",
+        "lib/python3.12/site-packages/contourpy/typecheck.py",
+        "lib/python3.12/site-packages/contourpy/types.py",
+        "lib/python3.12/site-packages/contourpy/util/__init__.py",
+        "lib/python3.12/site-packages/contourpy/util/__pycache__/__init__.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/util/__pycache__/_build_config.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/util/__pycache__/bokeh_renderer.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/util/__pycache__/bokeh_util.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/util/__pycache__/data.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/util/__pycache__/mpl_renderer.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/util/__pycache__/mpl_util.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/util/__pycache__/renderer.cpython-312.pyc",
+        "lib/python3.12/site-packages/contourpy/util/_build_config.py",
+        "lib/python3.12/site-packages/contourpy/util/bokeh_renderer.py",
+        "lib/python3.12/site-packages/contourpy/util/bokeh_util.py",
+        "lib/python3.12/site-packages/contourpy/util/data.py",
+        "lib/python3.12/site-packages/contourpy/util/mpl_renderer.py",
+        "lib/python3.12/site-packages/contourpy/util/mpl_util.py",
+        "lib/python3.12/site-packages/contourpy/util/renderer.py",
+        "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/INSTALLER",
+        "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/METADATA",
+        "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/RECORD",
+        "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/REQUESTED",
+        "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/WHEEL",
+        "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/direct_url.json",
+        "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/licenses/LICENSE"
+    ],
+    "fn": "contourpy-1.4.0-py312h9b1493e_3.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/contourpy-1.4.0-py312h9b1493e_3",
+        "type": 1
+    },
+    "md5": "7d8922d1df7d9645f0bd29adeac68f33",
+    "name": "contourpy",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/contourpy-1.4.0-py312h9b1493e_3.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/contourpy/1/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "etc/conda/test-files/contourpy/1/tests/test_minimal.py",
+                "path_type": "hardlink",
+                "sha256": "ebf019953a88bbf75652204a7f0a8b697d51bd5ba3a492ae92eb7c94dda06cc6",
+                "sha256_in_prefix": "ebf019953a88bbf75652204a7f0a8b697d51bd5ba3a492ae92eb7c94dda06cc6",
+                "size_in_bytes": 7802
+            },
+            {
+                "_path": "etc/conda/test-files/contourpy/1/tests/util_test.py",
+                "path_type": "hardlink",
+                "sha256": "20fd9eb10ce4b3a2ef81809344b3ed7666c4956f04598cf37306eb16af8a2c52",
+                "sha256_in_prefix": "20fd9eb10ce4b3a2ef81809344b3ed7666c4956f04598cf37306eb16af8a2c52",
+                "size_in_bytes": 13207
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "c9e3bd9d310f6f6af363d0f4653d0aa080e9eb03aa3d7d61ce03f20a70ad6722",
+                "sha256_in_prefix": "c9e3bd9d310f6f6af363d0f4653d0aa080e9eb03aa3d7d61ce03f20a70ad6722",
+                "size_in_bytes": 11696
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/__init__.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "4f12cff96c26e494fa054e5ac206e4c5a72c50811f013c9938f6f8e17e4a85b5",
+                "sha256_in_prefix": "4f12cff96c26e494fa054e5ac206e4c5a72c50811f013c9938f6f8e17e4a85b5",
+                "size_in_bytes": 13054
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/_version.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "e63a1ec8b2df221be14e9fe338a44534ba62768ff8e0d38e95da98a3f69504b8",
+                "sha256_in_prefix": "e63a1ec8b2df221be14e9fe338a44534ba62768ff8e0d38e95da98a3f69504b8",
+                "size_in_bytes": 432
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/array.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "5e5f449db286043c98c4b3a02b6f0b122ea7ca8b118940f4b18042e1197793df",
+                "sha256_in_prefix": "5e5f449db286043c98c4b3a02b6f0b122ea7ca8b118940f4b18042e1197793df",
+                "size_in_bytes": 12921
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/chunk.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "7c5b7668996138796f518a2f8d83afc718233d1eff67b3daf7aeef4dc31f80ca",
+                "sha256_in_prefix": "7c5b7668996138796f518a2f8d83afc718233d1eff67b3daf7aeef4dc31f80ca",
+                "size_in_bytes": 3919
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/convert.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "6f086102be7c8d735ff66b2de8a9848083d4479fcdab521abe421f8489fe389e",
+                "sha256_in_prefix": "6f086102be7c8d735ff66b2de8a9848083d4479fcdab521abe421f8489fe389e",
+                "size_in_bytes": 26206
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/dechunk.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "4d4a82adfffa21ef113d6d2cc9de1b77c22e7f1d9a60af701750c65b4bd59aea",
+                "sha256_in_prefix": "4d4a82adfffa21ef113d6d2cc9de1b77c22e7f1d9a60af701750c65b4bd59aea",
+                "size_in_bytes": 8196
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/enum_util.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "995afa555a53cffb239e835f0465023e0a89ee253dec3591aea891fa3fe6b483",
+                "sha256_in_prefix": "995afa555a53cffb239e835f0465023e0a89ee253dec3591aea891fa3fe6b483",
+                "size_in_bytes": 2322
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/typecheck.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "f4833b53ae5aff2f1a548851fcaac16227e60e4c0aedfabece1d922ce8805925",
+                "sha256_in_prefix": "f4833b53ae5aff2f1a548851fcaac16227e60e4c0aedfabece1d922ce8805925",
+                "size_in_bytes": 11424
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/__pycache__/types.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "e48a7431a8429077ba57e9fd10a1ddba1793183498a8f8b7edf9720ceafa4386",
+                "sha256_in_prefix": "e48a7431a8429077ba57e9fd10a1ddba1793183498a8f8b7edf9720ceafa4386",
+                "size_in_bytes": 709
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/_contourpy.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "f5718aa88ca566f736a0b83219819fe4d490b91063271c33e0fa5e1d413997d0",
+                "sha256_in_prefix": "f5718aa88ca566f736a0b83219819fe4d490b91063271c33e0fa5e1d413997d0",
+                "size_in_bytes": 799088
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/_contourpy.pyi",
+                "path_type": "hardlink",
+                "sha256": "c27850fd85c5b13787cee348b9fcd72cb64b8722d0a8e738e7417eac4ea87118",
+                "sha256_in_prefix": "c27850fd85c5b13787cee348b9fcd72cb64b8722d0a8e738e7417eac4ea87118",
+                "size_in_bytes": 7030
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/_version.py",
+                "path_type": "hardlink",
+                "sha256": "f148686045c7b3539a8bb056fc4c419aec169d123ec8c1bfbb57d0017322cc74",
+                "sha256_in_prefix": "f148686045c7b3539a8bb056fc4c419aec169d123ec8c1bfbb57d0017322cc74",
+                "size_in_bytes": 22
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/array.py",
+                "path_type": "hardlink",
+                "sha256": "e16c0bba265edf4ae2ce7feb6b29a6635dcecc4ea1942b0338ef24b9514e3f5f",
+                "sha256_in_prefix": "e16c0bba265edf4ae2ce7feb6b29a6635dcecc4ea1942b0338ef24b9514e3f5f",
+                "size_in_bytes": 8979
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/chunk.py",
+                "path_type": "hardlink",
+                "sha256": "f278c342a969b83db646369a0b203be455d0b124036398591894abc45a6f1865",
+                "sha256_in_prefix": "f278c342a969b83db646369a0b203be455d0b124036398591894abc45a6f1865",
+                "size_in_bytes": 3279
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/convert.py",
+                "path_type": "hardlink",
+                "sha256": "feef753962c0accd56562d00e2babdf5d2be57ee78d9eeb53a9d7199c11c551c",
+                "sha256_in_prefix": "feef753962c0accd56562d00e2babdf5d2be57ee78d9eeb53a9d7199c11c551c",
+                "size_in_bytes": 26176
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/dechunk.py",
+                "path_type": "hardlink",
+                "sha256": "bcc8343792a803cc2a407b62e45ecc9dcc36e828a63c8d06ca7d2dbd52a8503a",
+                "sha256_in_prefix": "bcc8343792a803cc2a407b62e45ecc9dcc36e828a63c8d06ca7d2dbd52a8503a",
+                "size_in_bytes": 7774
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/enum_util.py",
+                "path_type": "hardlink",
+                "sha256": "a3c308b4946cd3ca2acf03cfdc8c02ef9041018f50abde6c688ce3917057c2a0",
+                "sha256_in_prefix": "a3c308b4946cd3ca2acf03cfdc8c02ef9041018f50abde6c688ce3917057c2a0",
+                "size_in_bytes": 1519
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/typecheck.py",
+                "path_type": "hardlink",
+                "sha256": "744df3579761758d1f872267140b0676f861be721db250d905f3781f998105f7",
+                "sha256_in_prefix": "744df3579761758d1f872267140b0676f861be721db250d905f3781f998105f7",
+                "size_in_bytes": 10769
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/types.py",
+                "path_type": "hardlink",
+                "sha256": "d8ae13e6d2693088d8ae4920d4baa1dc2d992a59ce86732d626b70cfdda5ff2f",
+                "sha256_in_prefix": "d8ae13e6d2693088d8ae4920d4baa1dc2d992a59ce86732d626b70cfdda5ff2f",
+                "size_in_bytes": 247
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "795849fdcace1cbee7906e0a6f474ea3b34be161cccbf3f1ebae5a00dff777ef",
+                "sha256_in_prefix": "795849fdcace1cbee7906e0a6f474ea3b34be161cccbf3f1ebae5a00dff777ef",
+                "size_in_bytes": 118
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__pycache__/__init__.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "0e70d4030733cbc71c4bcf3238dcbc0ec67bf9763f70b833eee9c3c76fcbc42f",
+                "sha256_in_prefix": "0e70d4030733cbc71c4bcf3238dcbc0ec67bf9763f70b833eee9c3c76fcbc42f",
+                "size_in_bytes": 554
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__pycache__/_build_config.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "5ece8b1e562fd23c83ba3517dc3302ba3651c2cfd194841b085d59aeac7af4be",
+                "sha256_in_prefix": "5ece8b1e562fd23c83ba3517dc3302ba3651c2cfd194841b085d59aeac7af4be",
+                "size_in_bytes": 3259
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__pycache__/bokeh_renderer.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "cc7cdae32ee565c46a52347aa1537dc2da154ccb87e79b067bfab494d956a8b4",
+                "sha256_in_prefix": "cc7cdae32ee565c46a52347aa1537dc2da154ccb87e79b067bfab494d956a8b4",
+                "size_in_bytes": 18667
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__pycache__/bokeh_util.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "c93ab7c03dbead0d93449077dcffecb1d83ed6915c1c4a5e7ddeb28b87417ca9",
+                "sha256_in_prefix": "c93ab7c03dbead0d93449077dcffecb1d83ed6915c1c4a5e7ddeb28b87417ca9",
+                "size_in_bytes": 3833
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__pycache__/data.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "f3f1714d1d177831c82ac2bab9437a53a4f06f3a759941ed7e9abf74acab4cec",
+                "sha256_in_prefix": "f3f1714d1d177831c82ac2bab9437a53a4f06f3a759941ed7e9abf74acab4cec",
+                "size_in_bytes": 4399
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__pycache__/mpl_renderer.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "a54e91506c974d2ef768702b716d8ac9469812a43ac1ebacbc229b811dd0e13d",
+                "sha256_in_prefix": "a54e91506c974d2ef768702b716d8ac9469812a43ac1ebacbc229b811dd0e13d",
+                "size_in_bytes": 26599
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__pycache__/mpl_util.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "0d51a70a3eae010d0a36d832183d58595e431cf615ca4ee4f6ea33f17728ac2b",
+                "sha256_in_prefix": "0d51a70a3eae010d0a36d832183d58595e431cf615ca4ee4f6ea33f17728ac2b",
+                "size_in_bytes": 5146
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/__pycache__/renderer.cpython-312.pyc",
+                "path_type": "hardlink",
+                "sha256": "452bbbc712280aa574c73d30d05330821cfc507b664339538ef9a5cdd801b5ad",
+                "sha256_in_prefix": "452bbbc712280aa574c73d30d05330821cfc507b664339538ef9a5cdd801b5ad",
+                "size_in_bytes": 7448
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/_build_config.py",
+                "path_type": "hardlink",
+                "sha256": "016d4922b1c931a6a18dfe5a876ba9e5f709810ca555de1ed2fa1f524440ae0e",
+                "sha256_in_prefix": "88c9f4af9fcbf1853a2519b24c58af80718ce7e56b8584bf99024f6727c004ed",
+                "size_in_bytes": 2857
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/bokeh_renderer.py",
+                "path_type": "hardlink",
+                "sha256": "61f8ade5d1335077aca88f2428f63a80eefcaed3536b38397d27e299dc70e218",
+                "sha256_in_prefix": "61f8ade5d1335077aca88f2428f63a80eefcaed3536b38397d27e299dc70e218",
+                "size_in_bytes": 13906
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/bokeh_util.py",
+                "path_type": "hardlink",
+                "sha256": "d2b134665290b513225f9b93bf3db284f4983d43fb7e1bb3cfa4b7780c4c499b",
+                "sha256_in_prefix": "d2b134665290b513225f9b93bf3db284f4983d43fb7e1bb3cfa4b7780c4c499b",
+                "size_in_bytes": 2806
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/data.py",
+                "path_type": "hardlink",
+                "sha256": "0e208ec0f9556528d1d4512952b89591df8063afd941212f90a3a90ba3408c51",
+                "sha256_in_prefix": "0e208ec0f9556528d1d4512952b89591df8063afd941212f90a3a90ba3408c51",
+                "size_in_bytes": 2520
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/mpl_renderer.py",
+                "path_type": "hardlink",
+                "sha256": "a53a2ed3f5a0887f05c28942bec2c12eb0acf50fefa66c1c39df1065af920c31",
+                "sha256_in_prefix": "a53a2ed3f5a0887f05c28942bec2c12eb0acf50fefa66c1c39df1065af920c31",
+                "size_in_bytes": 20094
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/mpl_util.py",
+                "path_type": "hardlink",
+                "sha256": "a36b8d1247d27afd5cbc292c885a85ad7e5cf9eb5307e76de3a9fbfa9a2ac65f",
+                "sha256_in_prefix": "a36b8d1247d27afd5cbc292c885a85ad7e5cf9eb5307e76de3a9fbfa9a2ac65f",
+                "size_in_bytes": 3454
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy/util/renderer.py",
+                "path_type": "hardlink",
+                "sha256": "f02047ccf995b053dfaac5b1aabc46061a85a498557851c5783cd55c0813f057",
+                "sha256_in_prefix": "f02047ccf995b053dfaac5b1aabc46061a85a498557851c5783cd55c0813f057",
+                "size_in_bytes": 5118
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "40450acd747b288a5db999c435e1e921ffee0a38c7884a80cd46934c8004568f",
+                "sha256_in_prefix": "40450acd747b288a5db999c435e1e921ffee0a38c7884a80cd46934c8004568f",
+                "size_in_bytes": 3756
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "bb87b8be584eff255691a16da5d5a641284db0d6ebce03e2b2e8ee46b3befa84",
+                "sha256_in_prefix": "bb87b8be584eff255691a16da5d5a641284db0d6ebce03e2b2e8ee46b3befa84",
+                "size_in_bytes": 3132
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "06581da0677628d54490fc83f10c3b234e0177d49ad046f7111462eb2271222b",
+                "sha256_in_prefix": "06581da0677628d54490fc83f10c3b234e0177d49ad046f7111462eb2271222b",
+                "size_in_bytes": 93
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "174abb8e88ec8ff862490592abe751d56de073b51ff6904556351ad06c9273a7",
+                "sha256_in_prefix": "174abb8e88ec8ff862490592abe751d56de073b51ff6904556351ad06c9273a7",
+                "size_in_bytes": 121
+            },
+            {
+                "_path": "lib/python3.12/site-packages/contourpy-1.4.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "11401c428c7014a75728e8679f9c000aacf262015aaba65a760d41aa1130b3af",
+                "sha256_in_prefix": "11401c428c7014a75728e8679f9c000aacf262015aaba65a760d41aa1130b3af",
+                "size_in_bytes": 1534
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "87d00347d56145115bdfb9430f096e2e0e90dc8dc3aabb96d1ac30dd6f53fb4e",
+    "size": 289391,
+    "subdir": "osx-arm64",
+    "timestamp": 1796289315260,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/contourpy-1.4.0-py312h9b1493e_3.conda",
+    "version": "1.4.0"
+}

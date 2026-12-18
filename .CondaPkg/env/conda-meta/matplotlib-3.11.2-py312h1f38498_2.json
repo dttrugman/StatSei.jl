@@ -1,0 +1,39 @@
+{
+    "arch": "arm64",
+    "build": "py312h1f38498_2",
+    "build_number": 2,
+    "build_string": "py312h1f38498_2",
+    "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+    "constrains": [],
+    "depends": [
+        "matplotlib-base >=3.11.2,<3.11.3.0a0",
+        "python >=3.12,<3.13.0a0",
+        "python_abi 3.12.* *_cp312",
+        "tornado >=5"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/matplotlib-3.11.2-py312h1f38498_2",
+    "files": [],
+    "fn": "matplotlib-3.11.2-py312h1f38498_2.conda",
+    "license": "PSF-2.0",
+    "license_family": "PSF",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/matplotlib-3.11.2-py312h1f38498_2",
+        "type": 1
+    },
+    "md5": "56dea8ceba175ed038fbc843885b54b3",
+    "name": "matplotlib",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/matplotlib-3.11.2-py312h1f38498_2.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "matplotlib[version='>=1']",
+    "sha256": "efb08d023fc62fedb2a70d6afc07da93785552edba590af93ab84795fd543044",
+    "size": 14923,
+    "subdir": "osx-arm64",
+    "timestamp": 1796824454046,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/matplotlib-3.11.2-py312h1f38498_2.conda",
+    "version": "3.11.2"
+}

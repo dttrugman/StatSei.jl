@@ -1,0 +1,69 @@
+{
+    "arch": "arm64",
+    "build": "hb001647_2",
+    "build_number": 2,
+    "build_string": "hb001647_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/xorg-libxau-1.0.12-hb001647_2",
+    "files": [
+        "include/X11/Xauth.h",
+        "lib/libXau.6.dylib",
+        "lib/libXau.dylib",
+        "lib/pkgconfig/xau.pc"
+    ],
+    "fn": "xorg-libxau-1.0.12-hb001647_2.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/xorg-libxau-1.0.12-hb001647_2",
+        "type": 1
+    },
+    "md5": "610f557e75d6a0d3f676914da5822227",
+    "name": "xorg-libxau",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/xorg-libxau-1.0.12-hb001647_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/X11/Xauth.h",
+                "path_type": "hardlink",
+                "sha256": "d0bc0612c0d2eb38bf7519190ebb60ea0d538c86589a6fbc06e0d761ec22f9c4",
+                "sha256_in_prefix": "d0bc0612c0d2eb38bf7519190ebb60ea0d538c86589a6fbc06e0d761ec22f9c4",
+                "size_in_bytes": 4973
+            },
+            {
+                "_path": "lib/libXau.6.dylib",
+                "path_type": "hardlink",
+                "sha256": "fe2acfb3a68e1bec7b8f05ce53bd090760a375e892014cbb9cc78f1106b5f000",
+                "sha256_in_prefix": "fe2acfb3a68e1bec7b8f05ce53bd090760a375e892014cbb9cc78f1106b5f000",
+                "size_in_bytes": 52800
+            },
+            {
+                "_path": "lib/libXau.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "fe2acfb3a68e1bec7b8f05ce53bd090760a375e892014cbb9cc78f1106b5f000",
+                "size_in_bytes": 52800
+            },
+            {
+                "_path": "lib/pkgconfig/xau.pc",
+                "path_type": "hardlink",
+                "sha256": "5c940895e8e9d41327033edbe4dd8d313f9243091ef8577d7f4aba644e6a0060",
+                "sha256_in_prefix": "7b64a6a32a4b58f75cd5f87359ebb32dfe3252e11117f3a4c1bdae636455da4b",
+                "size_in_bytes": 485
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "cde7cecabb662b435e6537591e5845e870a0648887542d3e538c9f6c20dd6be5",
+    "size": 17325,
+    "subdir": "osx-arm64",
+    "timestamp": 1788960997645,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/xorg-libxau-1.0.12-hb001647_2.conda",
+    "version": "1.0.12"
+}

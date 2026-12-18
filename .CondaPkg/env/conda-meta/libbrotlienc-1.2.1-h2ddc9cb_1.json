@@ -1,0 +1,68 @@
+{
+    "arch": "arm64",
+    "build": "h2ddc9cb_1",
+    "build_number": 1,
+    "build_string": "h2ddc9cb_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libbrotlicommon 1.2.1 h1dcdb26_1"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libbrotlienc-1.2.1-h2ddc9cb_1",
+    "files": [
+        "lib/libbrotlienc.1.2.1.dylib",
+        "lib/libbrotlienc.1.dylib",
+        "lib/libbrotlienc.dylib",
+        "lib/pkgconfig/libbrotlienc.pc"
+    ],
+    "fn": "libbrotlienc-1.2.1-h2ddc9cb_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libbrotlienc-1.2.1-h2ddc9cb_1",
+        "type": 1
+    },
+    "md5": "d4256e11a1445d020b0ce7cb0cac4789",
+    "name": "libbrotlienc",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libbrotlienc-1.2.1-h2ddc9cb_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libbrotlienc.1.2.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "182b0af012d2c50ef82dec0f22a16aa8069caacbe886dea5ce81ae6d326ddac7",
+                "sha256_in_prefix": "182b0af012d2c50ef82dec0f22a16aa8069caacbe886dea5ce81ae6d326ddac7",
+                "size_in_bytes": 738416
+            },
+            {
+                "_path": "lib/libbrotlienc.1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "182b0af012d2c50ef82dec0f22a16aa8069caacbe886dea5ce81ae6d326ddac7",
+                "size_in_bytes": 738416
+            },
+            {
+                "_path": "lib/libbrotlienc.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "182b0af012d2c50ef82dec0f22a16aa8069caacbe886dea5ce81ae6d326ddac7",
+                "size_in_bytes": 738416
+            },
+            {
+                "_path": "lib/pkgconfig/libbrotlienc.pc",
+                "path_type": "hardlink",
+                "sha256": "228b77a8a3558c0d6300187ee51821002db348de00330748a2a07d0d9ef7c388",
+                "sha256_in_prefix": "f6857911e9516d691815c40052a7cb79651b93ff7bb653f30b202e5f2441f87d",
+                "size_in_bytes": 787
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "b69e43362ea2ec100983f25d414ee7d7d3d852230e130de0784072a8b8548468",
+    "size": 295939,
+    "subdir": "osx-arm64",
+    "timestamp": 1794870575262,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libbrotlienc-1.2.1-h2ddc9cb_1.conda",
+    "version": "1.2.1"
+}

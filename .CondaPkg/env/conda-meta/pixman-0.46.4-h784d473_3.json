@@ -1,0 +1,77 @@
+{
+    "arch": "arm64",
+    "build": "h784d473_3",
+    "build_number": 3,
+    "build_string": "h784d473_3",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=19"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/pixman-0.46.4-h784d473_3",
+    "files": [
+        "include/pixman-1/pixman-version.h",
+        "include/pixman-1/pixman.h",
+        "lib/libpixman-1.0.dylib",
+        "lib/libpixman-1.dylib",
+        "lib/pkgconfig/pixman-1.pc"
+    ],
+    "fn": "pixman-0.46.4-h784d473_3.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/pixman-0.46.4-h784d473_3",
+        "type": 1
+    },
+    "md5": "9a99c0b60efe41c194d01c182d000733",
+    "name": "pixman",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/pixman-0.46.4-h784d473_3.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/pixman-1/pixman-version.h",
+                "path_type": "hardlink",
+                "sha256": "eebbff4b66cbcc98b3ffa16c68a919d4a16dfcffb86cd1fb85faea4f07bcd76b",
+                "sha256_in_prefix": "eebbff4b66cbcc98b3ffa16c68a919d4a16dfcffb86cd1fb85faea4f07bcd76b",
+                "size_in_bytes": 1786
+            },
+            {
+                "_path": "include/pixman-1/pixman.h",
+                "path_type": "hardlink",
+                "sha256": "af49363cee8b2340a215e1ea477761c2c867905c17abe129e5778bfc65033f53",
+                "sha256_in_prefix": "af49363cee8b2340a215e1ea477761c2c867905c17abe129e5778bfc65033f53",
+                "size_in_bytes": 55372
+            },
+            {
+                "_path": "lib/libpixman-1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "913ff4284e639212acf7b0bfab46c1cae924375b6f893b8775d76302be7e0a2e",
+                "sha256_in_prefix": "913ff4284e639212acf7b0bfab46c1cae924375b6f893b8775d76302be7e0a2e",
+                "size_in_bytes": 491408
+            },
+            {
+                "_path": "lib/libpixman-1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "913ff4284e639212acf7b0bfab46c1cae924375b6f893b8775d76302be7e0a2e",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/pkgconfig/pixman-1.pc",
+                "path_type": "hardlink",
+                "sha256": "5cd58cca69b2f6578df7e2a5209038622c016ba2f5c72dbf966973ed2c6a7859",
+                "sha256_in_prefix": "5570082bd145b46422f2dff79a6c86f583c20e421ef18cc0ba17c0d37ecf9c7c",
+                "size_in_bytes": 467
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "4779cd57231ce2e96fac643fcbdd4a6f51a57986264545445574e9c4acf526d3",
+    "size": 198717,
+    "subdir": "osx-arm64",
+    "timestamp": 1786106922508,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pixman-0.46.4-h784d473_3.conda",
+    "version": "0.46.4"
+}

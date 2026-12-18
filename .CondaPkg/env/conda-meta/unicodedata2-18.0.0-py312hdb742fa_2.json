@@ -1,0 +1,111 @@
+{
+    "arch": "arm64",
+    "build": "py312hdb742fa_2",
+    "build_number": 2,
+    "build_string": "py312hdb742fa_2",
+    "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "python >=3.12,<3.13.0a0",
+        "python_abi 3.12.* *_cp312"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/unicodedata2-18.0.0-py312hdb742fa_2",
+    "files": [
+        "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/INSTALLER",
+        "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/METADATA",
+        "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/RECORD",
+        "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/REQUESTED",
+        "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/WHEEL",
+        "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/direct_url.json",
+        "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/licenses/LICENSE",
+        "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/top_level.txt",
+        "lib/python3.12/site-packages/unicodedata2.cpython-312-darwin.so"
+    ],
+    "fn": "unicodedata2-18.0.0-py312hdb742fa_2.conda",
+    "license": "Apache-2.0",
+    "license_family": "Apache",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/unicodedata2-18.0.0-py312hdb742fa_2",
+        "type": 1
+    },
+    "md5": "cc92c7a34728b1b56e7676dcbe571330",
+    "name": "unicodedata2",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/unicodedata2-18.0.0-py312hdb742fa_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "2381275c27c19cca5178f3a935dd84856373acdbdbfe0ab1f1c8434a664b33d0",
+                "sha256_in_prefix": "2381275c27c19cca5178f3a935dd84856373acdbdbfe0ab1f1c8434a664b33d0",
+                "size_in_bytes": 4049
+            },
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "64b75824632353b3035af3d49cf478cada8946bcf090b5ca4840533d23a30bab",
+                "sha256_in_prefix": "64b75824632353b3035af3d49cf478cada8946bcf090b5ca4840533d23a30bab",
+                "size_in_bytes": 817
+            },
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "b552d4e718199976ab8c84c02f28428237e14ad290dceda847089b4b65811aa6",
+                "sha256_in_prefix": "b552d4e718199976ab8c84c02f28428237e14ad290dceda847089b4b65811aa6",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "26b6d11aff36772f9a3cfc3d58e6af8b984b62223cf3382aacc85ddea02e9cc4",
+                "sha256_in_prefix": "26b6d11aff36772f9a3cfc3d58e6af8b984b62223cf3382aacc85ddea02e9cc4",
+                "size_in_bytes": 100
+            },
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14",
+                "sha256_in_prefix": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14",
+                "size_in_bytes": 11325
+            },
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2-18.0.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "2efe3a3c550aa72f5a669a41449f07023f185c6a2da7d9c8bff8b9c93cb523d7",
+                "sha256_in_prefix": "2efe3a3c550aa72f5a669a41449f07023f185c6a2da7d9c8bff8b9c93cb523d7",
+                "size_in_bytes": 13
+            },
+            {
+                "_path": "lib/python3.12/site-packages/unicodedata2.cpython-312-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "aa3d401d469f37d34291d40c7974ed563f32978f2109371571109ffb98f12c3d",
+                "sha256_in_prefix": "aa3d401d469f37d34291d40c7974ed563f32978f2109371571109ffb98f12c3d",
+                "size_in_bytes": 1494000
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "9b67ca2905efc62fd4773df6e8439ff3a9c69fc824f0292cfd102c9cf49115bb",
+    "size": 426036,
+    "subdir": "osx-arm64",
+    "timestamp": 1796324022618,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/unicodedata2-18.0.0-py312hdb742fa_2.conda",
+    "version": "18.0.0"
+}

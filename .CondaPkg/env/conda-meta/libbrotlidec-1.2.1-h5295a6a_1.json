@@ -1,0 +1,68 @@
+{
+    "arch": "arm64",
+    "build": "h5295a6a_1",
+    "build_number": 1,
+    "build_string": "h5295a6a_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libbrotlicommon 1.2.1 h1dcdb26_1"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libbrotlidec-1.2.1-h5295a6a_1",
+    "files": [
+        "lib/libbrotlidec.1.2.1.dylib",
+        "lib/libbrotlidec.1.dylib",
+        "lib/libbrotlidec.dylib",
+        "lib/pkgconfig/libbrotlidec.pc"
+    ],
+    "fn": "libbrotlidec-1.2.1-h5295a6a_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libbrotlidec-1.2.1-h5295a6a_1",
+        "type": 1
+    },
+    "md5": "2dd7c01a81eb132b3619827a56b21539",
+    "name": "libbrotlidec",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libbrotlidec-1.2.1-h5295a6a_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libbrotlidec.1.2.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "16691771c339b69808ec27efccc92365e23d9d8bab2f138f6b17187fdb265adc",
+                "sha256_in_prefix": "16691771c339b69808ec27efccc92365e23d9d8bab2f138f6b17187fdb265adc",
+                "size_in_bytes": 87568
+            },
+            {
+                "_path": "lib/libbrotlidec.1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "16691771c339b69808ec27efccc92365e23d9d8bab2f138f6b17187fdb265adc",
+                "size_in_bytes": 87568
+            },
+            {
+                "_path": "lib/libbrotlidec.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "16691771c339b69808ec27efccc92365e23d9d8bab2f138f6b17187fdb265adc",
+                "size_in_bytes": 87568
+            },
+            {
+                "_path": "lib/pkgconfig/libbrotlidec.pc",
+                "path_type": "hardlink",
+                "sha256": "316f6d5ada567456265fd3f938791406640dcaceb9b4839c6b2cc68148afd3e5",
+                "sha256_in_prefix": "cd3e99929a7a36a9aba9221a7c16307fc7fceb5af22ba020cf49e7b82048e86c",
+                "size_in_bytes": 787
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "52c76b52f9dabe3ef66f146f2abf5c9a42fc119b74885eae7fde269d5194baa6",
+    "size": 29996,
+    "subdir": "osx-arm64",
+    "timestamp": 1794879864066,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libbrotlidec-1.2.1-h5295a6a_1.conda",
+    "version": "1.2.1"
+}

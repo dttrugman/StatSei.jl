@@ -1,7 +1,8 @@
 module StatSei
 
 # external packages
-using PyPlot
+#using PyPlot
+using PythonPlot
 using StatsBase
 using DataFrames
 using Dates

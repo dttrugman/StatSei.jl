@@ -1,0 +1,13 @@
+prefix=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env
+exec_prefix=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env
+libdir=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env/lib
+includedir=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env/include
+
+Name: FreeType 2
+URL: https://freetype.org
+Description: A free, high-quality, and portable font engine.
+Version: 26.7.20
+Requires: 
+Libs: -L/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env/lib -lfreetype
+Libs.private: 
+Cflags: -I${includedir}/freetype2

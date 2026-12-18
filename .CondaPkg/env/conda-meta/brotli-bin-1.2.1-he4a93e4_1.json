@@ -1,0 +1,47 @@
+{
+    "arch": "arm64",
+    "build": "he4a93e4_1",
+    "build_number": 1,
+    "build_string": "he4a93e4_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libbrotlidec 1.2.1 h5295a6a_1",
+        "libbrotlienc 1.2.1 h2ddc9cb_1"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/brotli-bin-1.2.1-he4a93e4_1",
+    "files": [
+        "bin/brotli"
+    ],
+    "fn": "brotli-bin-1.2.1-he4a93e4_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/brotli-bin-1.2.1-he4a93e4_1",
+        "type": 1
+    },
+    "md5": "f57930c715dc3c5e20c093933e99fe3b",
+    "name": "brotli-bin",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/brotli-bin-1.2.1-he4a93e4_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/brotli",
+                "path_type": "hardlink",
+                "sha256": "476de1e32cfe1794d47f8ff7e074d3d44793a7217a15d2a843012b8ce7a23b60",
+                "sha256_in_prefix": "476de1e32cfe1794d47f8ff7e074d3d44793a7217a15d2a843012b8ce7a23b60",
+                "size_in_bytes": 70912
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "bf143a31a524c763082b4cbf151e3829605d23fcf6b9718bfd21750fd6685020",
+    "size": 18902,
+    "subdir": "osx-arm64",
+    "timestamp": 1794870582976,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/brotli-bin-1.2.1-he4a93e4_1.conda",
+    "version": "1.2.1"
+}

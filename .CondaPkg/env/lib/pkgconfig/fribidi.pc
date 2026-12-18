@@ -1,0 +1,9 @@
+prefix=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: GNU FriBidi
+Description: Unicode Bidirectional Algorithm Library
+Version: 1.0.18
+Libs: -L${libdir} -lfribidi
+Cflags: -I${includedir}/fribidi

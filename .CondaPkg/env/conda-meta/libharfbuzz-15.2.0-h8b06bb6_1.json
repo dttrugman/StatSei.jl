@@ -1,0 +1,174 @@
+{
+    "arch": "arm64",
+    "build": "h8b06bb6_1",
+    "build_number": 1,
+    "build_string": "h8b06bb6_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "cairo >=1.18.6,<2.0a0",
+        "graphite2 >=1.3.15,<2.0a0",
+        "icu >=79.1,<80.0a0",
+        "libcxx >=22",
+        "libfreetype >=2.15.0",
+        "libfreetype6 >=2.15.0",
+        "libglib >=2.90.2,<3.0a0",
+        "libpng >=1.6.59,<1.7.0a0",
+        "libzlib >=1.3.2,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libharfbuzz-15.2.0-h8b06bb6_1",
+    "files": [
+        "lib/girepository-1.0/HarfBuzz-0.0.typelib",
+        "lib/libharfbuzz-cairo.0.dylib",
+        "lib/libharfbuzz-cairo.dylib",
+        "lib/libharfbuzz-gobject.0.dylib",
+        "lib/libharfbuzz-gobject.dylib",
+        "lib/libharfbuzz-gpu.0.dylib",
+        "lib/libharfbuzz-gpu.dylib",
+        "lib/libharfbuzz-icu.0.dylib",
+        "lib/libharfbuzz-icu.dylib",
+        "lib/libharfbuzz-raster.0.dylib",
+        "lib/libharfbuzz-raster.dylib",
+        "lib/libharfbuzz-subset.0.dylib",
+        "lib/libharfbuzz-subset.dylib",
+        "lib/libharfbuzz-vector.0.dylib",
+        "lib/libharfbuzz-vector.dylib",
+        "lib/libharfbuzz.0.dylib",
+        "lib/libharfbuzz.dylib"
+    ],
+    "fn": "libharfbuzz-15.2.0-h8b06bb6_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libharfbuzz-15.2.0-h8b06bb6_1",
+        "type": 1
+    },
+    "md5": "6438d627e8a101044663ebbc75b70fe5",
+    "name": "libharfbuzz",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libharfbuzz-15.2.0-h8b06bb6_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/girepository-1.0/HarfBuzz-0.0.typelib",
+                "path_type": "hardlink",
+                "sha256": "aea4c62e64261f5598c3a06609d0cc9cbae4714c7749aad48fba625b941fa182",
+                "sha256_in_prefix": "aea4c62e64261f5598c3a06609d0cc9cbae4714c7749aad48fba625b941fa182",
+                "size_in_bytes": 163248
+            },
+            {
+                "_path": "lib/libharfbuzz-cairo.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "006c6523bf3e394af18ed42b99b1b6edab2723738febf582079ae7463acc3320",
+                "sha256_in_prefix": "006c6523bf3e394af18ed42b99b1b6edab2723738febf582079ae7463acc3320",
+                "size_in_bytes": 86896
+            },
+            {
+                "_path": "lib/libharfbuzz-cairo.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "006c6523bf3e394af18ed42b99b1b6edab2723738febf582079ae7463acc3320",
+                "size_in_bytes": 86896
+            },
+            {
+                "_path": "lib/libharfbuzz-gobject.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "f4c3729f75d555a1a265c931dde29ee1338e9fc1ca53ad718968cc6b398fb0b4",
+                "sha256_in_prefix": "f4c3729f75d555a1a265c931dde29ee1338e9fc1ca53ad718968cc6b398fb0b4",
+                "size_in_bytes": 132048
+            },
+            {
+                "_path": "lib/libharfbuzz-gobject.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "f4c3729f75d555a1a265c931dde29ee1338e9fc1ca53ad718968cc6b398fb0b4",
+                "size_in_bytes": 132048
+            },
+            {
+                "_path": "lib/libharfbuzz-gpu.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "25930fd61f1fcfcc976783e7994940562931ea1d1fabb407998327182ddc1ca8",
+                "sha256_in_prefix": "25930fd61f1fcfcc976783e7994940562931ea1d1fabb407998327182ddc1ca8",
+                "size_in_bytes": 216624
+            },
+            {
+                "_path": "lib/libharfbuzz-gpu.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "25930fd61f1fcfcc976783e7994940562931ea1d1fabb407998327182ddc1ca8",
+                "size_in_bytes": 216624
+            },
+            {
+                "_path": "lib/libharfbuzz-icu.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "30af71a0569ef8c7a4d30ea65096d8461e45f4dcca25ebbd24d6d13108c85929",
+                "sha256_in_prefix": "30af71a0569ef8c7a4d30ea65096d8461e45f4dcca25ebbd24d6d13108c85929",
+                "size_in_bytes": 53904
+            },
+            {
+                "_path": "lib/libharfbuzz-icu.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "30af71a0569ef8c7a4d30ea65096d8461e45f4dcca25ebbd24d6d13108c85929",
+                "size_in_bytes": 53904
+            },
+            {
+                "_path": "lib/libharfbuzz-raster.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "46e2b319210265267783af224e826142776d0daf158c4cc22aeefbdb7abfdedf",
+                "sha256_in_prefix": "46e2b319210265267783af224e826142776d0daf158c4cc22aeefbdb7abfdedf",
+                "size_in_bytes": 139056
+            },
+            {
+                "_path": "lib/libharfbuzz-raster.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "46e2b319210265267783af224e826142776d0daf158c4cc22aeefbdb7abfdedf",
+                "size_in_bytes": 139056
+            },
+            {
+                "_path": "lib/libharfbuzz-subset.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "4cec33ba745c7b23bf993ad79d6df23330f3aedba540054ec952f903d3e1da8d",
+                "sha256_in_prefix": "4cec33ba745c7b23bf993ad79d6df23330f3aedba540054ec952f903d3e1da8d",
+                "size_in_bytes": 2366496
+            },
+            {
+                "_path": "lib/libharfbuzz-subset.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "4cec33ba745c7b23bf993ad79d6df23330f3aedba540054ec952f903d3e1da8d",
+                "size_in_bytes": 2366496
+            },
+            {
+                "_path": "lib/libharfbuzz-vector.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "7712627be46095d841c7f9e910a46624689bcdd86e9ca1cc5fdd1858b794bd69",
+                "sha256_in_prefix": "7712627be46095d841c7f9e910a46624689bcdd86e9ca1cc5fdd1858b794bd69",
+                "size_in_bytes": 225520
+            },
+            {
+                "_path": "lib/libharfbuzz-vector.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "7712627be46095d841c7f9e910a46624689bcdd86e9ca1cc5fdd1858b794bd69",
+                "size_in_bytes": 225520
+            },
+            {
+                "_path": "lib/libharfbuzz.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "9c0910919655acefc6f7c69cf2a22f51f4e41a2530bc150c295ce023131b8e83",
+                "sha256_in_prefix": "9c0910919655acefc6f7c69cf2a22f51f4e41a2530bc150c295ce023131b8e83",
+                "size_in_bytes": 1773104
+            },
+            {
+                "_path": "lib/libharfbuzz.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "9c0910919655acefc6f7c69cf2a22f51f4e41a2530bc150c295ce023131b8e83",
+                "size_in_bytes": 1773104
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "627ab132fdaaf885d89e92b50bc71249ad2c352980e5438a9d4d2760c6d05e5b",
+    "size": 1194257,
+    "subdir": "osx-arm64",
+    "timestamp": 1796929844855,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libharfbuzz-15.2.0-h8b06bb6_1.conda",
+    "version": "15.2.0"
+}

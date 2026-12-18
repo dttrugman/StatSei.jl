@@ -1,0 +1,46 @@
+{
+    "arch": "arm64",
+    "build": "hae62183_1",
+    "build_number": 1,
+    "build_string": "hae62183_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libiconv >=1.18,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libintl-1.0-hae62183_1",
+    "files": [
+        "lib/libintl.8.dylib"
+    ],
+    "fn": "libintl-1.0-hae62183_1.conda",
+    "license": "LGPL-2.1-or-later",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libintl-1.0-hae62183_1",
+        "type": 1
+    },
+    "md5": "9a47c77d3ba87d7983c09804759c0258",
+    "name": "libintl",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libintl-1.0-hae62183_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libintl.8.dylib",
+                "path_type": "hardlink",
+                "sha256": "e447a07eb8923b03784d20d3ef5f6ec5fa4013ad3bcdca1e9f1441ab12b2c59f",
+                "sha256_in_prefix": "cdcc93348122d07a4c05907f975df4c66cc6cc8b9ef5568767cba0c19e72978d",
+                "size_in_bytes": 229296
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "50cd23514846dd057c5d3d4f38e29a7948909e51b3b53b99fe4b8a541971edb0",
+    "size": 75869,
+    "subdir": "osx-arm64",
+    "timestamp": 1794316011447,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libintl-1.0-hae62183_1.conda",
+    "version": "1.0"
+}

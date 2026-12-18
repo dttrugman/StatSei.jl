@@ -1,0 +1,16 @@
+prefix=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+sysconfdir=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env/etc
+localstatedir=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env/var
+confdir=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env/etc/fonts
+cachedir=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env/var/cache/fontconfig
+
+Name: Fontconfig
+Description: Font configuration and customization library
+Version: 2.18.4
+Requires.private: freetype2 >=  21.0.15, expat
+Libs: -L${libdir} -lfontconfig
+Libs.private: -lintl -lm
+Cflags: -I${includedir}

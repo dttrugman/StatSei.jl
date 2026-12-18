@@ -1,0 +1,190 @@
+{
+    "arch": "arm64",
+    "build": "hf5e6511_0",
+    "build_number": 0,
+    "build_string": "hf5e6511_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libzlib >=1.3.2,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libpng-1.6.59-hf5e6511_0",
+    "files": [
+        "bin/libpng-config",
+        "bin/libpng16-config",
+        "bin/png-fix-itxt",
+        "bin/pngfix",
+        "include/libpng16/png.h",
+        "include/libpng16/pngconf.h",
+        "include/libpng16/pnglibconf.h",
+        "include/png.h",
+        "include/pngconf.h",
+        "include/pnglibconf.h",
+        "lib/libpng.a",
+        "lib/libpng.dylib",
+        "lib/libpng16.16.dylib",
+        "lib/libpng16.a",
+        "lib/libpng16.dylib",
+        "lib/pkgconfig/libpng.pc",
+        "lib/pkgconfig/libpng16.pc",
+        "share/man/man3/libpng.3",
+        "share/man/man3/libpngpf.3",
+        "share/man/man5/png.5"
+    ],
+    "fn": "libpng-1.6.59-hf5e6511_0.conda",
+    "license": "zlib-acknowledgement",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libpng-1.6.59-hf5e6511_0",
+        "type": 1
+    },
+    "md5": "4f99571d5354c39f2621b8b6e3a9afa3",
+    "name": "libpng",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libpng-1.6.59-hf5e6511_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/libpng-config",
+                "path_type": "softlink",
+                "sha256_in_prefix": "d084d304e16eb6b5167c546e8226f56f8bce04d1fb73758034a78789fea24112",
+                "size_in_bytes": 15
+            },
+            {
+                "_path": "bin/libpng16-config",
+                "path_type": "hardlink",
+                "sha256": "0414e763d6191b541bf005a42aa32e4dba295b4faec32650b2ec0b72421ee5ad",
+                "sha256_in_prefix": "d084d304e16eb6b5167c546e8226f56f8bce04d1fb73758034a78789fea24112",
+                "size_in_bytes": 2564
+            },
+            {
+                "_path": "bin/png-fix-itxt",
+                "path_type": "hardlink",
+                "sha256": "0d398bc37c788e34f4b12d6ec647d501d38c3697e768db6e9a14f1e006be3777",
+                "sha256_in_prefix": "0d398bc37c788e34f4b12d6ec647d501d38c3697e768db6e9a14f1e006be3777",
+                "size_in_bytes": 68336
+            },
+            {
+                "_path": "bin/pngfix",
+                "path_type": "hardlink",
+                "sha256": "b4ddf521754894eb0f558ed4136296ecd900e629a1ba67f7c4d7f38a9aba1098",
+                "sha256_in_prefix": "b4ddf521754894eb0f558ed4136296ecd900e629a1ba67f7c4d7f38a9aba1098",
+                "size_in_bytes": 104944
+            },
+            {
+                "_path": "include/libpng16/png.h",
+                "path_type": "hardlink",
+                "sha256": "5758258cb691e429bafbf16057210e2d9bfa2c33b6c4636a6db562480f39b273",
+                "sha256_in_prefix": "5758258cb691e429bafbf16057210e2d9bfa2c33b6c4636a6db562480f39b273",
+                "size_in_bytes": 148529
+            },
+            {
+                "_path": "include/libpng16/pngconf.h",
+                "path_type": "hardlink",
+                "sha256": "3f1d9e8b05ec5165b65744f99af0ef3d0d10d77d6866551715b80ac884a0bf47",
+                "sha256_in_prefix": "3f1d9e8b05ec5165b65744f99af0ef3d0d10d77d6866551715b80ac884a0bf47",
+                "size_in_bytes": 22673
+            },
+            {
+                "_path": "include/libpng16/pnglibconf.h",
+                "path_type": "hardlink",
+                "sha256": "51846ae3695afd44f2b05ac2e8f7cc4c0d106edcc209b82e201a045c4a284830",
+                "sha256_in_prefix": "51846ae3695afd44f2b05ac2e8f7cc4c0d106edcc209b82e201a045c4a284830",
+                "size_in_bytes": 8081
+            },
+            {
+                "_path": "include/png.h",
+                "path_type": "softlink",
+                "sha256_in_prefix": "5758258cb691e429bafbf16057210e2d9bfa2c33b6c4636a6db562480f39b273",
+                "size_in_bytes": 14
+            },
+            {
+                "_path": "include/pngconf.h",
+                "path_type": "softlink",
+                "sha256_in_prefix": "3f1d9e8b05ec5165b65744f99af0ef3d0d10d77d6866551715b80ac884a0bf47",
+                "size_in_bytes": 18
+            },
+            {
+                "_path": "include/pnglibconf.h",
+                "path_type": "softlink",
+                "sha256_in_prefix": "51846ae3695afd44f2b05ac2e8f7cc4c0d106edcc209b82e201a045c4a284830",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libpng.a",
+                "path_type": "softlink",
+                "sha256_in_prefix": "038be5c224ee4bebe62ea7c1fd1a7585699a610cf7faf2ad1e0dc534bad33f59",
+                "size_in_bytes": 10
+            },
+            {
+                "_path": "lib/libpng.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "ff478fa5132d0707aa8011f0b64cadbb6aa973a2b5b928bfb9378bffab2c6aba",
+                "size_in_bytes": 14
+            },
+            {
+                "_path": "lib/libpng16.16.dylib",
+                "path_type": "hardlink",
+                "sha256": "ff478fa5132d0707aa8011f0b64cadbb6aa973a2b5b928bfb9378bffab2c6aba",
+                "sha256_in_prefix": "ff478fa5132d0707aa8011f0b64cadbb6aa973a2b5b928bfb9378bffab2c6aba",
+                "size_in_bytes": 258592
+            },
+            {
+                "_path": "lib/libpng16.a",
+                "path_type": "hardlink",
+                "sha256": "038be5c224ee4bebe62ea7c1fd1a7585699a610cf7faf2ad1e0dc534bad33f59",
+                "sha256_in_prefix": "038be5c224ee4bebe62ea7c1fd1a7585699a610cf7faf2ad1e0dc534bad33f59",
+                "size_in_bytes": 296128
+            },
+            {
+                "_path": "lib/libpng16.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "ff478fa5132d0707aa8011f0b64cadbb6aa973a2b5b928bfb9378bffab2c6aba",
+                "size_in_bytes": 17
+            },
+            {
+                "_path": "lib/pkgconfig/libpng.pc",
+                "path_type": "softlink",
+                "sha256_in_prefix": "fbdba0f193100abf9ce2e6308fe5dd0663f4e6949d3ca8702422bd552bb30d8f",
+                "size_in_bytes": 11
+            },
+            {
+                "_path": "lib/pkgconfig/libpng16.pc",
+                "path_type": "hardlink",
+                "sha256": "11a7b9820e827d5f0ee665f745c6bcd630f44e956402acf10823ca5f49647f12",
+                "sha256_in_prefix": "fbdba0f193100abf9ce2e6308fe5dd0663f4e6949d3ca8702422bd552bb30d8f",
+                "size_in_bytes": 510
+            },
+            {
+                "_path": "share/man/man3/libpng.3",
+                "path_type": "hardlink",
+                "sha256": "b3c56e67e230a7c797fd53e0fe4b2f263b04592ca89f4f9402c68b6c0a850468",
+                "sha256_in_prefix": "b3c56e67e230a7c797fd53e0fe4b2f263b04592ca89f4f9402c68b6c0a850468",
+                "size_in_bytes": 265457
+            },
+            {
+                "_path": "share/man/man3/libpngpf.3",
+                "path_type": "hardlink",
+                "sha256": "d61e076de6d7d399e9e7eb01c7b3db82e7fbdb6486be0aa504dda1b9af6a2466",
+                "sha256_in_prefix": "d61e076de6d7d399e9e7eb01c7b3db82e7fbdb6486be0aa504dda1b9af6a2466",
+                "size_in_bytes": 424
+            },
+            {
+                "_path": "share/man/man5/png.5",
+                "path_type": "hardlink",
+                "sha256": "96c35b86725d42b66afb031ebd4dc065672b6f4239fb1c48ff6fba80a72c98b9",
+                "sha256_in_prefix": "96c35b86725d42b66afb031ebd4dc065672b6f4239fb1c48ff6fba80a72c98b9",
+                "size_in_bytes": 2268
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "4de4dc4cb7432c328c1eaf4f7cc9c6b48c073eab1e9c6723d4533e6d57e7d595",
+    "size": 290299,
+    "subdir": "osx-arm64",
+    "timestamp": 1790805167385,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libpng-1.6.59-hf5e6511_0.conda",
+    "version": "1.6.59"
+}

@@ -1,0 +1,37 @@
+{
+    "arch": "arm64",
+    "build": "h07b0088_8",
+    "build_number": 8,
+    "build_string": "h07b0088_8",
+    "channel": "conda-forge",
+    "constrains": [
+        "libgfortran-ng ==16.2.0=*_8"
+    ],
+    "depends": [
+        "libgfortran5 16.2.0 hdb7a957_8"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libgfortran-16.2.0-h07b0088_8",
+    "files": [],
+    "fn": "libgfortran-16.2.0-h07b0088_8.conda",
+    "license": "GPL-3.0-only WITH GCC-exception-3.1",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libgfortran-16.2.0-h07b0088_8",
+        "type": 1
+    },
+    "md5": "43a6e7bdfa02f149d35718eb08930ec9",
+    "name": "libgfortran",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libgfortran-16.2.0-h07b0088_8.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "5a6fba55c8ed7c4ed5c783d79314906c2bf8178e9264346852e22dc9c7cc54aa",
+    "size": 100472,
+    "subdir": "osx-arm64",
+    "timestamp": 1797026040050,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgfortran-16.2.0-h07b0088_8.conda",
+    "version": "16.2.0"
+}

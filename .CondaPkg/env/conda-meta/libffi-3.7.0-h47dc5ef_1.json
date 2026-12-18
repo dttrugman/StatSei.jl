@@ -1,0 +1,125 @@
+{
+    "arch": "arm64",
+    "build": "h47dc5ef_1",
+    "build_number": 1,
+    "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libffi-3.7.0-h47dc5ef_1",
+    "features": "",
+    "files": [
+        "include/ffi.h",
+        "include/ffitarget.h",
+        "lib/libffi.8.dylib",
+        "lib/libffi.a",
+        "lib/libffi.dylib",
+        "lib/pkgconfig/libffi.pc",
+        "share/info/libffi.info",
+        "share/man/man3/ffi.3",
+        "share/man/man3/ffi_call.3",
+        "share/man/man3/ffi_prep_cif.3",
+        "share/man/man3/ffi_prep_cif_var.3"
+    ],
+    "fn": "libffi-3.7.0-h47dc5ef_1.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libffi-3.7.0-h47dc5ef_1",
+        "type": 1
+    },
+    "md5": "216bbcc23c11e9695b3db4a8771d76eb",
+    "name": "libffi",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libffi-3.7.0-h47dc5ef_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/ffi.h",
+                "path_type": "hardlink",
+                "sha256": "67938ce10b958b1499ade9079035ddde26c683253cf417ea39acb7e3eb019c6a",
+                "sha256_in_prefix": "67938ce10b958b1499ade9079035ddde26c683253cf417ea39acb7e3eb019c6a",
+                "size_in_bytes": 16099
+            },
+            {
+                "_path": "include/ffitarget.h",
+                "path_type": "hardlink",
+                "sha256": "f76030281e23287eadaae1da97968de5b93564f5a15a9c6c24955f4ed8da1109",
+                "sha256_in_prefix": "f76030281e23287eadaae1da97968de5b93564f5a15a9c6c24955f4ed8da1109",
+                "size_in_bytes": 2815
+            },
+            {
+                "_path": "lib/libffi.8.dylib",
+                "path_type": "hardlink",
+                "sha256": "c98788ece1f44cbf62e79dca94d1e2a58fe99e0df8bc928eec3555ff56cc50c9",
+                "sha256_in_prefix": "c98788ece1f44cbf62e79dca94d1e2a58fe99e0df8bc928eec3555ff56cc50c9",
+                "size_in_bytes": 121488
+            },
+            {
+                "_path": "lib/libffi.a",
+                "path_type": "hardlink",
+                "sha256": "4048b3123e29ecf81b00720fdc1fa05717c756699358d7f17ded87ed98cdb490",
+                "sha256_in_prefix": "4048b3123e29ecf81b00720fdc1fa05717c756699358d7f17ded87ed98cdb490",
+                "size_in_bytes": 55960
+            },
+            {
+                "_path": "lib/libffi.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "c98788ece1f44cbf62e79dca94d1e2a58fe99e0df8bc928eec3555ff56cc50c9",
+                "size_in_bytes": 121488
+            },
+            {
+                "_path": "lib/pkgconfig/libffi.pc",
+                "path_type": "hardlink",
+                "sha256": "e95bcda17228e462dbae13af867a8b07c0e7e766f94b8c160079234aaaaf20b5",
+                "sha256_in_prefix": "781ce61c4008eb2b200d43c2b7cb585df089c149334de631a60cfa2f8c161cd1",
+                "size_in_bytes": 756
+            },
+            {
+                "_path": "share/info/libffi.info",
+                "path_type": "hardlink",
+                "sha256": "31aac47d867bfb185527754c94be12a9f9a58a1f348188bbf723a4c34d5a2bdc",
+                "sha256_in_prefix": "31aac47d867bfb185527754c94be12a9f9a58a1f348188bbf723a4c34d5a2bdc",
+                "size_in_bytes": 43490
+            },
+            {
+                "_path": "share/man/man3/ffi.3",
+                "path_type": "hardlink",
+                "sha256": "aa4730e114c305943a2226a524ed8447dc6b66a184523999868e5433c2c9de74",
+                "sha256_in_prefix": "aa4730e114c305943a2226a524ed8447dc6b66a184523999868e5433c2c9de74",
+                "size_in_bytes": 850
+            },
+            {
+                "_path": "share/man/man3/ffi_call.3",
+                "path_type": "hardlink",
+                "sha256": "2817ce7b78cb737d7b85b18b45899470f5f565f990d056d3d8cfabf6d779477f",
+                "sha256_in_prefix": "2817ce7b78cb737d7b85b18b45899470f5f565f990d056d3d8cfabf6d779477f",
+                "size_in_bytes": 2333
+            },
+            {
+                "_path": "share/man/man3/ffi_prep_cif.3",
+                "path_type": "hardlink",
+                "sha256": "f60c5bb9d04b55988da13511a2c3edfa0f39fb6f51abfb8ac24d0b161c4169c0",
+                "sha256_in_prefix": "f60c5bb9d04b55988da13511a2c3edfa0f39fb6f51abfb8ac24d0b161c4169c0",
+                "size_in_bytes": 1158
+            },
+            {
+                "_path": "share/man/man3/ffi_prep_cif_var.3",
+                "path_type": "hardlink",
+                "sha256": "9365685252f33f13627c9303bc01883b764227132069260c19e94100ff442a51",
+                "sha256_in_prefix": "9365685252f33f13627c9303bc01883b764227132069260c19e94100ff442a51",
+                "size_in_bytes": 1321
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "darwin",
+    "requested_spec": "",
+    "sha256": "2783389a7b9dda04c62cc54c6bbeb03dd3cef24b3fc642715d02a3fa19464a9a",
+    "size": 43637,
+    "subdir": "osx-arm64",
+    "timestamp": 1787753403688,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libffi-3.7.0-h47dc5ef_1.conda",
+    "version": "3.7.0"
+}

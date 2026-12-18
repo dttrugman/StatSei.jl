@@ -1,0 +1,102 @@
+{
+    "arch": "arm64",
+    "build": "h3cf6597_8",
+    "build_number": 8,
+    "build_string": "h3cf6597_8",
+    "channel": "conda-forge",
+    "constrains": [
+        "libgcc-ng ==16.2.0=*_8",
+        "libgomp 16.2.0 hcbb3090_8"
+    ],
+    "depends": [
+        "_openmp_mutex"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libgcc-16.2.0-h3cf6597_8",
+    "files": [
+        "lib/libatomic.1.dylib",
+        "lib/libatomic.dylib",
+        "lib/libgcc_s.1.1.dylib",
+        "lib/libquadmath.0.dylib",
+        "lib/libquadmath.dylib",
+        "share/info/libgomp.info",
+        "share/info/libquadmath.info",
+        "share/licenses/gcc-libs/RUNTIME.LIBRARY.EXCEPTION"
+    ],
+    "fn": "libgcc-16.2.0-h3cf6597_8.conda",
+    "license": "GPL-3.0-only WITH GCC-exception-3.1",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libgcc-16.2.0-h3cf6597_8",
+        "type": 1
+    },
+    "md5": "fc03088c65b12dd5a3919d5b29ee91ef",
+    "name": "libgcc",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libgcc-16.2.0-h3cf6597_8.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libatomic.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "4103fbbce7ae603e06d11e0aa8c4424b3e47b4442b25dafd2400d256877c1245",
+                "sha256_in_prefix": "4103fbbce7ae603e06d11e0aa8c4424b3e47b4442b25dafd2400d256877c1245",
+                "size_in_bytes": 94640
+            },
+            {
+                "_path": "lib/libatomic.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "4103fbbce7ae603e06d11e0aa8c4424b3e47b4442b25dafd2400d256877c1245",
+                "size_in_bytes": 94640
+            },
+            {
+                "_path": "lib/libgcc_s.1.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "9183be6718f1abe76cba968ffcb7f792520211aa3927c68eef1388a07360558a",
+                "sha256_in_prefix": "9183be6718f1abe76cba968ffcb7f792520211aa3927c68eef1388a07360558a",
+                "size_in_bytes": 181344
+            },
+            {
+                "_path": "lib/libquadmath.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "01f1688629e8924f273a1c18716774465c66eca1769bef1fb49b35e810e7d7d8",
+                "sha256_in_prefix": "01f1688629e8924f273a1c18716774465c66eca1769bef1fb49b35e810e7d7d8",
+                "size_in_bytes": 353680
+            },
+            {
+                "_path": "lib/libquadmath.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "01f1688629e8924f273a1c18716774465c66eca1769bef1fb49b35e810e7d7d8",
+                "size_in_bytes": 353680
+            },
+            {
+                "_path": "share/info/libgomp.info",
+                "path_type": "hardlink",
+                "sha256": "ee25a92782cf91cbbe6ec44d94da188c29eb02fbb6c243408eb91e52d929d344",
+                "sha256_in_prefix": "ee25a92782cf91cbbe6ec44d94da188c29eb02fbb6c243408eb91e52d929d344",
+                "size_in_bytes": 384266
+            },
+            {
+                "_path": "share/info/libquadmath.info",
+                "path_type": "hardlink",
+                "sha256": "f956b6e3cb6a38ace2a0bfbfbf5770ce001dc013eea5c9dd05bbcf25545d5eaa",
+                "sha256_in_prefix": "f956b6e3cb6a38ace2a0bfbfbf5770ce001dc013eea5c9dd05bbcf25545d5eaa",
+                "size_in_bytes": 37235
+            },
+            {
+                "_path": "share/licenses/gcc-libs/RUNTIME.LIBRARY.EXCEPTION",
+                "path_type": "hardlink",
+                "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+                "sha256_in_prefix": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+                "size_in_bytes": 3324
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "8e707f77fa47edc5b3b64ad4a5cfab531fb24d25c0bd367bb9d085ff117bbb2a",
+    "size": 366797,
+    "subdir": "osx-arm64",
+    "timestamp": 1797025956047,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgcc-16.2.0-h3cf6597_8.conda",
+    "version": "16.2.0"
+}

@@ -1,0 +1,76 @@
+{
+    "arch": "arm64",
+    "build": "hc645fd0_0",
+    "build_number": 0,
+    "build_string": "hc645fd0_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libcxx-23.1.7-hc645fd0_0",
+    "files": [
+        "lib/libc++.1.0.dylib",
+        "lib/libc++.1.dylib",
+        "lib/libc++.a",
+        "lib/libc++.dylib",
+        "lib/libc++experimental.a"
+    ],
+    "fn": "libcxx-23.1.7-hc645fd0_0.conda",
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "license_family": "Apache",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libcxx-23.1.7-hc645fd0_0",
+        "type": 1
+    },
+    "md5": "029d26f5a8cf8145023fd2cdb4336726",
+    "name": "libcxx",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libcxx-23.1.7-hc645fd0_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libc++.1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "d452b5aa703e32b736c35328dfce31d4852c167b8d64b2bdecf235d74ac8b5ec",
+                "sha256_in_prefix": "d452b5aa703e32b736c35328dfce31d4852c167b8d64b2bdecf235d74ac8b5ec",
+                "size_in_bytes": 1152256
+            },
+            {
+                "_path": "lib/libc++.1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "d452b5aa703e32b736c35328dfce31d4852c167b8d64b2bdecf235d74ac8b5ec",
+                "size_in_bytes": 1152256
+            },
+            {
+                "_path": "lib/libc++.a",
+                "path_type": "hardlink",
+                "sha256": "d71c751ce4171c300eebce87c0687b9b6ffcb31caae9c1422cecb1dffecf0766",
+                "sha256_in_prefix": "d71c751ce4171c300eebce87c0687b9b6ffcb31caae9c1422cecb1dffecf0766",
+                "size_in_bytes": 1673296
+            },
+            {
+                "_path": "lib/libc++.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "d452b5aa703e32b736c35328dfce31d4852c167b8d64b2bdecf235d74ac8b5ec",
+                "size_in_bytes": 1152256
+            },
+            {
+                "_path": "lib/libc++experimental.a",
+                "path_type": "hardlink",
+                "sha256": "4ad99ffe643233ac72612f6451d983956f9d6f4cefa5f18fb625bfbcfb0af6b1",
+                "sha256_in_prefix": "4ad99ffe643233ac72612f6451d983956f9d6f4cefa5f18fb625bfbcfb0af6b1",
+                "size_in_bytes": 315880
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "16f8f5fff8f2c67b46309dff79388bcb0967790dca51204cf4e862bad80e0964",
+    "size": 567415,
+    "subdir": "osx-arm64",
+    "timestamp": 1796191050425,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libcxx-23.1.7-hc645fd0_0.conda",
+    "version": "23.1.7"
+}

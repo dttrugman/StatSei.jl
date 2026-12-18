@@ -1,0 +1,34 @@
+{
+    "build": "hc364b38_1",
+    "build_number": 1,
+    "build_string": "hc364b38_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "fonts-conda-forge"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/fonts-conda-ecosystem-1-hc364b38_1",
+    "files": [],
+    "fn": "fonts-conda-ecosystem-1-hc364b38_1.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/fonts-conda-ecosystem-1-hc364b38_1",
+        "type": 1
+    },
+    "md5": "d2a1539c946956e8ec5a89ca0f540929",
+    "name": "fonts-conda-ecosystem",
+    "noarch": "generic",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/fonts-conda-ecosystem-1-hc364b38_1.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "aa5f6319258060c80b5f2670ff204b1faf956a990bdf5fe8b1e7b1be49e928d6",
+    "size": 3076,
+    "subdir": "noarch",
+    "timestamp": 1797526622712,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/noarch/fonts-conda-ecosystem-1-hc364b38_1.conda",
+    "version": "1"
+}

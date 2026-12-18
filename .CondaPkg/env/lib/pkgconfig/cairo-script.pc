@@ -1,0 +1,8 @@
+prefix=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env
+includedir=${prefix}/include
+
+Name: cairo-script
+Description: script surface backend for cairo graphics library
+Version: 1.18.6
+Requires: cairo, zlib
+Cflags: -I${includedir}

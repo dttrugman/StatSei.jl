@@ -1,0 +1,159 @@
+{
+    "arch": "arm64",
+    "build": "h4d1e80c_2",
+    "build_number": 2,
+    "build_string": "h4d1e80c_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=21",
+        "libtiff >=4.7.2,<4.8.0a0",
+        "libzlib >=1.3.2,<2.0a0",
+        "libpng >=1.6.58,<1.7.0a0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/openjpeg-2.5.4-h4d1e80c_2",
+    "files": [
+        "bin/opj_compress",
+        "bin/opj_decompress",
+        "bin/opj_dump",
+        "etc/conda/test-files/openjpeg/0/p0_01.j2k",
+        "include/openjpeg-2.5/openjpeg.h",
+        "include/openjpeg-2.5/opj_config.h",
+        "lib/cmake/openjpeg-2.5/OpenJPEGConfig.cmake",
+        "lib/cmake/openjpeg-2.5/OpenJPEGConfigVersion.cmake",
+        "lib/cmake/openjpeg-2.5/OpenJPEGTargets-noconfig.cmake",
+        "lib/cmake/openjpeg-2.5/OpenJPEGTargets.cmake",
+        "lib/libopenjp2.2.5.4.dylib",
+        "lib/libopenjp2.7.dylib",
+        "lib/libopenjp2.a",
+        "lib/libopenjp2.dylib",
+        "lib/pkgconfig/libopenjp2.pc"
+    ],
+    "fn": "openjpeg-2.5.4-h4d1e80c_2.conda",
+    "license": "BSD-2-Clause",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/openjpeg-2.5.4-h4d1e80c_2",
+        "type": 1
+    },
+    "md5": "487d92910109a711fdb77631bf1aabf0",
+    "name": "openjpeg",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/openjpeg-2.5.4-h4d1e80c_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/opj_compress",
+                "path_type": "hardlink",
+                "sha256": "ff5133dc95163fef4a6d71d7dcc14a59de419821532ce6cd83b9ef044ecfcf89",
+                "sha256_in_prefix": "ff5133dc95163fef4a6d71d7dcc14a59de419821532ce6cd83b9ef044ecfcf89",
+                "size_in_bytes": 177824
+            },
+            {
+                "_path": "bin/opj_decompress",
+                "path_type": "hardlink",
+                "sha256": "0037f7ced7f94b6c2773abc64d5d18ee40a133aceb34e55172ab5d4825226e3f",
+                "sha256_in_prefix": "0037f7ced7f94b6c2773abc64d5d18ee40a133aceb34e55172ab5d4825226e3f",
+                "size_in_bytes": 178544
+            },
+            {
+                "_path": "bin/opj_dump",
+                "path_type": "hardlink",
+                "sha256": "1b11e98a1eca812462e624a9b641b87b215bdf7aa164991319174307e26ffef8",
+                "sha256_in_prefix": "1b11e98a1eca812462e624a9b641b87b215bdf7aa164991319174307e26ffef8",
+                "size_in_bytes": 160464
+            },
+            {
+                "_path": "etc/conda/test-files/openjpeg/0/p0_01.j2k",
+                "path_type": "hardlink",
+                "sha256": "a61ea8d21ad0f7f9b76796e0f841c3e125240f83e308e3b8d626f4356b9a1113",
+                "sha256_in_prefix": "a61ea8d21ad0f7f9b76796e0f841c3e125240f83e308e3b8d626f4356b9a1113",
+                "size_in_bytes": 7390
+            },
+            {
+                "_path": "include/openjpeg-2.5/openjpeg.h",
+                "path_type": "hardlink",
+                "sha256": "25a71f3c7eee8e090650b151cc7fcf5b967075d3a93596796fe941f7f222103e",
+                "sha256_in_prefix": "25a71f3c7eee8e090650b151cc7fcf5b967075d3a93596796fe941f7f222103e",
+                "size_in_bytes": 64577
+            },
+            {
+                "_path": "include/openjpeg-2.5/opj_config.h",
+                "path_type": "hardlink",
+                "sha256": "d2e5eb939c76328f96f154aa207c0e5d2572fc9c96dd2e1ca7d19788e275ddd0",
+                "sha256_in_prefix": "d2e5eb939c76328f96f154aa207c0e5d2572fc9c96dd2e1ca7d19788e275ddd0",
+                "size_in_bytes": 371
+            },
+            {
+                "_path": "lib/cmake/openjpeg-2.5/OpenJPEGConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "2596efa9ff5943d10f2c2e410d153dad807fea2eba6f80faca8a9a234385d3fc",
+                "sha256_in_prefix": "2596efa9ff5943d10f2c2e410d153dad807fea2eba6f80faca8a9a234385d3fc",
+                "size_in_bytes": 2193
+            },
+            {
+                "_path": "lib/cmake/openjpeg-2.5/OpenJPEGConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "bd6d9e617b04362120cecaa0319cfea0ee505cf1fdd8e558ff83834659f450ac",
+                "sha256_in_prefix": "bd6d9e617b04362120cecaa0319cfea0ee505cf1fdd8e558ff83834659f450ac",
+                "size_in_bytes": 2762
+            },
+            {
+                "_path": "lib/cmake/openjpeg-2.5/OpenJPEGTargets-noconfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "a9c460515faeb9a63fd6f1cff1d6774854e1051cfded6c3a8b5ca918ae5835fa",
+                "sha256_in_prefix": "a9c460515faeb9a63fd6f1cff1d6774854e1051cfded6c3a8b5ca918ae5835fa",
+                "size_in_bytes": 2455
+            },
+            {
+                "_path": "lib/cmake/openjpeg-2.5/OpenJPEGTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "e789ecf8d63185de0712cd1bfc84cf74e1eec557d5989ca5971099d2768d050c",
+                "sha256_in_prefix": "e789ecf8d63185de0712cd1bfc84cf74e1eec557d5989ca5971099d2768d050c",
+                "size_in_bytes": 4625
+            },
+            {
+                "_path": "lib/libopenjp2.2.5.4.dylib",
+                "path_type": "hardlink",
+                "sha256": "c6e75cff03473ad11b6e7dc9e282c817f5b2ebe337a9bbbd6fee95d93656f385",
+                "sha256_in_prefix": "c6e75cff03473ad11b6e7dc9e282c817f5b2ebe337a9bbbd6fee95d93656f385",
+                "size_in_bytes": 408576
+            },
+            {
+                "_path": "lib/libopenjp2.7.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "c6e75cff03473ad11b6e7dc9e282c817f5b2ebe337a9bbbd6fee95d93656f385",
+                "size_in_bytes": 22
+            },
+            {
+                "_path": "lib/libopenjp2.a",
+                "path_type": "hardlink",
+                "sha256": "232f97a3fc8568c89c4d0dadf0813011262b1a1bc4b8591adeb2da4742341a32",
+                "sha256_in_prefix": "232f97a3fc8568c89c4d0dadf0813011262b1a1bc4b8591adeb2da4742341a32",
+                "size_in_bytes": 503016
+            },
+            {
+                "_path": "lib/libopenjp2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "c6e75cff03473ad11b6e7dc9e282c817f5b2ebe337a9bbbd6fee95d93656f385",
+                "size_in_bytes": 18
+            },
+            {
+                "_path": "lib/pkgconfig/libopenjp2.pc",
+                "path_type": "hardlink",
+                "sha256": "8bb3722d59a1f9bf1db371ea0524a51720069552982ee4e72d35dfeee3f45f50",
+                "sha256_in_prefix": "ebb61b869b5edf5f8a52d9e7b9e1c328a9b8805ba6ec6651b909f80987014eeb",
+                "size_in_bytes": 615
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "e71bd04b5d0e39f39a3c039d021d3b76cd65bee3032e7f859ab7082f0ace8be5",
+    "size": 377958,
+    "subdir": "osx-arm64",
+    "timestamp": 1788425205328,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/openjpeg-2.5.4-h4d1e80c_2.conda",
+    "version": "2.5.4"
+}

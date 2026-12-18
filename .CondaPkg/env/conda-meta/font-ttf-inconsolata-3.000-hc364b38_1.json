@@ -1,0 +1,50 @@
+{
+    "build": "hc364b38_1",
+    "build_number": 1,
+    "build_string": "hc364b38_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/font-ttf-inconsolata-3.000-hc364b38_1",
+    "files": [
+        "fonts/Inconsolata-Bold.ttf",
+        "fonts/Inconsolata-Regular.ttf"
+    ],
+    "fn": "font-ttf-inconsolata-3.000-hc364b38_1.conda",
+    "license": "OFL-1.1",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/font-ttf-inconsolata-3.000-hc364b38_1",
+        "type": 1
+    },
+    "md5": "22c65e5acec490013666994072a1c3b9",
+    "name": "font-ttf-inconsolata",
+    "noarch": "generic",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/font-ttf-inconsolata-3.000-hc364b38_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "fonts/Inconsolata-Bold.ttf",
+                "path_type": "hardlink",
+                "sha256": "263faa57f6c00c43a04e77df7abd5cb5cd4aae9f93507002c1217e02641fc7e6",
+                "sha256_in_prefix": "263faa57f6c00c43a04e77df7abd5cb5cd4aae9f93507002c1217e02641fc7e6",
+                "size_in_bytes": 109728
+            },
+            {
+                "_path": "fonts/Inconsolata-Regular.ttf",
+                "path_type": "hardlink",
+                "sha256": "127875d255d4c5973ca57267a43bb9d1c04397e6c7d236984a595b6cdcb12b7c",
+                "sha256_in_prefix": "127875d255d4c5973ca57267a43bb9d1c04397e6c7d236984a595b6cdcb12b7c",
+                "size_in_bytes": 108684
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "2faee344852c33bfd9a63126e0f4c971ab0286c1bbb86dac7544f3d42314e7cb",
+    "size": 82273,
+    "subdir": "noarch",
+    "timestamp": 1797583385736,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/noarch/font-ttf-inconsolata-3.000-hc364b38_1.conda",
+    "version": "3.000"
+}

@@ -1,0 +1,42 @@
+{
+    "build": "hc364b38_1",
+    "build_number": 1,
+    "build_string": "hc364b38_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/font-ttf-dejavu-sans-mono-2.37-hc364b38_1",
+    "files": [
+        "fonts/DejaVuSans.ttf"
+    ],
+    "fn": "font-ttf-dejavu-sans-mono-2.37-hc364b38_1.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/font-ttf-dejavu-sans-mono-2.37-hc364b38_1",
+        "type": 1
+    },
+    "md5": "c123c789f78692571f24242fbc886c9d",
+    "name": "font-ttf-dejavu-sans-mono",
+    "noarch": "generic",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/font-ttf-dejavu-sans-mono-2.37-hc364b38_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "fonts/DejaVuSans.ttf",
+                "path_type": "hardlink",
+                "sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+                "sha256_in_prefix": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+                "size_in_bytes": 757076
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "91e85715172b02a6e6923c528a747b4b7753814adee579f833b23325e1052764",
+    "size": 370832,
+    "subdir": "noarch",
+    "timestamp": 1797582350180,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/noarch/font-ttf-dejavu-sans-mono-2.37-hc364b38_1.conda",
+    "version": "2.37"
+}

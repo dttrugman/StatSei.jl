@@ -1,0 +1,12 @@
+prefix=/Users/dtrugman/Documents/GitHub/StatSei.jl/.CondaPkg/env
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: cairo-script-interpreter
+Description: script surface backend for cairo graphics library
+Version: 1.18.6
+Requires: cairo
+Requires.private: zlib, libpng >=  1.4.0, fontconfig >=  2.13.0, freetype2 >=  23.0.17, pixman-1 >=  0.40.0
+Libs: -L${libdir} -lcairo-script-interpreter
+Libs.private: -lm -ldl -framework CoreFoundation -framework ApplicationServices
+Cflags: -I${includedir}/cairo

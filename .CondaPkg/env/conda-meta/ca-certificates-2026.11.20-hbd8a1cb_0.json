@@ -1,0 +1,53 @@
+{
+    "arch": null,
+    "build": "hbd8a1cb_0",
+    "build_number": 0,
+    "build_string": "hbd8a1cb_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__unix"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/ca-certificates-2026.11.20-hbd8a1cb_0",
+    "files": [
+        "ssl/cacert.pem",
+        "ssl/cert.pem"
+    ],
+    "fn": "ca-certificates-2026.11.20-hbd8a1cb_0.conda",
+    "license": "ISC",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/ca-certificates-2026.11.20-hbd8a1cb_0",
+        "type": 1
+    },
+    "md5": "05f63e1cbcb57e737619f989a2b8c8b3",
+    "name": "ca-certificates",
+    "noarch": "generic",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/ca-certificates-2026.11.20-hbd8a1cb_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "ssl/cacert.pem",
+                "path_type": "hardlink",
+                "sha256": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1",
+                "sha256_in_prefix": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1",
+                "size_in_bytes": 223646
+            },
+            {
+                "_path": "ssl/cert.pem",
+                "path_type": "softlink",
+                "sha256_in_prefix": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1",
+                "size_in_bytes": 223646
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "8c104262bf331b14478e36c6cedd63b558d4b7ff96f218742a91878353edeed1",
+    "size": 123617,
+    "subdir": "noarch",
+    "timestamp": 1795239311426,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda",
+    "version": "2026.11.20"
+}

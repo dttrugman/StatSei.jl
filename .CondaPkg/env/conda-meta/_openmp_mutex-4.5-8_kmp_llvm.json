@@ -1,0 +1,49 @@
+{
+    "arch": "arm64",
+    "build": "8_kmp_llvm",
+    "build_number": 8,
+    "build_string": "8_kmp_llvm",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "llvm-openmp >=9.0.1"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/_openmp_mutex-4.5-8_kmp_llvm",
+    "files": [
+        "lib/libgomp.1.dylib",
+        "lib/libgomp.dylib"
+    ],
+    "fn": "_openmp_mutex-4.5-8_kmp_llvm.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/_openmp_mutex-4.5-8_kmp_llvm",
+        "type": 1
+    },
+    "md5": "a2d706b4a7d603524133037c34f7fb76",
+    "name": "_openmp_mutex",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/_openmp_mutex-4.5-8_kmp_llvm.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libgomp.1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "015ce6ce40691aaa793fcab7517701e95672aee255c11db0ba5adb1cdb15eacd"
+            },
+            {
+                "_path": "lib/libgomp.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "015ce6ce40691aaa793fcab7517701e95672aee255c11db0ba5adb1cdb15eacd"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "c7c98ce74f6a7ff25aaa4706d06fa41d63a333add4d697b73aa4d8d2d7ad7651",
+    "size": 8016,
+    "subdir": "osx-arm64",
+    "timestamp": 1788046437162,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/_openmp_mutex-4.5-8_kmp_llvm.conda",
+    "version": "4.5"
+}

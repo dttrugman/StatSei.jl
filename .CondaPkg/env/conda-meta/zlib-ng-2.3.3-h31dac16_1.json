@@ -1,0 +1,125 @@
+{
+    "arch": "arm64",
+    "build": "h31dac16_1",
+    "build_number": 1,
+    "build_string": "h31dac16_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=21"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/zlib-ng-2.3.3-h31dac16_1",
+    "files": [
+        "include/zconf-ng.h",
+        "include/zlib-ng.h",
+        "include/zlib_name_mangling-ng.h",
+        "lib/cmake/zlib-ng/zlib-ng-config-version.cmake",
+        "lib/cmake/zlib-ng/zlib-ng-config.cmake",
+        "lib/cmake/zlib-ng/zlib-ng-targets-release.cmake",
+        "lib/cmake/zlib-ng/zlib-ng-targets.cmake",
+        "lib/libz-ng.2.3.3.dylib",
+        "lib/libz-ng.2.dylib",
+        "lib/libz-ng.dylib",
+        "lib/pkgconfig/zlib-ng.pc"
+    ],
+    "fn": "zlib-ng-2.3.3-h31dac16_1.conda",
+    "license": "Zlib",
+    "license_family": "Other",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/zlib-ng-2.3.3-h31dac16_1",
+        "type": 1
+    },
+    "md5": "4621ded2fd5b36f51454d5f81bff4ec1",
+    "name": "zlib-ng",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/zlib-ng-2.3.3-h31dac16_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/zconf-ng.h",
+                "path_type": "hardlink",
+                "sha256": "c9abec4c04cc7d29c846f24230e73076e3c215cc3e56fca7ce1ddcbd65ade802",
+                "sha256_in_prefix": "c9abec4c04cc7d29c846f24230e73076e3c215cc3e56fca7ce1ddcbd65ade802",
+                "size_in_bytes": 5026
+            },
+            {
+                "_path": "include/zlib-ng.h",
+                "path_type": "hardlink",
+                "sha256": "b21c9e41b294ba4e23d06e1ce9ff1851ac10ba6fba51ce8e8c3f4e9a477c7176",
+                "sha256_in_prefix": "b21c9e41b294ba4e23d06e1ce9ff1851ac10ba6fba51ce8e8c3f4e9a477c7176",
+                "size_in_bytes": 92807
+            },
+            {
+                "_path": "include/zlib_name_mangling-ng.h",
+                "path_type": "hardlink",
+                "sha256": "38e51a846d6c2bd6100298c55328dba4437c08fa1dceda4eb2e06ecb1d142058",
+                "sha256_in_prefix": "38e51a846d6c2bd6100298c55328dba4437c08fa1dceda4eb2e06ecb1d142058",
+                "size_in_bytes": 230
+            },
+            {
+                "_path": "lib/cmake/zlib-ng/zlib-ng-config-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "580cfcfa9e08ee3dbe0134bdc3d64a55b565472fdd51614e8bf55ce45a53bcba",
+                "sha256_in_prefix": "580cfcfa9e08ee3dbe0134bdc3d64a55b565472fdd51614e8bf55ce45a53bcba",
+                "size_in_bytes": 1861
+            },
+            {
+                "_path": "lib/cmake/zlib-ng/zlib-ng-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "5f48746a23099a3efd5fe05784aa57290edbd2834db40fe2202f3549a45d206c",
+                "sha256_in_prefix": "5f48746a23099a3efd5fe05784aa57290edbd2834db40fe2202f3549a45d206c",
+                "size_in_bytes": 1132
+            },
+            {
+                "_path": "lib/cmake/zlib-ng/zlib-ng-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "3637d931fba5f14314a872bbccf66a95458672c04000e7ae33de23ca00b1b659",
+                "sha256_in_prefix": "3637d931fba5f14314a872bbccf66a95458672c04000e7ae33de23ca00b1b659",
+                "size_in_bytes": 855
+            },
+            {
+                "_path": "lib/cmake/zlib-ng/zlib-ng-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "9c4b1f46ed12bccd6c723a10858cef9a5a8625ff087ed8429a829b0255c81805",
+                "sha256_in_prefix": "9c4b1f46ed12bccd6c723a10858cef9a5a8625ff087ed8429a829b0255c81805",
+                "size_in_bytes": 4165
+            },
+            {
+                "_path": "lib/libz-ng.2.3.3.dylib",
+                "path_type": "hardlink",
+                "sha256": "dc63113801a9195b12fbeb994eb7c5e170be9a6abffeafffb8099f0a534557c1",
+                "sha256_in_prefix": "dc63113801a9195b12fbeb994eb7c5e170be9a6abffeafffb8099f0a534557c1",
+                "size_in_bytes": 159776
+            },
+            {
+                "_path": "lib/libz-ng.2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "dc63113801a9195b12fbeb994eb7c5e170be9a6abffeafffb8099f0a534557c1",
+                "size_in_bytes": 159776
+            },
+            {
+                "_path": "lib/libz-ng.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "dc63113801a9195b12fbeb994eb7c5e170be9a6abffeafffb8099f0a534557c1",
+                "size_in_bytes": 159776
+            },
+            {
+                "_path": "lib/pkgconfig/zlib-ng.pc",
+                "path_type": "hardlink",
+                "sha256": "d445e557babb2457a68251e3f34f8fc35fb565a504e6d3c165e6593db4141de8",
+                "sha256_in_prefix": "c436f4e5afda568b94487611186d671a5583f566ff0c8dc1ccca96317fa8e86c",
+                "size_in_bytes": 569
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "489a29915a3e1b425cff4df10a448f55bbaaf29d777a0f8a9e381444e6a284f1",
+    "size": 95857,
+    "subdir": "osx-arm64",
+    "timestamp": 1786737243497,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/zlib-ng-2.3.3-h31dac16_1.conda",
+    "version": "2.3.3"
+}

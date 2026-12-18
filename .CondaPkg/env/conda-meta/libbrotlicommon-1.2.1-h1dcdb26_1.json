@@ -1,0 +1,107 @@
+{
+    "arch": "arm64",
+    "build": "h1dcdb26_1",
+    "build_number": 1,
+    "build_string": "h1dcdb26_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libbrotlicommon-1.2.1-h1dcdb26_1",
+    "files": [
+        "lib/libbrotlicommon.1.2.1.dylib",
+        "lib/libbrotlicommon.1.dylib",
+        "lib/libbrotlicommon.dylib",
+        "lib/pkgconfig/libbrotlicommon.pc",
+        "share/man/man1/brotli.1",
+        "share/man/man3/constants.h.3",
+        "share/man/man3/decode.h.3",
+        "share/man/man3/encode.h.3",
+        "share/man/man3/types.h.3"
+    ],
+    "fn": "libbrotlicommon-1.2.1-h1dcdb26_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libbrotlicommon-1.2.1-h1dcdb26_1",
+        "type": 1
+    },
+    "md5": "48e56134b60deb4ccb8049cd3aee42d6",
+    "name": "libbrotlicommon",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libbrotlicommon-1.2.1-h1dcdb26_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libbrotlicommon.1.2.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "cfde0a22c232dd71168fb2b9029ecac33c864208b3eae50041d3eae92be17e6d",
+                "sha256_in_prefix": "cfde0a22c232dd71168fb2b9029ecac33c864208b3eae50041d3eae92be17e6d",
+                "size_in_bytes": 184224
+            },
+            {
+                "_path": "lib/libbrotlicommon.1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "cfde0a22c232dd71168fb2b9029ecac33c864208b3eae50041d3eae92be17e6d",
+                "size_in_bytes": 184224
+            },
+            {
+                "_path": "lib/libbrotlicommon.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "cfde0a22c232dd71168fb2b9029ecac33c864208b3eae50041d3eae92be17e6d",
+                "size_in_bytes": 184224
+            },
+            {
+                "_path": "lib/pkgconfig/libbrotlicommon.pc",
+                "path_type": "hardlink",
+                "sha256": "776f80a8e2d6432e146733ee14338c9fef43c6de352c28c68d457d9f5ca48367",
+                "sha256_in_prefix": "d1a882df5e8085ed7ccd2c833fa1ae71d59e4356f01fd7e629a9e0ab6e9e8edc",
+                "size_in_bytes": 761
+            },
+            {
+                "_path": "share/man/man1/brotli.1",
+                "path_type": "hardlink",
+                "sha256": "5592e0207f942e1b7be075bacd948ad20b76792845626a21592f5b9742c7af93",
+                "sha256_in_prefix": "5592e0207f942e1b7be075bacd948ad20b76792845626a21592f5b9742c7af93",
+                "size_in_bytes": 5130
+            },
+            {
+                "_path": "share/man/man3/constants.h.3",
+                "path_type": "hardlink",
+                "sha256": "2ac99f4d97a57a170877fed3ff93251612850f43598ba4eaf234e246787c978d",
+                "sha256_in_prefix": "2ac99f4d97a57a170877fed3ff93251612850f43598ba4eaf234e246787c978d",
+                "size_in_bytes": 1767
+            },
+            {
+                "_path": "share/man/man3/decode.h.3",
+                "path_type": "hardlink",
+                "sha256": "be0a93be98e80f00d075bf43dc6a0bb84cb4028ce0082211e958d1ef18112d8f",
+                "sha256_in_prefix": "be0a93be98e80f00d075bf43dc6a0bb84cb4028ce0082211e958d1ef18112d8f",
+                "size_in_bytes": 17452
+            },
+            {
+                "_path": "share/man/man3/encode.h.3",
+                "path_type": "hardlink",
+                "sha256": "893ebea4d0d29ff3f2b83004c6bcb4d3610ced41f7cb04f72c1710ff339f5a90",
+                "sha256_in_prefix": "893ebea4d0d29ff3f2b83004c6bcb4d3610ced41f7cb04f72c1710ff339f5a90",
+                "size_in_bytes": 24310
+            },
+            {
+                "_path": "share/man/man3/types.h.3",
+                "path_type": "hardlink",
+                "sha256": "c9afc281d042e84df6ba5ef4ac4a39f7e1ad8cae4d98adc702055b99c38b2267",
+                "sha256_in_prefix": "c9afc281d042e84df6ba5ef4ac4a39f7e1ad8cae4d98adc702055b99c38b2267",
+                "size_in_bytes": 3081
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "21eb0f62d75c11e4d85b2502eae8978f6f5f918121ac114bb62fb23ed627fcfe",
+    "size": 79726,
+    "subdir": "osx-arm64",
+    "timestamp": 1794870559720,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libbrotlicommon-1.2.1-h1dcdb26_1.conda",
+    "version": "1.2.1"
+}

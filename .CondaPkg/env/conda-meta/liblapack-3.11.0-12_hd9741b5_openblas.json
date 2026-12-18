@@ -1,0 +1,55 @@
+{
+    "arch": "arm64",
+    "build": "12_hd9741b5_openblas",
+    "build_number": 12,
+    "build_string": "12_hd9741b5_openblas",
+    "channel": "conda-forge",
+    "constrains": [
+        "blas 2.312   openblas",
+        "libcblas   3.11.0   12*_openblas",
+        "liblapacke 3.11.0   12*_openblas"
+    ],
+    "depends": [
+        "libblas 3.11.0 12_h51639a9_openblas"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/liblapack-3.11.0-12_hd9741b5_openblas",
+    "files": [
+        "lib/liblapack.3.dylib",
+        "lib/liblapack.dylib"
+    ],
+    "fn": "liblapack-3.11.0-12_hd9741b5_openblas.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/liblapack-3.11.0-12_hd9741b5_openblas",
+        "type": 1
+    },
+    "md5": "9d2d5a9cd28f20178035ce0ce89fc3e6",
+    "name": "liblapack",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/liblapack-3.11.0-12_hd9741b5_openblas.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/liblapack.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "7a89772da7fb86aea4c91eefdbc4e6980fb1f668d77bbc34537503a5d1f29c07",
+                "size_in_bytes": 13233040
+            },
+            {
+                "_path": "lib/liblapack.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "7a89772da7fb86aea4c91eefdbc4e6980fb1f668d77bbc34537503a5d1f29c07",
+                "size_in_bytes": 13233040
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "fbbba6adc589aa1101579f6eb45d41500a384a58602de8593c15a76a77abea12",
+    "size": 18259,
+    "subdir": "osx-arm64",
+    "timestamp": 1793822039852,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/liblapack-3.11.0-12_hd9741b5_openblas.conda",
+    "version": "3.11.0"
+}

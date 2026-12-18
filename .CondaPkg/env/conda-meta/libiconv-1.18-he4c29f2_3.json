@@ -1,0 +1,107 @@
+{
+    "arch": "arm64",
+    "build": "he4c29f2_3",
+    "build_number": 3,
+    "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libiconv-1.18-he4c29f2_3",
+    "features": "",
+    "files": [
+        "include/iconv.h",
+        "include/libcharset.h",
+        "include/localcharset.h",
+        "lib/libcharset.1.dylib",
+        "lib/libcharset.a",
+        "lib/libcharset.dylib",
+        "lib/libiconv.2.dylib",
+        "lib/libiconv.a",
+        "lib/libiconv.dylib"
+    ],
+    "fn": "libiconv-1.18-he4c29f2_3.conda",
+    "license": "LGPL-2.1-only",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libiconv-1.18-he4c29f2_3",
+        "type": 1
+    },
+    "md5": "17f4744c0873e9f77ac9b5cd0a27c187",
+    "name": "libiconv",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libiconv-1.18-he4c29f2_3.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/iconv.h",
+                "path_type": "hardlink",
+                "sha256": "e60b919d6ce6474ca5f9866486f5780a0ff3dab951facb8836908dfd486e2e81",
+                "sha256_in_prefix": "e60b919d6ce6474ca5f9866486f5780a0ff3dab951facb8836908dfd486e2e81",
+                "size_in_bytes": 9663
+            },
+            {
+                "_path": "include/libcharset.h",
+                "path_type": "hardlink",
+                "sha256": "180d05ba6adb348e150c6973ab795fe422da0b05e09f8ba7c369746ed1901702",
+                "sha256_in_prefix": "180d05ba6adb348e150c6973ab795fe422da0b05e09f8ba7c369746ed1901702",
+                "size_in_bytes": 1510
+            },
+            {
+                "_path": "include/localcharset.h",
+                "path_type": "hardlink",
+                "sha256": "67f01a81a41eab468313b34fb153aa11fe273b829c529e3a820a3877438d20e4",
+                "sha256_in_prefix": "67f01a81a41eab468313b34fb153aa11fe273b829c529e3a820a3877438d20e4",
+                "size_in_bytes": 6338
+            },
+            {
+                "_path": "lib/libcharset.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "b301a4791a56bc4bc99af05c9b2e05f048c31380ec93bcb9c39958abfa28b8a0",
+                "sha256_in_prefix": "b301a4791a56bc4bc99af05c9b2e05f048c31380ec93bcb9c39958abfa28b8a0",
+                "size_in_bytes": 51360
+            },
+            {
+                "_path": "lib/libcharset.a",
+                "path_type": "hardlink",
+                "sha256": "86d0865ac0680095628c6e778386e4f47765dfeee2a7fa5c099b2abf1a9ea2c0",
+                "sha256_in_prefix": "86d0865ac0680095628c6e778386e4f47765dfeee2a7fa5c099b2abf1a9ea2c0",
+                "size_in_bytes": 2848
+            },
+            {
+                "_path": "lib/libcharset.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "b301a4791a56bc4bc99af05c9b2e05f048c31380ec93bcb9c39958abfa28b8a0",
+                "size_in_bytes": 51360
+            },
+            {
+                "_path": "lib/libiconv.2.dylib",
+                "path_type": "hardlink",
+                "sha256": "6254ff68033b1b62ae44a57d5d83145f9a6602fb13dd232b8b29b8affb6b1f43",
+                "sha256_in_prefix": "6254ff68033b1b62ae44a57d5d83145f9a6602fb13dd232b8b29b8affb6b1f43",
+                "size_in_bytes": 1174832
+            },
+            {
+                "_path": "lib/libiconv.a",
+                "path_type": "hardlink",
+                "sha256": "a9a2c7e609670fde5b8b0cb1b7c5a3a5ed88c5c41c85a3589a7a6d7784d7c15c",
+                "sha256_in_prefix": "a9a2c7e609670fde5b8b0cb1b7c5a3a5ed88c5c41c85a3589a7a6d7784d7c15c",
+                "size_in_bytes": 1188856
+            },
+            {
+                "_path": "lib/libiconv.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "6254ff68033b1b62ae44a57d5d83145f9a6602fb13dd232b8b29b8affb6b1f43",
+                "size_in_bytes": 1174832
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "darwin",
+    "requested_spec": "",
+    "sha256": "689a14968267f2f97c07112fca5636e7d756036b9aee969911267c20bd3eea1f",
+    "size": 750816,
+    "subdir": "osx-arm64",
+    "timestamp": 1787033961086,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libiconv-1.18-he4c29f2_3.conda",
+    "version": "1.18"
+}

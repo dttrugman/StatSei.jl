@@ -1,0 +1,374 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python-tzdata",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/python-dateutil-4.0.0-pyh5ded981_0",
+    "files": [
+        "lib/python3.12/site-packages/dateutil/__init__.py",
+        "lib/python3.12/site-packages/dateutil/_common.py",
+        "lib/python3.12/site-packages/dateutil/_tzdata_impl.py",
+        "lib/python3.12/site-packages/dateutil/_version.py",
+        "lib/python3.12/site-packages/dateutil/easter.py",
+        "lib/python3.12/site-packages/dateutil/parser/__init__.py",
+        "lib/python3.12/site-packages/dateutil/parser/_parser.py",
+        "lib/python3.12/site-packages/dateutil/parser/isoparser.py",
+        "lib/python3.12/site-packages/dateutil/relativedelta.py",
+        "lib/python3.12/site-packages/dateutil/rrule.py",
+        "lib/python3.12/site-packages/dateutil/tz/__init__.py",
+        "lib/python3.12/site-packages/dateutil/tz/_common.py",
+        "lib/python3.12/site-packages/dateutil/tz/_factories.py",
+        "lib/python3.12/site-packages/dateutil/tz/_tzfile.py",
+        "lib/python3.12/site-packages/dateutil/tz/_tzpath.py",
+        "lib/python3.12/site-packages/dateutil/tz/tz.py",
+        "lib/python3.12/site-packages/dateutil/tz/win.py",
+        "lib/python3.12/site-packages/dateutil/tzwin.py",
+        "lib/python3.12/site-packages/dateutil/utils.py",
+        "lib/python3.12/site-packages/dateutil/zoneinfo/__init__.py",
+        "lib/python3.12/site-packages/dateutil/zoneinfo/rebuild.py",
+        "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/INSTALLER",
+        "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/METADATA",
+        "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/RECORD",
+        "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/REQUESTED",
+        "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/WHEEL",
+        "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/direct_url.json",
+        "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+        "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/licenses/LICENSE",
+        "lib/python3.12/site-packages/dateutil/__pycache__/__init__.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/__pycache__/_common.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/__pycache__/_tzdata_impl.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/__pycache__/_version.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/__pycache__/easter.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/parser/__pycache__/__init__.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/parser/__pycache__/_parser.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/parser/__pycache__/isoparser.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/__pycache__/relativedelta.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/__pycache__/rrule.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/tz/__pycache__/__init__.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/tz/__pycache__/_common.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/tz/__pycache__/_factories.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/tz/__pycache__/_tzfile.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/tz/__pycache__/_tzpath.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/tz/__pycache__/tz.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/tz/__pycache__/win.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/__pycache__/tzwin.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/__pycache__/utils.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/zoneinfo/__pycache__/__init__.cpython-312.pyc",
+        "lib/python3.12/site-packages/dateutil/zoneinfo/__pycache__/rebuild.cpython-312.pyc"
+    ],
+    "fn": "python-dateutil-4.0.0-pyh5ded981_0.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/python-dateutil-4.0.0-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "32ce63457e76085c204f2db1ec8fef01",
+    "name": "python-dateutil",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/python-dateutil-4.0.0-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "af5d19a7246f1040172dc2e4b546423b7f1bec07753bd8e2878a5dc760003d0f",
+                "sha256_in_prefix": "af5d19a7246f1040172dc2e4b546423b7f1bec07753bd8e2878a5dc760003d0f",
+                "size_in_bytes": 626
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/_common.py",
+                "path_type": "hardlink",
+                "sha256": "35239cd3809e4e4038c43b1f323da012ebe90b66d75761163988eb6160344c04",
+                "sha256_in_prefix": "35239cd3809e4e4038c43b1f323da012ebe90b66d75761163988eb6160344c04",
+                "size_in_bytes": 859
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/_tzdata_impl.py",
+                "path_type": "hardlink",
+                "sha256": "88666ea0c0bf00bfe982c703f56639e45945313612596e37ef9c5b37a177fecd",
+                "sha256_in_prefix": "88666ea0c0bf00bfe982c703f56639e45945313612596e37ef9c5b37a177fecd",
+                "size_in_bytes": 2654
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/_version.py",
+                "path_type": "hardlink",
+                "sha256": "76174dd493398271528d61c49309a8e4c3fd8c529a7b77c1e7a79d570c6e3b46",
+                "sha256_in_prefix": "76174dd493398271528d61c49309a8e4c3fd8c529a7b77c1e7a79d570c6e3b46",
+                "size_in_bytes": 520
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/easter.py",
+                "path_type": "hardlink",
+                "sha256": "45493f50cebe09265c9e9e5fc62c73b8ab44f009a644880ccbbc8a22de4d9ccb",
+                "sha256_in_prefix": "45493f50cebe09265c9e9e5fc62c73b8ab44f009a644880ccbbc8a22de4d9ccb",
+                "size_in_bytes": 2654
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/parser/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5c3f6603c07615da8708fda10af539ca3d39e5e349ec417550e486a2dfc1dc92",
+                "sha256_in_prefix": "5c3f6603c07615da8708fda10af539ca3d39e5e349ec417550e486a2dfc1dc92",
+                "size_in_bytes": 1678
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/parser/_parser.py",
+                "path_type": "hardlink",
+                "sha256": "38903d7ed00c73abb58e7fd83228539b2885f54de4dbf3ee0ba49e62782b68bb",
+                "sha256_in_prefix": "38903d7ed00c73abb58e7fd83228539b2885f54de4dbf3ee0ba49e62782b68bb",
+                "size_in_bytes": 58470
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/parser/isoparser.py",
+                "path_type": "hardlink",
+                "sha256": "88959a16440e0e97a57bbd1256ce942bc167d7e80d1397cb55200bdf0fb96dfd",
+                "sha256_in_prefix": "88959a16440e0e97a57bbd1256ce942bc167d7e80d1397cb55200bdf0fb96dfd",
+                "size_in_bytes": 13777
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/relativedelta.py",
+                "path_type": "hardlink",
+                "sha256": "73dc3c523083fb4a1b8300fb428a6196b4948caaaa0800789230c7fa360bf992",
+                "sha256_in_prefix": "73dc3c523083fb4a1b8300fb428a6196b4948caaaa0800789230c7fa360bf992",
+                "size_in_bytes": 24962
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/rrule.py",
+                "path_type": "hardlink",
+                "sha256": "15f608745f7f037d6cc6420b8ed195550556d2b7118f52a3abdda8d31b0d9466",
+                "sha256_in_prefix": "15f608745f7f037d6cc6420b8ed195550556d2b7118f52a3abdda8d31b0d9466",
+                "size_in_bytes": 67080
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "55df2a81aaa25bc17aab0083f2fc634563c8e7eb5c9cf68fb6ec68eb75e4c71e",
+                "sha256_in_prefix": "55df2a81aaa25bc17aab0083f2fc634563c8e7eb5c9cf68fb6ec68eb75e4c71e",
+                "size_in_bytes": 876
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/_common.py",
+                "path_type": "hardlink",
+                "sha256": "4615724dd5ba491a2b97795191458127566c69d45758f8b2fecdcd97566c16c2",
+                "sha256_in_prefix": "4615724dd5ba491a2b97795191458127566c69d45758f8b2fecdcd97566c16c2",
+                "size_in_bytes": 9239
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/_factories.py",
+                "path_type": "hardlink",
+                "sha256": "173866ce4e5166afa5946ae0960872ee52d36107ac0c86b52b17790f4c81c592",
+                "sha256_in_prefix": "173866ce4e5166afa5946ae0960872ee52d36107ac0c86b52b17790f4c81c592",
+                "size_in_bytes": 2518
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/_tzfile.py",
+                "path_type": "hardlink",
+                "sha256": "110e22545b66375a8c15365f7a388cefd69a1d3a89322926d3fd52adfe52ba7c",
+                "sha256_in_prefix": "110e22545b66375a8c15365f7a388cefd69a1d3a89322926d3fd52adfe52ba7c",
+                "size_in_bytes": 46092
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/_tzpath.py",
+                "path_type": "hardlink",
+                "sha256": "97521789b308c2e7cef5157742fa2e4118227e5cc3ad1cfa9435c349745ef6d7",
+                "sha256_in_prefix": "97521789b308c2e7cef5157742fa2e4118227e5cc3ad1cfa9435c349745ef6d7",
+                "size_in_bytes": 312
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/tz.py",
+                "path_type": "hardlink",
+                "sha256": "6f508587b218f1abeedc50610f305732e431e679838b0976523402fa315cac3c",
+                "sha256_in_prefix": "6f508587b218f1abeedc50610f305732e431e679838b0976523402fa315cac3c",
+                "size_in_bytes": 48204
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/win.py",
+                "path_type": "hardlink",
+                "sha256": "09e6c8dffd85604bede056de3020eef974426fa44210222d9db42d0c7d6c5618",
+                "sha256_in_prefix": "09e6c8dffd85604bede056de3020eef974426fa44210222d9db42d0c7d6c5618",
+                "size_in_bytes": 13034
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tzwin.py",
+                "path_type": "hardlink",
+                "sha256": "ec0af8bdd4029e733498a4773148db20ab19ac155f1e0770b0965cfe619845ec",
+                "sha256_in_prefix": "ec0af8bdd4029e733498a4773148db20ab19ac155f1e0770b0965cfe619845ec",
+                "size_in_bytes": 59
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/utils.py",
+                "path_type": "hardlink",
+                "sha256": "f7925586148df2f443c7b44c4723655a3e9832f18eeebeb35a96d29e56e23849",
+                "sha256_in_prefix": "f7925586148df2f443c7b44c4723655a3e9832f18eeebeb35a96d29e56e23849",
+                "size_in_bytes": 1901
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/zoneinfo/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e05f81d73cca6eca441d1217c24f97205c07ebeafbebd6d7ccf3c1697aaf62a1",
+                "sha256_in_prefix": "e05f81d73cca6eca441d1217c24f97205c07ebeafbebd6d7ccf3c1697aaf62a1",
+                "size_in_bytes": 7705
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/zoneinfo/rebuild.py",
+                "path_type": "hardlink",
+                "sha256": "88203a09f88d2f2fc0ff3811d3195bf3c5d39deaf7f2777c0a92e60edaba602c",
+                "sha256_in_prefix": "88203a09f88d2f2fc0ff3811d3195bf3c5d39deaf7f2777c0a92e60edaba602c",
+                "size_in_bytes": 1625
+            },
+            {
+                "_path": "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
+                "sha256_in_prefix": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907",
+                "size_in_bytes": 7341
+            },
+            {
+                "_path": "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "2ba3892430e1e73d43376f98ba4db126f3e1331c6156e7f670450d7d15185bf6",
+                "sha256_in_prefix": "2ba3892430e1e73d43376f98ba4db126f3e1331c6156e7f670450d7d15185bf6",
+                "size_in_bytes": 3499
+            },
+            {
+                "_path": "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+                "sha256_in_prefix": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+                "size_in_bytes": 87
+            },
+            {
+                "_path": "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "b76633988a11380e69929af2b93318dabd4fa0e22ee0edcdb6aaac4d80fc7d0b",
+                "sha256_in_prefix": "b76633988a11380e69929af2b93318dabd4fa0e22ee0edcdb6aaac4d80fc7d0b",
+                "size_in_bytes": 135
+            },
+            {
+                "_path": "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+                "path_type": "hardlink",
+                "sha256": "56004c45a95e9ee5582ea60f9a7ee42179c8594c7b9c245bbfb4a3445b4af640",
+                "sha256_in_prefix": "56004c45a95e9ee5582ea60f9a7ee42179c8594c7b9c245bbfb4a3445b4af640",
+                "size_in_bytes": 7031
+            },
+            {
+                "_path": "lib/python3.12/site-packages/python_dateutil-4.0.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+                "sha256_in_prefix": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+                "size_in_bytes": 2889
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/__init__.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/_common.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/_tzdata_impl.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/_version.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/easter.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/parser/__pycache__/__init__.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/parser/__pycache__/_parser.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/parser/__pycache__/isoparser.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/relativedelta.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/rrule.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/__pycache__/__init__.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/__pycache__/_common.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/__pycache__/_factories.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/__pycache__/_tzfile.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/__pycache__/_tzpath.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/__pycache__/tz.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/tz/__pycache__/win.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/tzwin.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/__pycache__/utils.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/zoneinfo/__pycache__/__init__.cpython-312.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.12/site-packages/dateutil/zoneinfo/__pycache__/rebuild.cpython-312.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "8038f7048c97299f7fe7c8ce957da65b8ada9839afd0f66e345d3096082da975",
+    "size": 90142,
+    "subdir": "noarch",
+    "timestamp": 1793535232782,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/noarch/python-dateutil-4.0.0-pyh5ded981_0.conda",
+    "version": "4.0.0"
+}

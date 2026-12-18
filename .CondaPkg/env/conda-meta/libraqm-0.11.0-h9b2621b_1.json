@@ -1,0 +1,80 @@
+{
+    "arch": "arm64",
+    "build": "h9b2621b_1",
+    "build_number": 1,
+    "build_string": "h9b2621b_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libharfbuzz >=15.2.0",
+        "libfreetype >=2.15.0",
+        "libfreetype6 >=2.15.0",
+        "fribidi >=1.0.18,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libraqm-0.11.0-h9b2621b_1",
+    "files": [
+        "include/raqm-version.h",
+        "include/raqm.h",
+        "lib/libraqm.0.dylib",
+        "lib/libraqm.dylib",
+        "lib/pkgconfig/raqm.pc"
+    ],
+    "fn": "libraqm-0.11.0-h9b2621b_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libraqm-0.11.0-h9b2621b_1",
+        "type": 1
+    },
+    "md5": "a0263473e89b77f9e5ed9be6a8ec3011",
+    "name": "libraqm",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libraqm-0.11.0-h9b2621b_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/raqm-version.h",
+                "path_type": "hardlink",
+                "sha256": "3099dd9bc1bf372914704717844737d16ffb89666f98d1ecb327c3072d360903",
+                "sha256_in_prefix": "3099dd9bc1bf372914704717844737d16ffb89666f98d1ecb327c3072d360903",
+                "size_in_bytes": 1556
+            },
+            {
+                "_path": "include/raqm.h",
+                "path_type": "hardlink",
+                "sha256": "4f0d3fe6c98175f350072270ef1d33c1715067a30ca28ecd410f58eee3b767d4",
+                "sha256_in_prefix": "4f0d3fe6c98175f350072270ef1d33c1715067a30ca28ecd410f58eee3b767d4",
+                "size_in_bytes": 6170
+            },
+            {
+                "_path": "lib/libraqm.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "2b089650af9cef6a2a95c9e2d02af49feaee9a4886d0b87bbf3a00aa9694a1f0",
+                "sha256_in_prefix": "2b089650af9cef6a2a95c9e2d02af49feaee9a4886d0b87bbf3a00aa9694a1f0",
+                "size_in_bytes": 89280
+            },
+            {
+                "_path": "lib/libraqm.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "2b089650af9cef6a2a95c9e2d02af49feaee9a4886d0b87bbf3a00aa9694a1f0",
+                "size_in_bytes": 15
+            },
+            {
+                "_path": "lib/pkgconfig/raqm.pc",
+                "path_type": "hardlink",
+                "sha256": "accaa2dd3e200c7745137b3a3de23a9cd1a7c0b54d65faa3ce93c133a789db98",
+                "sha256_in_prefix": "7d01df83cff65c551d2c9802b9160ef08c446b61351e8016645cba8e195fa10e",
+                "size_in_bytes": 558
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "35671187063e6225399a596fe6360f05a3b52046d2a52e975e4e61d796328cef",
+    "size": 31776,
+    "subdir": "osx-arm64",
+    "timestamp": 1796966125347,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libraqm-0.11.0-h9b2621b_1.conda",
+    "version": "0.11.0"
+}

@@ -1,0 +1,62 @@
+{
+    "arch": "arm64",
+    "build": "hdb7a957_8",
+    "build_number": 8,
+    "build_string": "hdb7a957_8",
+    "channel": "conda-forge",
+    "constrains": [
+        "libgfortran 16.2.0"
+    ],
+    "depends": [
+        "libgcc >=16.2.0"
+    ],
+    "extracted_package_dir": "/Users/dtrugman/mambaforge/pkgs/libgfortran5-16.2.0-hdb7a957_8",
+    "files": [
+        "lib/libgfortran.5.dylib",
+        "lib/libgfortran.dylib",
+        "share/licenses/libgfortran/RUNTIME.LIBRARY.EXCEPTION"
+    ],
+    "fn": "libgfortran5-16.2.0-hdb7a957_8.conda",
+    "license": "GPL-3.0-only WITH GCC-exception-3.1",
+    "link": {
+        "source": "/Users/dtrugman/mambaforge/pkgs/libgfortran5-16.2.0-hdb7a957_8",
+        "type": 1
+    },
+    "md5": "f362231f6f7f7122ca636a0cc7d8b366",
+    "name": "libgfortran5",
+    "package_tarball_full_path": "/Users/dtrugman/mambaforge/pkgs/libgfortran5-16.2.0-hdb7a957_8.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libgfortran.5.dylib",
+                "path_type": "hardlink",
+                "sha256": "31647fbfae1a03c6b10b450ef7e92f4ddbef18f61a09059de8ab2f4c0db49b25",
+                "sha256_in_prefix": "31647fbfae1a03c6b10b450ef7e92f4ddbef18f61a09059de8ab2f4c0db49b25",
+                "size_in_bytes": 2168880
+            },
+            {
+                "_path": "lib/libgfortran.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "31647fbfae1a03c6b10b450ef7e92f4ddbef18f61a09059de8ab2f4c0db49b25",
+                "size_in_bytes": 2168880
+            },
+            {
+                "_path": "share/licenses/libgfortran/RUNTIME.LIBRARY.EXCEPTION",
+                "path_type": "hardlink",
+                "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+                "sha256_in_prefix": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+                "size_in_bytes": 3324
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "b0361286313db48a242ad268eddf5cc500f58eee702ba2fafc7171d3fed0efa2",
+    "size": 555361,
+    "subdir": "osx-arm64",
+    "timestamp": 1797025960065,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgfortran5-16.2.0-hdb7a957_8.conda",
+    "version": "16.2.0"
+}
