@@ -13,13 +13,13 @@ The (unregistered) package can be installed using the Julia Pkg manager:
 ` pkg> add https://github.com/dttrugman/StatSei.jl`
 
 
-Note that at present writing, the plotting functionality involves `PyPlot` which while functional is not ideal for a Julia package. Pull requests to help fix this are most welcome.
+Note that at present writing, the plotting functionality involves `PythonPlot` which while functional is not ideal for a Julia package. Pull requests to help fix this are most welcome.
 
 ---
 
 The `notebooks/` directory contains several example notebooks doing various calculations. These notebooks use additional functionality from the external packages, so if you would like to run them please also add the following:
 
-` pkg> add DataFrames, GLM, CSV, StatsBase, PyPlot`
+` pkg> add DataFrames, GLM, CSV, StatsBase, PythonPlot`
 
 The examples are as follows:
 
