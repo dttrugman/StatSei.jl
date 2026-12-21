@@ -3,7 +3,6 @@ module StatSei
 # external packages
 #using PyPlot
 using PythonPlot
-using PyCall
 using StatsBase
 using DataFrames
 using Dates
@@ -11,6 +10,7 @@ using CSV
 using Printf
 
 # and modules within specific packages
+using PythonCall: pyconvert
 using Distances: pairwise, haversine, Haversine, Euclidean
 using Proj: Transformation
 using Interpolations: LinearInterpolation, linear_interpolation
