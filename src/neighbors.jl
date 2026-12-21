@@ -580,16 +580,15 @@ function plot_neighbors(Rvec::Vector{Float64},Tvec::Vector{Float64},Nvec::Vector
     ax.set_xlabel("Nearest Neighbor Distance [logN]",fontsize=14)
     ax.set_ylabel("Density",fontsize=14)
     ax.set_xticks(range(-15,0,step=5))
-    yL = ax.get_ylim()
-    ax.set_yticks(range(0.0,yL[1],step=0.1))
+    yL1, yL2 = pyconvert(Tuple{Float64, Float64},ax.get_ylim())
+    ax.set_yticks(range(0.0,yL2,step=0.1))
 
     # add in mixture model
     g1 = Normal(gmix.μ[1],sqrt(gmix.Σ[1]))
     g2 = Normal(gmix.μ[2],sqrt(gmix.Σ[2]))
     ax.plot(xx,gmix.w[1]*pdf.(g1,xx),"--",color="deepskyblue",label="Gaussian Mixture")
     ax.plot(xx,gmix.w[2]*pdf.(g2,xx),"--",color="deepskyblue")
-    yL = ax.get_ylim()
-    ax.plot([thresh,thresh],[yL[0],yL[1]],"-r",lw=2,label=@sprintf("threshold = %.2f",thresh))
+    ax.plot([thresh,thresh],[yL1,yL2],"-r",lw=2,label=@sprintf("threshold = %.2f",thresh))
     ax.legend(loc="upper left",fontsize=12)
 
     # plot joint distribution
@@ -626,12 +625,11 @@ function plot_neighbors(Rvec::Vector{Float64},Tvec::Vector{Float64},Nvec::Vector
     ax.set_xlabel("Nearest Neighbor Distance [logN]",fontsize=14)
     ax.set_ylabel("Density",fontsize=14)
     ax.set_xticks(range(-15,0,step=5))
-    yL = ax.get_ylim()
-    ax.set_yticks(range(0.0,yL[1],step=0.1))
+    yL1, yL2 = pyconvert(Tuple{Float64, Float64},ax.get_ylim())
+    ax.set_yticks(range(0.0,yL2,step=0.1))
 
     # add in threshold
-    yL = ax.get_ylim()
-    ax.plot([thresh,thresh],[yL[0],yL[1]],"-r",lw=2,label=@sprintf("threshold = %.2f",thresh))
+    ax.plot([thresh,thresh],[yL1,yL2],"-r",lw=2,label=@sprintf("threshold = %.2f",thresh))
     ax.legend(loc="upper left",fontsize=12)
 
     # plot joint distribution
