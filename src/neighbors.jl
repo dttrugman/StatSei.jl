@@ -573,7 +573,7 @@ function plot_neighbors(Rvec::Vector{Float64},Tvec::Vector{Float64},Nvec::Vector
     idx = isfinite.(Nvec)
 
     # plot histogram
-    ax = axi[1]
+    ax = axi[0]
     xx = collect(range(-15.0,0.0,step=0.2))
     ax.set_facecolor("gainsboro")
     ax.hist(Nvec[idx],xx,color="black",density=true)
@@ -593,7 +593,7 @@ function plot_neighbors(Rvec::Vector{Float64},Tvec::Vector{Float64},Nvec::Vector
     ax.legend(loc="upper left",fontsize=12)
 
     # plot joint distribution
-    ax = axi[2]
+    ax = axi[1]
     sc = ax.hexbin(Tvec[idx],Rvec[idx],cmap="magma",gridsize=60)
     xL = [-8.5,-0.0]
     yL = thresh.-xL
@@ -619,7 +619,7 @@ function plot_neighbors(Rvec::Vector{Float64},Tvec::Vector{Float64},Nvec::Vector
     idx = isfinite.(Nvec)
 
     # plot histogram
-    ax = axi[1]
+    ax = axi[0]
     xx = collect(range(-15.0,0.0,step=0.2))
     ax.set_facecolor("gainsboro")
     ax.hist(Nvec[idx],xx,color="black",density=true)
@@ -635,7 +635,7 @@ function plot_neighbors(Rvec::Vector{Float64},Tvec::Vector{Float64},Nvec::Vector
     ax.legend(loc="upper left",fontsize=12)
 
     # plot joint distribution
-    ax = axi[2]
+    ax = axi[1]
     sc = ax.hexbin(Tvec[idx],Rvec[idx],cmap="magma",gridsize=60)
     xL = [-8.5,-0.0]
     yL = thresh.-xL
