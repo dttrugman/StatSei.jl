@@ -567,7 +567,7 @@ function plot_neighbors(Rvec::Vector{Float64},Tvec::Vector{Float64},Nvec::Vector
     thresh::Float64,gmix::GMM{Float64})
 
     # figure setup
-    fig, axi = plt.subplots(1,2,figsize=(10,5),layout="tight")
+    fig, axi = pyplot.subplots(1,2,figsize=(10,5),layout="tight")
 
     # data points to plot
     idx = isfinite.(Nvec)
@@ -613,7 +613,7 @@ end
 function plot_neighbors(Rvec::Vector{Float64},Tvec::Vector{Float64},Nvec::Vector{Float64},thresh::Float64)
 
     # figure setup
-    fig, axi = plt.subplots(1,2,figsize=(10,5),layout="tight")
+    fig, axi = pyplot.subplots(1,2,figsize=(10,5),layout="tight")
 
     # data points to plot
     idx = isfinite.(Nvec)
